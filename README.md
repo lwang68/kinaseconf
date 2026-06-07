@@ -2,6 +2,11 @@
 
 **A single-file, in-browser classifier for the DFG conformational state of protein kinases.**
 
+### ▶ [Try the live demo](https://lwang68.github.io/kinaseconf/kinaseconf.html)
+
+No install — runs entirely in your browser at
+**<https://lwang68.github.io/kinaseconf/kinaseconf.html>**
+
 KinaseConf takes a kinase structure — a PDB/mmCIF file, an RCSB PDB ID, or a
 UniProt/gene name (fetched from the AlphaFold DB) — and reports whether the
 activation loop is in a **DFG-in**, **DFG-out**, or **DFG-inter** conformation,

@@ -1426,7 +1426,7 @@ html { scroll-behavior: smooth; }
   <div class="brand">
     <div class="brand-mark">K</div>
     <div>
-      <h1>Kinase<span style="color:var(--teal)">Conf</span> <span class="brand-tag">DFG-state classifier</span> <span id="model-status" class="ver" style="margin-left:6px; padding:2px 8px; border-radius: var(--radius-xs); background:var(--bg-tint); color:var(--text-mute); font-size:10px;">loading…</span></h1>
+      <h1>Kinase<span style="color:var(--teal)">Conf</span> <span class="brand-tag">DFG-state classifier</span></h1>
     </div>
   </div>
   <nav class="tabs" aria-label="Sections">
@@ -1597,8 +1597,6 @@ html { scroll-behavior: smooth; }
         <!-- KINOME CONTEXT (v3) -->
         <div id="kinome-card" class="hidden"></div>
 
-        <!-- TYPE-I → TYPE-II SUGGESTION (v3) -->
-        <div id="type2-card" class="hidden"></div>
 
         <!-- METRICS -->
         <div class="section-h">
@@ -5424,7 +5422,9 @@ function inject_type2_card(result) {
     }
     prev(result, pdbName, chainId);
     if (V3.loaded.kinome) inject_kinome_card(result);
-    inject_type2_card(result);   // Tier-2 #9 — works on any DFG-in structure, no artefacts needed
+    // (Type-I → Type-II "where to grow a substituent" suggestion panel removed —
+    //  too technical for general users. The plain-language Type-II druggability
+    //  score on the verdict card covers back-pocket accessibility.)
   };
 })();
 
