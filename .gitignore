@@ -29,3 +29,6 @@ _kcout_*.txt
 *_REMD_*.xtc
 *pY419*
 *dyrk1a_dfg*
+
+# local publish helper (not part of the public app)
+PUSH.md
