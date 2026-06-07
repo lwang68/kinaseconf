@@ -1,0 +1,67 @@
+{
+  "n_chains": 7459,
+  "variants": [
+    {
+      "variant": "baseline",
+      "n_features": 16,
+      "test_accuracy": 0.9973190348525469,
+      "test_f1_macro": 0.9970732398251341,
+      "test_f1_weighted": 0.9973218253726323
+    },
+    {
+      "variant": "no_chi1",
+      "n_features": 14,
+      "test_accuracy": 0.9912868632707775,
+      "test_f1_macro": 0.9814868556766683,
+      "test_f1_weighted": 0.9913959689660471,
+      "delta_accuracy": -0.0060321715817693855,
+      "delta_f1_macro": -0.015586384148465804
+    },
+    {
+      "variant": "no_distances",
+      "n_features": 14,
+      "test_accuracy": 0.9979892761394102,
+      "test_f1_macro": 0.998686000695065,
+      "test_f1_weighted": 0.9979896150861775,
+      "delta_accuracy": 0.0006702412868633267,
+      "delta_f1_macro": 0.001612760869930896
+    },
+    {
+      "variant": "only_distances",
+      "n_features": 2,
+      "test_accuracy": 0.7278820375335121,
+      "test_f1_macro": 0.5082253573293138,
+      "test_f1_weighted": 0.6960732390643284,
+      "delta_accuracy": -0.2694369973190348,
+      "delta_f1_macro": -0.48884788249582023
+    },
+    {
+      "variant": "no_X_DFG",
+      "n_features": 12,
+      "test_accuracy": 0.9926273458445041,
+      "test_f1_macro": 0.9906711997010791,
+      "test_f1_weighted": 0.9926312882944355,
+      "delta_accuracy": -0.004691689008042843,
+      "delta_f1_macro": -0.006402040124054986
+    },
+    {
+      "variant": "only_F_dihedrals",
+      "n_features": 6,
+      "test_accuracy": 0.910857908847185,
+      "test_f1_macro": 0.870494445271788,
+      "test_f1_weighted": 0.9076763089196304,
+      "delta_accuracy": -0.08646112600536193,
+      "delta_f1_macro": -0.12657879455334609
+    },
+    {
+      "variant": "shuffled_labels",
+      "n_features": 16,
+      "test_accuracy": 0.5670241286863271,
+      "test_f1_macro": 0.09046193327630453,
+      "test_f1_weighted": 0.41035279116221784,
+      "delta_accuracy": -0.4302949061662198,
+      "delta_f1_macro": -0.9066113065488295
+    }
+  ],
+  "interpretation": "baseline: full 9-feature MLP (the production v3 model). Other variants test what each feature group contributes. shuffled_labels is a sanity check: should give ~random (1/8 = 12.5%) accuracy. If a non-shuffled variant comes within 0.01 accuracy of baseline, that feature group is redundant; if it drops by >0.05, the feature group is essential."
+}

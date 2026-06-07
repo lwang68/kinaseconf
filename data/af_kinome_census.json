@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "purpose": "AlphaFold human-kinome DFG-state census + AF-vs-crystal consistency cross-comparison.",
+    "n_kinases_classified": 423,
+    "fetched_at": "2026-05-22T16:50:46.638957+00:00",
+    "notes": "pLDDT tiers refer to the minimum pLDDT across the four motif residues (HRD-D, DFG-D, DFG-F, \u03b1C-Glu). very_high \u226590, confident 70-90, low 50-70, very_low <50.",
+    "ground_truth_caveat": "AF predictions have no independent ground truth. The 'consistency_rate' below is the agreement between AF's call and the MODAL call across all crystal structures for the same UniProt. Disagreements have three plausible causes: (1) AF is wrong, (2) AF predicts a physiological state crystals do not capture, or (3) the crystal set is heterogeneous (high 'crystal_second_call_fraction'). The 'n_ambiguous_crystal_set' field counts cases where \u226530% of crystals disagree with the modal call \u2014 disagreements in these cases are uninformative."
+  },
+  "by_plddt_tier": {
+    "low": {
+      "DFGin": 135,
+      "": 14,
+      "DFGout": 6
+    },
+    "very_high": {
+      "DFGin": 71,
+      "": 22
+    },
+    "confident": {
+      "DFGin": 159,
+      "DFGout": 3,
+      "": 10
+    },
+    "very_low": {
+      "DFGin": 3
+    }
+  },
+  "by_cluster": {
+    "BLBminus": 18,
+    "BLBplus": 53,
+    "BLAminus": 283,
+    "BLBtrans": 2,
+    "BBAminus": 9,
+    "": 46,
+    "BLAplus": 2,
+    "ABAminus": 10
+  },
+  "af_vs_crystal_consistency": {
+    "n_kinases_with_af": 423,
+    "n_kinases_with_af_and_crystals": 0,
+    "n_consistent": 0,
+    "n_inconsistent": 0,
+    "n_ambiguous_crystal_set": 0,
+    "consistency_rate": null,
+    "per_kinase_table": "af_vs_crystal_per_uniprot.csv"
+  }
+}

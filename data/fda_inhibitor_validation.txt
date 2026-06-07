@@ -1,0 +1,43 @@
+FDA-approved kinase inhibitor validation
+===========================================================================
+
+Curated drug–target co-crystal structures: 30
+Correct calls: 28/30  (93.3%)
+
+By type:
+  Type I: 17/19 (89.5%)
+  Type II: 10/10 (100.0%)
+  Type III: 1/1 (100.0%)
+
+Drug           Target   PDB    Type  Exp        Got        Cluster    Match  Ref
+--------------------------------------------------------------------------------------------------------------
+imatinib       ABL1     1IEP   II    DFGout     DFGout     BBAminus   ✓      Schindler 2000 Science
+imatinib       ABL1     2HYY   II    DFGout     DFGout     BBAminus   ✓      Cowan-Jacob 2007 Acta D
+imatinib       KIT      1T46   II    DFGout     DFGout     BBAminus   ✓      Mol et al 2004 JBC
+nilotinib      ABL1     3CS9   II    DFGout     DFGout     BBAminus   ✓      Manley 2007 BBA
+dasatinib      ABL1     2GQG   I     DFGin      DFGin      BLAminus   ✓      Tokarski 2006 Cancer Res
+dasatinib      SRC      3G5D   I     DFGin      DFGin      BLAminus   ✓      Getlik 2009 JMC
+sorafenib      BRAF     1UWH   II    DFGout     DFGout     BBAminus   ✓      Wan 2004 Cell
+sorafenib      VEGFR2   4ASD   II    DFGout     DFGout     BBAminus   ✓      McTigue 2012 PNAS
+sunitinib      KIT      3G0E   II    DFGout     DFGout     BBAminus   ✓      Gajiwala 2009 PNAS
+vandetanib     RET      2IVU   I     DFGin      DFGin      BLAminus   ✓      Knowles 2006 PNAS
+gefitinib      EGFR     2ITY   I     DFGin      DFGin      BLAminus   ✓      Yun 2007 Cancer Cell
+erlotinib      EGFR     1M17   I     DFGin      DFGin      BLAminus   ✓      Stamos 2002 JBC
+lapatinib      EGFR     1XKK   I     DFGin      DFGin      BLBplus    ✓      Wood 2004 Cancer Res
+crizotinib     ALK      2XP2   I     DFGin      DFGin      ABAminus   ✓      Cui 2011 JMC
+crizotinib     MET      2WGJ   I     DFGin      DFGin      BLBplus    ✓      Cui 2011 JMC
+vemurafenib    BRAF     3OG7   I     DFGin      DFGin      BLAplus    ✓      Bollag 2010 Nature
+dabrafenib     BRAF     4XV2   I     DFGin      DFGin      BLBminus   ✓      Tsai 2008 PNAS
+ibrutinib      BTK      5P9J   I     DFGin      DFGin      BLBplus    ✓      Bender 2017 JCB
+ruxolitinib    JAK2     4U5J   I     DFGin      DFGin      BLAminus   ✓      Davis 2013 JBC
+tofacitinib    JAK1     3EYG   I     DFGin      DFGin      ABAminus   ✓      Williams 2009 JMB
+tofacitinib    JAK3     3LXK   I     DFGin      DFGin      ABAminus   ✓      Soth 2013 JMC
+palbociclib    CDK6     2EUF   I     DFGin      NO_MOTIF   nan        ✗      Lu 2014 PNAS
+cabozantinib   MET      3LQ8   II    DFGout     DFGout     BBAminus   ✓      Yakes 2011 Mol Cancer Ther
+regorafenib    VEGFR2   4ASE   II    DFGout     DFGout     BBAminus   ✓      Wilhelm 2011 Int J Cancer
+axitinib       VEGFR2   4AG8   I     DFGin      DFGout     BBAminus   ✗      McTigue 2012 PNAS
+trametinib     MEK1     7M0V   III   DFGin      DFGin      BLBplus    ✓      Khan 2022 Cell Rep Phys Sci
+osimertinib    EGFR     4ZAU   I     DFGin      DFGin      BLAminus   ✓      Ward 2013 JMC
+ponatinib      ABL1     3IK3   II    DFGout     DFGout     BBAminus   ✓      Zhou 2011 ChemBio
+ceritinib      ALK      4MKC   I     DFGin      DFGin      ABAminus   ✓      Friboulet 2014 Cancer Discov
+encorafenib    BRAF     5JRQ   I     DFGin      DFGin      BLAplus    ✓      Adelmann 2016 Cancer Cell

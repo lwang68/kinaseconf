@@ -1,0 +1,445 @@
+{
+  "_meta": {
+    "source": "Computed from features.parquet + kincore_labels.csv",
+    "feature_dim": 16,
+    "feature_encoding": "sin/cos of 7 dihedrals + z-scored 2 distances",
+    "n_clusters": 8,
+    "n_total_chains": 7459,
+    "purpose": "v8 feature: 'closest training match' display per query structure",
+    "note": "centroid_16d z-score params (D1_md, D2_md) re-applied client-side; an earlier feature-extraction build used wrong dict key 'feature_normalization' instead of 'distance_normalization' \u2014 fixed"
+  },
+  "prototypes": [
+    {
+      "cluster": "ABAminus",
+      "n_members": 839,
+      "centroid_16d": [
+        -0.875809371471405,
+        -0.39911016821861267,
+        -0.32872650027275085,
+        0.8510152697563171,
+        -0.7352909445762634,
+        -0.5456722974777222,
+        0.6655840277671814,
+        -0.6320673227310181,
+        -0.8300356268882751,
+        -0.49895963072776794,
+        0.38437291979789734,
+        0.9042375683784485,
+        -0.8968097567558289,
+        0.4153974950313568,
+        -0.11064159730368975,
+        0.1679366519996776
+      ],
+      "prototype_pdb": "7LVI",
+      "prototype_chain": "A",
+      "prototype_distance_to_centroid": 0.8304207921028137,
+      "intra_cluster_mean_distance": 7.637325286865234,
+      "intra_cluster_max_distance": 23.328168869018555,
+      "top5_nearest": [
+        {
+          "pdb": "7LVI",
+          "chain": "A",
+          "distance_to_centroid": 0.8304207921028137
+        },
+        {
+          "pdb": "4OTD",
+          "chain": "A",
+          "distance_to_centroid": 2.3392441272735596
+        },
+        {
+          "pdb": "6QFT",
+          "chain": "A",
+          "distance_to_centroid": 2.3564651012420654
+        },
+        {
+          "pdb": "6QHO",
+          "chain": "A",
+          "distance_to_centroid": 2.393277883529663
+        },
+        {
+          "pdb": "8XPZ",
+          "chain": "A",
+          "distance_to_centroid": 2.628657817840576
+        }
+      ]
+    },
+    {
+      "cluster": "BABtrans",
+      "n_members": 25,
+      "centroid_16d": [
+        -0.9535050392150879,
+        0.1354394406080246,
+        0.7118567824363708,
+        -0.6804925799369812,
+        -0.8967941403388977,
+        -0.30185261368751526,
+        0.052841708064079285,
+        0.9156832695007324,
+        -0.9251340627670288,
+        0.2227480709552765,
+        0.7921974658966064,
+        -0.5830743312835693,
+        -0.12295728921890259,
+        -0.9581369757652283,
+        -0.13298836755995605,
+        -1.0986518872560993
+      ],
+      "prototype_pdb": "7YC9",
+      "prototype_chain": "A",
+      "prototype_distance_to_centroid": 0.9941738247871399,
+      "intra_cluster_mean_distance": 4.338190078735352,
+      "intra_cluster_max_distance": 9.185194969177246,
+      "top5_nearest": [
+        {
+          "pdb": "7YC9",
+          "chain": "A",
+          "distance_to_centroid": 0.9941738247871399
+        },
+        {
+          "pdb": "3OCT",
+          "chain": "A",
+          "distance_to_centroid": 1.7962641716003418
+        },
+        {
+          "pdb": "1FVR",
+          "chain": "A",
+          "distance_to_centroid": 1.8269083499908447
+        },
+        {
+          "pdb": "1FVR",
+          "chain": "B",
+          "distance_to_centroid": 1.9704248905181885
+        },
+        {
+          "pdb": "5XYZ",
+          "chain": "A",
+          "distance_to_centroid": 2.185037612915039
+        }
+      ]
+    },
+    {
+      "cluster": "BBAminus",
+      "n_members": 577,
+      "centroid_16d": [
+        -0.6380447149276733,
+        -0.7087100148200989,
+        -0.041875455528497696,
+        -0.9692233800888062,
+        -0.585121750831604,
+        -0.7637962698936462,
+        0.932912290096283,
+        -0.22299765050411224,
+        -0.9506646394729614,
+        0.11055342108011246,
+        -0.11438227444887161,
+        0.9007036089897156,
+        -0.8982931971549988,
+        0.3594036400318146,
+        -0.031088835192443324,
+        -0.3517133346980736
+      ],
+      "prototype_pdb": "3E93",
+      "prototype_chain": "A",
+      "prototype_distance_to_centroid": 0.3427284061908722,
+      "intra_cluster_mean_distance": 2.6498844623565674,
+      "intra_cluster_max_distance": 13.688742637634277,
+      "top5_nearest": [
+        {
+          "pdb": "3E93",
+          "chain": "A",
+          "distance_to_centroid": 0.3427284061908722
+        },
+        {
+          "pdb": "6NPE",
+          "chain": "A",
+          "distance_to_centroid": 0.36907973885536194
+        },
+        {
+          "pdb": "6NPU",
+          "chain": "A",
+          "distance_to_centroid": 0.3794305920600891
+        },
+        {
+          "pdb": "5SB0",
+          "chain": "A",
+          "distance_to_centroid": 0.4094705879688263
+        },
+        {
+          "pdb": "3PYY",
+          "chain": "A",
+          "distance_to_centroid": 0.4206888973712921
+        }
+      ]
+    },
+    {
+      "cluster": "BLAminus",
+      "n_members": 4228,
+      "centroid_16d": [
+        -0.7308379411697388,
+        -0.6616309285163879,
+        0.023740345612168312,
+        -0.9842439293861389,
+        0.8633297085762024,
+        0.4810398519039154,
+        0.973350465297699,
+        0.1352556347846985,
+        -0.9777898788452148,
+        -0.1342109888792038,
+        0.375077486038208,
+        0.9080469012260437,
+        -0.9313647150993347,
+        0.31978699564933777,
+        0.2767002118609736,
+        -0.09690589043204276
+      ],
+      "prototype_pdb": "2HZ4",
+      "prototype_chain": "B",
+      "prototype_distance_to_centroid": 0.4933784008026123,
+      "intra_cluster_mean_distance": 6.170713424682617,
+      "intra_cluster_max_distance": 15.283059120178223,
+      "top5_nearest": [
+        {
+          "pdb": "2HZ4",
+          "chain": "B",
+          "distance_to_centroid": 0.4933784008026123
+        },
+        {
+          "pdb": "1O6L",
+          "chain": "A",
+          "distance_to_centroid": 0.6431912183761597
+        },
+        {
+          "pdb": "1O6K",
+          "chain": "A",
+          "distance_to_centroid": 0.6505649089813232
+        },
+        {
+          "pdb": "2QOH",
+          "chain": "A",
+          "distance_to_centroid": 0.7310963869094849
+        },
+        {
+          "pdb": "3E88",
+          "chain": "B",
+          "distance_to_centroid": 0.8374690413475037
+        }
+      ]
+    },
+    {
+      "cluster": "BLAplus",
+      "n_members": 269,
+      "centroid_16d": [
+        -0.8247742652893066,
+        -0.525549054145813,
+        0.1967998743057251,
+        -0.9629698395729065,
+        0.8407971262931824,
+        0.5069248676300049,
+        0.5944733619689941,
+        0.7683969140052795,
+        -0.9594722986221313,
+        -0.026899313554167747,
+        -0.15766417980194092,
+        0.9071747660636902,
+        0.7755314707756042,
+        0.6063095331192017,
+        -0.778775069501015,
+        0.255125226223015
+      ],
+      "prototype_pdb": "9LBF",
+      "prototype_chain": "A",
+      "prototype_distance_to_centroid": 1.3171731233596802,
+      "intra_cluster_mean_distance": 5.529667854309082,
+      "intra_cluster_max_distance": 20.02052116394043,
+      "top5_nearest": [
+        {
+          "pdb": "9LBF",
+          "chain": "A",
+          "distance_to_centroid": 1.3171731233596802
+        },
+        {
+          "pdb": "7YAW",
+          "chain": "D",
+          "distance_to_centroid": 2.008112907409668
+        },
+        {
+          "pdb": "7OVI",
+          "chain": "A",
+          "distance_to_centroid": 2.095667839050293
+        },
+        {
+          "pdb": "7YAW",
+          "chain": "A",
+          "distance_to_centroid": 2.2416110038757324
+        },
+        {
+          "pdb": "6JUU",
+          "chain": "A",
+          "distance_to_centroid": 2.311967372894287
+        }
+      ]
+    },
+    {
+      "cluster": "BLBminus",
+      "n_members": 378,
+      "centroid_16d": [
+        -0.722927451133728,
+        -0.6573050618171692,
+        0.06887836009263992,
+        -0.9776713252067566,
+        0.8348144292831421,
+        0.5088469386100769,
+        0.8392550945281982,
+        0.46901682019233704,
+        -0.8720856308937073,
+        0.3178252875804901,
+        0.5462735891342163,
+        -0.7916909456253052,
+        -0.9357331395149231,
+        0.2809840142726898,
+        -0.22112287828440505,
+        0.4365336973346219
+      ],
+      "prototype_pdb": "5HIE",
+      "prototype_chain": "C",
+      "prototype_distance_to_centroid": 2.565432548522949,
+      "intra_cluster_mean_distance": 6.753926753997803,
+      "intra_cluster_max_distance": 19.305906295776367,
+      "top5_nearest": [
+        {
+          "pdb": "5HIE",
+          "chain": "C",
+          "distance_to_centroid": 2.565432548522949
+        },
+        {
+          "pdb": "5HIE",
+          "chain": "D",
+          "distance_to_centroid": 2.7094459533691406
+        },
+        {
+          "pdb": "5HIE",
+          "chain": "B",
+          "distance_to_centroid": 3.6502950191497803
+        },
+        {
+          "pdb": "3ORK",
+          "chain": "A",
+          "distance_to_centroid": 3.7012178897857666
+        },
+        {
+          "pdb": "3ORO",
+          "chain": "A",
+          "distance_to_centroid": 3.702942132949829
+        }
+      ]
+    },
+    {
+      "cluster": "BLBplus",
+      "n_members": 896,
+      "centroid_16d": [
+        -0.7439146041870117,
+        -0.628673255443573,
+        0.15111170709133148,
+        -0.9616222977638245,
+        0.8636539578437805,
+        0.4873404800891876,
+        0.5628103613853455,
+        0.7897740006446838,
+        -0.8945059180259705,
+        0.02460785210132599,
+        0.5107383131980896,
+        -0.8110777735710144,
+        0.738099992275238,
+        0.6344922780990601,
+        -0.8616367144257107,
+        0.11171435644932493
+      ],
+      "prototype_pdb": "8PO2",
+      "prototype_chain": "A",
+      "prototype_distance_to_centroid": 0.7347709536552429,
+      "intra_cluster_mean_distance": 4.944235801696777,
+      "intra_cluster_max_distance": 22.51795768737793,
+      "top5_nearest": [
+        {
+          "pdb": "8PO2",
+          "chain": "A",
+          "distance_to_centroid": 0.7347709536552429
+        },
+        {
+          "pdb": "6CJW",
+          "chain": "A",
+          "distance_to_centroid": 0.8641917109489441
+        },
+        {
+          "pdb": "6CK3",
+          "chain": "A",
+          "distance_to_centroid": 1.0501723289489746
+        },
+        {
+          "pdb": "8PO2",
+          "chain": "B",
+          "distance_to_centroid": 1.1775001287460327
+        },
+        {
+          "pdb": "4PL4",
+          "chain": "D",
+          "distance_to_centroid": 1.1778959035873413
+        }
+      ]
+    },
+    {
+      "cluster": "BLBtrans",
+      "n_members": 247,
+      "centroid_16d": [
+        -0.8913924694061279,
+        -0.40138986706733704,
+        0.27203693985939026,
+        -0.9377984404563904,
+        0.9088991284370422,
+        0.39983072876930237,
+        0.42657822370529175,
+        0.8857331871986389,
+        -0.9039780497550964,
+        0.3579135835170746,
+        0.7228782176971436,
+        -0.6615167260169983,
+        -0.22873570024967194,
+        -0.8192529678344727,
+        0.03759266531936618,
+        0.6699868290779727
+      ],
+      "prototype_pdb": "3DFA",
+      "prototype_chain": "A",
+      "prototype_distance_to_centroid": 4.012892723083496,
+      "intra_cluster_mean_distance": 7.57376766204834,
+      "intra_cluster_max_distance": 18.204973220825195,
+      "top5_nearest": [
+        {
+          "pdb": "3DFA",
+          "chain": "A",
+          "distance_to_centroid": 4.012892723083496
+        },
+        {
+          "pdb": "7UXK",
+          "chain": "A",
+          "distance_to_centroid": 4.583263874053955
+        },
+        {
+          "pdb": "1E1V",
+          "chain": "A",
+          "distance_to_centroid": 4.705616474151611
+        },
+        {
+          "pdb": "8ERN",
+          "chain": "A",
+          "distance_to_centroid": 4.89776086807251
+        },
+        {
+          "pdb": "2VTJ",
+          "chain": "A",
+          "distance_to_centroid": 4.900853633880615
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "n_chains_total": 7459,
+  "n_families": 9,
+  "per_family": {
+    "AGC": {
+      "n": 797,
+      "n_kinases": 33,
+      "accuracy": 0.9962358845671268,
+      "f1_macro": 0.7485173261035329,
+      "f1_weighted": 0.9962315261064882,
+      "precision_macro": 0.7488046711752051,
+      "recall_macro": 0.7482325819672131,
+      "cluster_distribution": {
+        "ABAminus": 160,
+        "BBAminus": 19,
+        "BLAminus": 610,
+        "BLAplus": 4,
+        "BLBminus": 1,
+        "BLBplus": 3
+      }
+    },
+    "CAMK": {
+      "n": 1024,
+      "n_kinases": 68,
+      "accuracy": 0.9951171875,
+      "f1_macro": 0.8338532058863499,
+      "f1_weighted": 0.9950557301463683,
+      "precision_macro": 0.839375,
+      "recall_macro": 0.831675974764712,
+      "cluster_distribution": {
+        "ABAminus": 91,
+        "BBAminus": 3,
+        "BLAminus": 879,
+        "BLAplus": 2,
+        "BLBminus": 22,
+        "BLBplus": 17,
+        "BLBtrans": 10
+      }
+    },
+    "CK1": {
+      "n": 192,
+      "n_kinases": 18,
+      "accuracy": 1.0,
+      "f1_macro": 0.375,
+      "f1_weighted": 1.0,
+      "precision_macro": 0.375,
+      "recall_macro": 0.375,
+      "cluster_distribution": {
+        "ABAminus": 11,
+        "BBAminus": 2,
+        "BLAminus": 179
+      }
+    },
+    "CMGC": {
+      "n": 1710,
+      "n_kinases": 54,
+      "accuracy": 0.9947368421052631,
+      "f1_macro": 0.848191685621646,
+      "f1_weighted": 0.994654106879527,
+      "precision_macro": 0.8673991888600784,
+      "recall_macro": 0.8350185050644614,
+      "cluster_distribution": {
+        "ABAminus": 161,
+        "BBAminus": 68,
+        "BLAminus": 995,
+        "BLAplus": 7,
+        "BLBminus": 197,
+        "BLBplus": 153,
+        "BLBtrans": 129
+      }
+    },
+    "NEK": {
+      "n": 5,
+      "n_kinases": 2,
+      "accuracy": 1.0,
+      "f1_macro": 0.25,
+      "f1_weighted": 1.0,
+      "precision_macro": 0.25,
+      "recall_macro": 0.25,
+      "cluster_distribution": {
+        "BABtrans": 4,
+        "BLBminus": 1
+      }
+    },
+    "OTHER": {
+      "n": 290,
+      "n_kinases": 28,
+      "accuracy": 0.996551724137931,
+      "f1_macro": 0.8730378699890895,
+      "f1_weighted": 0.9965694430791151,
+      "precision_macro": 0.8717948717948718,
+      "recall_macro": 0.8743243243243244,
+      "cluster_distribution": {
+        "ABAminus": 28,
+        "BABtrans": 1,
+        "BBAminus": 4,
+        "BLAminus": 185,
+        "BLAplus": 2,
+        "BLBminus": 38,
+        "BLBplus": 32
+      }
+    },
+    "STE": {
+      "n": 480,
+      "n_kinases": 31,
+      "accuracy": 1.0,
+      "f1_macro": 1.0,
+      "f1_weighted": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "cluster_distribution": {
+        "ABAminus": 16,
+        "BABtrans": 2,
+        "BBAminus": 29,
+        "BLAminus": 255,
+        "BLAplus": 8,
+        "BLBminus": 31,
+        "BLBplus": 130,
+        "BLBtrans": 9
+      }
+    },
+    "TKL": {
+      "n": 602,
+      "n_kinases": 30,
+      "accuracy": 0.9983388704318937,
+      "f1_macro": 0.8710754332313966,
+      "f1_weighted": 0.9983280332970966,
+      "precision_macro": 0.8727272727272728,
+      "recall_macro": 0.8695652173913043,
+      "cluster_distribution": {
+        "ABAminus": 7,
+        "BBAminus": 105,
+        "BLAminus": 363,
+        "BLAplus": 49,
+        "BLBminus": 23,
+        "BLBplus": 54,
+        "BLBtrans": 1
+      }
+    },
+    "TYR": {
+      "n": 2359,
+      "n_kinases": 73,
+      "accuracy": 0.9944891903348877,
+      "f1_macro": 0.9875354145572108,
+      "f1_weighted": 0.9944981686081155,
+      "precision_macro": 0.9889668237887304,
+      "recall_macro": 0.9865507653596663,
+      "cluster_distribution": {
+        "ABAminus": 365,
+        "BABtrans": 18,
+        "BBAminus": 347,
+        "BLAminus": 762,
+        "BLAplus": 197,
+        "BLBminus": 65,
+        "BLBplus": 507,
+        "BLBtrans": 98
+      }
+    }
+  },
+  "headline": {
+    "best_family": "STE",
+    "worst_family": "NEK"
+  }
+}

@@ -1,0 +1,2426 @@
+{
+ "A0A0B4J203_HUMAN": {
+  "accession": "A0A0B4J203",
+  "entry_name": "A0A0B4J203_HUMAN",
+  "length": 849,
+  "organism": "Homo sapiens",
+  "primary_gene": "",
+  "reviewed": false
+ },
+ "A0JP11_HUMAN": {
+  "accession": "A0JP11",
+  "entry_name": "A0JP11_HUMAN",
+  "length": 1358,
+  "organism": "Homo sapiens",
+  "primary_gene": "PIK3R4",
+  "reviewed": false
+ },
+ "AAK1_HUMAN": {
+  "accession": "Q2M2I8",
+  "entry_name": "AAK1_HUMAN",
+  "length": 961,
+  "organism": "Homo sapiens",
+  "primary_gene": "AAK1",
+  "reviewed": true
+ },
+ "AAPK1_HUMAN": {
+  "accession": "Q13131",
+  "entry_name": "AAPK1_HUMAN",
+  "length": 559,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKAA1",
+  "reviewed": true
+ },
+ "AAPK2_HUMAN": {
+  "accession": "P54646",
+  "entry_name": "AAPK2_HUMAN",
+  "length": 552,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKAA2",
+  "reviewed": true
+ },
+ "ABL1_HUMAN": {
+  "accession": "P00519",
+  "entry_name": "ABL1_HUMAN",
+  "length": 1130,
+  "organism": "Homo sapiens",
+  "primary_gene": "ABL1",
+  "reviewed": true
+ },
+ "ABL2_HUMAN": {
+  "accession": "P42684",
+  "entry_name": "ABL2_HUMAN",
+  "length": 1182,
+  "organism": "Homo sapiens",
+  "primary_gene": "ABL2",
+  "reviewed": true
+ },
+ "ACK1_HUMAN": {
+  "accession": "Q07912",
+  "entry_name": "ACK1_HUMAN",
+  "length": 1038,
+  "organism": "Homo sapiens",
+  "primary_gene": "TNK2",
+  "reviewed": true
+ },
+ "ACVL1_HUMAN": {
+  "accession": "P37023",
+  "entry_name": "ACVL1_HUMAN",
+  "length": 503,
+  "organism": "Homo sapiens",
+  "primary_gene": "ACVRL1",
+  "reviewed": true
+ },
+ "ACVR1_HUMAN": {
+  "accession": "Q04771",
+  "entry_name": "ACVR1_HUMAN",
+  "length": 509,
+  "organism": "Homo sapiens",
+  "primary_gene": "ACVR1",
+  "reviewed": true
+ },
+ "AKT1_HUMAN": {
+  "accession": "P31749",
+  "entry_name": "AKT1_HUMAN",
+  "length": 480,
+  "organism": "Homo sapiens",
+  "primary_gene": "AKT1",
+  "reviewed": true
+ },
+ "AKT2_HUMAN": {
+  "accession": "P31751",
+  "entry_name": "AKT2_HUMAN",
+  "length": 481,
+  "organism": "Homo sapiens",
+  "primary_gene": "AKT2",
+  "reviewed": true
+ },
+ "ALK_HUMAN": {
+  "accession": "Q9UM73",
+  "entry_name": "ALK_HUMAN",
+  "length": 1620,
+  "organism": "Homo sapiens",
+  "primary_gene": "ALK",
+  "reviewed": true
+ },
+ "ANPRA_HUMAN": {
+  "accession": "P16066",
+  "entry_name": "ANPRA_HUMAN",
+  "length": 1061,
+  "organism": "Homo sapiens",
+  "primary_gene": "NPR1",
+  "reviewed": true
+ },
+ "ARAF_HUMAN": {
+  "accession": "P10398",
+  "entry_name": "ARAF_HUMAN",
+  "length": 606,
+  "organism": "Homo sapiens",
+  "primary_gene": "ARAF",
+  "reviewed": true
+ },
+ "ARBK1_HUMAN": {
+  "accession": "P25098",
+  "entry_name": "ARBK1_HUMAN",
+  "length": 689,
+  "organism": "Homo sapiens",
+  "primary_gene": "GRK2",
+  "reviewed": true
+ },
+ "AURKA_HUMAN": {
+  "accession": "O14965",
+  "entry_name": "AURKA_HUMAN",
+  "length": 403,
+  "organism": "Homo sapiens",
+  "primary_gene": "AURKA",
+  "reviewed": true
+ },
+ "AURKB_HUMAN": {
+  "accession": "Q96GD4",
+  "entry_name": "AURKB_HUMAN",
+  "length": 344,
+  "organism": "Homo sapiens",
+  "primary_gene": "AURKB",
+  "reviewed": true
+ },
+ "AURKC_HUMAN": {
+  "accession": "Q9UQB9",
+  "entry_name": "AURKC_HUMAN",
+  "length": 309,
+  "organism": "Homo sapiens",
+  "primary_gene": "AURKC",
+  "reviewed": true
+ },
+ "AVR2A_HUMAN": {
+  "accession": "P27037",
+  "entry_name": "AVR2A_HUMAN",
+  "length": 513,
+  "organism": "Homo sapiens",
+  "primary_gene": "ACVR2A",
+  "reviewed": true
+ },
+ "AVR2B_HUMAN": {
+  "accession": "Q13705",
+  "entry_name": "AVR2B_HUMAN",
+  "length": 512,
+  "organism": "Homo sapiens",
+  "primary_gene": "ACVR2B",
+  "reviewed": true
+ },
+ "BMP2K_HUMAN": {
+  "accession": "Q9NSY1",
+  "entry_name": "BMP2K_HUMAN",
+  "length": 1161,
+  "organism": "Homo sapiens",
+  "primary_gene": "BMP2K",
+  "reviewed": true
+ },
+ "BMPR2_HUMAN": {
+  "accession": "Q13873",
+  "entry_name": "BMPR2_HUMAN",
+  "length": 1038,
+  "organism": "Homo sapiens",
+  "primary_gene": "BMPR2",
+  "reviewed": true
+ },
+ "BMR1B_HUMAN": {
+  "accession": "O00238",
+  "entry_name": "BMR1B_HUMAN",
+  "length": 502,
+  "organism": "Homo sapiens",
+  "primary_gene": "BMPR1B",
+  "reviewed": true
+ },
+ "BMX_HUMAN": {
+  "accession": "P51813",
+  "entry_name": "BMX_HUMAN",
+  "length": 675,
+  "organism": "Homo sapiens",
+  "primary_gene": "BMX",
+  "reviewed": true
+ },
+ "BRAF_HUMAN": {
+  "accession": "P15056",
+  "entry_name": "BRAF_HUMAN",
+  "length": 766,
+  "organism": "Homo sapiens",
+  "primary_gene": "BRAF",
+  "reviewed": true
+ },
+ "BTK_HUMAN": {
+  "accession": "Q06187",
+  "entry_name": "BTK_HUMAN",
+  "length": 659,
+  "organism": "Homo sapiens",
+  "primary_gene": "BTK",
+  "reviewed": true
+ },
+ "BUB1_HUMAN": {
+  "accession": "O43683",
+  "entry_name": "BUB1_HUMAN",
+  "length": 1085,
+  "organism": "Homo sapiens",
+  "primary_gene": "BUB1",
+  "reviewed": true
+ },
+ "CD11B_HUMAN": {
+  "accession": "P21127",
+  "entry_name": "CD11B_HUMAN",
+  "length": 795,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK11B",
+  "reviewed": true
+ },
+ "CDC7_HUMAN": {
+  "accession": "O00311",
+  "entry_name": "CDC7_HUMAN",
+  "length": 574,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDC7",
+  "reviewed": true
+ },
+ "CDK12_HUMAN": {
+  "accession": "Q9NYV4",
+  "entry_name": "CDK12_HUMAN",
+  "length": 1490,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK12",
+  "reviewed": true
+ },
+ "CDK13_HUMAN": {
+  "accession": "Q14004",
+  "entry_name": "CDK13_HUMAN",
+  "length": 1512,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK13",
+  "reviewed": true
+ },
+ "CDK16_HUMAN": {
+  "accession": "Q00536",
+  "entry_name": "CDK16_HUMAN",
+  "length": 496,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK16",
+  "reviewed": true
+ },
+ "CDK1_HUMAN": {
+  "accession": "O14519",
+  "entry_name": "CDKA1_HUMAN",
+  "length": 115,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK2AP1",
+  "reviewed": true
+ },
+ "CDK2_HUMAN": {
+  "accession": "P24941",
+  "entry_name": "CDK2_HUMAN",
+  "length": 298,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK2",
+  "reviewed": true
+ },
+ "CDK3_HUMAN": {
+  "accession": "Q00526",
+  "entry_name": "CDK3_HUMAN",
+  "length": 305,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK3",
+  "reviewed": true
+ },
+ "CDK4_HUMAN": {
+  "accession": "P11802",
+  "entry_name": "CDK4_HUMAN",
+  "length": 303,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK4",
+  "reviewed": true
+ },
+ "CDK5_HUMAN": {
+  "accession": "Q00535",
+  "entry_name": "CDK5_HUMAN",
+  "length": 292,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK5",
+  "reviewed": true
+ },
+ "CDK6_HUMAN": {
+  "accession": "Q00534",
+  "entry_name": "CDK6_HUMAN",
+  "length": 326,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK6",
+  "reviewed": true
+ },
+ "CDK7_HUMAN": {
+  "accession": "P50613",
+  "entry_name": "CDK7_HUMAN",
+  "length": 346,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK7",
+  "reviewed": true
+ },
+ "CDK8_HUMAN": {
+  "accession": "P49336",
+  "entry_name": "CDK8_HUMAN",
+  "length": 464,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK8",
+  "reviewed": true
+ },
+ "CDK9_HUMAN": {
+  "accession": "P50750",
+  "entry_name": "CDK9_HUMAN",
+  "length": 372,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDK9",
+  "reviewed": true
+ },
+ "CDKL1_HUMAN": {
+  "accession": "Q00532",
+  "entry_name": "CDKL1_HUMAN",
+  "length": 357,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDKL1",
+  "reviewed": true
+ },
+ "CDKL2_HUMAN": {
+  "accession": "Q92772",
+  "entry_name": "CDKL2_HUMAN",
+  "length": 493,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDKL2",
+  "reviewed": true
+ },
+ "CDKL3_HUMAN": {
+  "accession": "Q8IVW4",
+  "entry_name": "CDKL3_HUMAN",
+  "length": 592,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDKL3",
+  "reviewed": true
+ },
+ "CDKL5_HUMAN": {
+  "accession": "O76039",
+  "entry_name": "CDKL5_HUMAN",
+  "length": 960,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDKL5",
+  "reviewed": true
+ },
+ "CHK1_HUMAN": {
+  "accession": "O14757",
+  "entry_name": "CHK1_HUMAN",
+  "length": 476,
+  "organism": "Homo sapiens",
+  "primary_gene": "CHEK1",
+  "reviewed": true
+ },
+ "CHK2_HUMAN": {
+  "accession": "O96017",
+  "entry_name": "CHK2_HUMAN",
+  "length": 543,
+  "organism": "Homo sapiens",
+  "primary_gene": "CHEK2",
+  "reviewed": true
+ },
+ "CLK1_HUMAN": {
+  "accession": "P49759",
+  "entry_name": "CLK1_HUMAN",
+  "length": 484,
+  "organism": "Homo sapiens",
+  "primary_gene": "CLK1",
+  "reviewed": true
+ },
+ "CLK2_HUMAN": {
+  "accession": "P49760",
+  "entry_name": "CLK2_HUMAN",
+  "length": 499,
+  "organism": "Homo sapiens",
+  "primary_gene": "CLK2",
+  "reviewed": true
+ },
+ "CLK3_HUMAN": {
+  "accession": "P49761",
+  "entry_name": "CLK3_HUMAN",
+  "length": 490,
+  "organism": "Homo sapiens",
+  "primary_gene": "CLK3",
+  "reviewed": true
+ },
+ "CLK4_HUMAN": {
+  "accession": "Q9HAZ1",
+  "entry_name": "CLK4_HUMAN",
+  "length": 481,
+  "organism": "Homo sapiens",
+  "primary_gene": "CLK4",
+  "reviewed": true
+ },
+ "CSF1R_HUMAN": {
+  "accession": "P07333",
+  "entry_name": "CSF1R_HUMAN",
+  "length": 972,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSF1R",
+  "reviewed": true
+ },
+ "CSK21_HUMAN": {
+  "accession": "P68400",
+  "entry_name": "CSK21_HUMAN",
+  "length": 391,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK2A1",
+  "reviewed": true
+ },
+ "CSK22_HUMAN": {
+  "accession": "P19784",
+  "entry_name": "CSK22_HUMAN",
+  "length": 350,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK2A2",
+  "reviewed": true
+ },
+ "CSKP_HUMAN": {
+  "accession": "O14936",
+  "entry_name": "CSKP_HUMAN",
+  "length": 926,
+  "organism": "Homo sapiens",
+  "primary_gene": "CASK",
+  "reviewed": true
+ },
+ "CSK_HUMAN": {
+  "accession": "P41240",
+  "entry_name": "CSK_HUMAN",
+  "length": 450,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSK",
+  "reviewed": true
+ },
+ "D6R938_HUMAN": {
+  "accession": "D6R938",
+  "entry_name": "D6R938_HUMAN",
+  "length": 498,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK2D",
+  "reviewed": false
+ },
+ "DAPK1_HUMAN": {
+  "accession": "P53355",
+  "entry_name": "DAPK1_HUMAN",
+  "length": 1430,
+  "organism": "Homo sapiens",
+  "primary_gene": "DAPK1",
+  "reviewed": true
+ },
+ "DAPK2_HUMAN": {
+  "accession": "Q9UIK4",
+  "entry_name": "DAPK2_HUMAN",
+  "length": 370,
+  "organism": "Homo sapiens",
+  "primary_gene": "DAPK2",
+  "reviewed": true
+ },
+ "DAPK3_HUMAN": {
+  "accession": "O43293",
+  "entry_name": "DAPK3_HUMAN",
+  "length": 454,
+  "organism": "Homo sapiens",
+  "primary_gene": "DAPK3",
+  "reviewed": true
+ },
+ "DCLK1_HUMAN": {
+  "accession": "O15075",
+  "entry_name": "DCLK1_HUMAN",
+  "length": 740,
+  "organism": "Homo sapiens",
+  "primary_gene": "DCLK1",
+  "reviewed": true
+ },
+ "DDR1_HUMAN": {
+  "accession": "Q08345",
+  "entry_name": "DDR1_HUMAN",
+  "length": 913,
+  "organism": "Homo sapiens",
+  "primary_gene": "DDR1",
+  "reviewed": true
+ },
+ "DDR2_HUMAN": {
+  "accession": "Q16832",
+  "entry_name": "DDR2_HUMAN",
+  "length": 855,
+  "organism": "Homo sapiens",
+  "primary_gene": "DDR2",
+  "reviewed": true
+ },
+ "DMPK_HUMAN": {
+  "accession": "Q09013",
+  "entry_name": "DMPK_HUMAN",
+  "length": 629,
+  "organism": "Homo sapiens",
+  "primary_gene": "DMPK",
+  "reviewed": true
+ },
+ "DYR1A_HUMAN": {
+  "accession": "Q13627",
+  "entry_name": "DYR1A_HUMAN",
+  "length": 763,
+  "organism": "Homo sapiens",
+  "primary_gene": "DYRK1A",
+  "reviewed": true
+ },
+ "DYR1B_HUMAN": {
+  "accession": "Q9Y463",
+  "entry_name": "DYR1B_HUMAN",
+  "length": 629,
+  "organism": "Homo sapiens",
+  "primary_gene": "DYRK1B",
+  "reviewed": true
+ },
+ "DYRK2_HUMAN": {
+  "accession": "Q92630",
+  "entry_name": "DYRK2_HUMAN",
+  "length": 601,
+  "organism": "Homo sapiens",
+  "primary_gene": "DYRK2",
+  "reviewed": true
+ },
+ "DYRK3_HUMAN": {
+  "accession": "O43781",
+  "entry_name": "DYRK3_HUMAN",
+  "length": 588,
+  "organism": "Homo sapiens",
+  "primary_gene": "DYRK3",
+  "reviewed": true
+ },
+ "E2AK2_HUMAN": {
+  "accession": "P19525",
+  "entry_name": "E2AK2_HUMAN",
+  "length": 551,
+  "organism": "Homo sapiens",
+  "primary_gene": "EIF2AK2",
+  "reviewed": true
+ },
+ "E2AK3_HUMAN": {
+  "accession": "Q9NZJ5",
+  "entry_name": "E2AK3_HUMAN",
+  "length": 1116,
+  "organism": "Homo sapiens",
+  "primary_gene": "EIF2AK3",
+  "reviewed": true
+ },
+ "E2AK4_HUMAN": {
+  "accession": "Q9P2K8",
+  "entry_name": "E2AK4_HUMAN",
+  "length": 1649,
+  "organism": "Homo sapiens",
+  "primary_gene": "EIF2AK4",
+  "reviewed": true
+ },
+ "EGFR_HUMAN": {
+  "accession": "P00533",
+  "entry_name": "EGFR_HUMAN",
+  "length": 1210,
+  "organism": "Homo sapiens",
+  "primary_gene": "EGFR",
+  "reviewed": true
+ },
+ "EPHA2_HUMAN": {
+  "accession": "P29317",
+  "entry_name": "EPHA2_HUMAN",
+  "length": 976,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHA2",
+  "reviewed": true
+ },
+ "EPHA3_HUMAN": {
+  "accession": "P29320",
+  "entry_name": "EPHA3_HUMAN",
+  "length": 983,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHA3",
+  "reviewed": true
+ },
+ "EPHA5_HUMAN": {
+  "accession": "P54756",
+  "entry_name": "EPHA5_HUMAN",
+  "length": 1037,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHA5",
+  "reviewed": true
+ },
+ "EPHA7_HUMAN": {
+  "accession": "Q15375",
+  "entry_name": "EPHA7_HUMAN",
+  "length": 998,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHA7",
+  "reviewed": true
+ },
+ "EPHA8_HUMAN": {
+  "accession": "P29322",
+  "entry_name": "EPHA8_HUMAN",
+  "length": 1005,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHA8",
+  "reviewed": true
+ },
+ "EPHB1_HUMAN": {
+  "accession": "P54762",
+  "entry_name": "EPHB1_HUMAN",
+  "length": 984,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHB1",
+  "reviewed": true
+ },
+ "EPHB2_HUMAN": {
+  "accession": "P29323",
+  "entry_name": "EPHB2_HUMAN",
+  "length": 1055,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHB2",
+  "reviewed": true
+ },
+ "EPHB3_HUMAN": {
+  "accession": "P54753",
+  "entry_name": "EPHB3_HUMAN",
+  "length": 998,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHB3",
+  "reviewed": true
+ },
+ "EPHB4_HUMAN": {
+  "accession": "P54760",
+  "entry_name": "EPHB4_HUMAN",
+  "length": 987,
+  "organism": "Homo sapiens",
+  "primary_gene": "EPHB4",
+  "reviewed": true
+ },
+ "ERBB2_HUMAN": {
+  "accession": "P04626",
+  "entry_name": "ERBB2_HUMAN",
+  "length": 1255,
+  "organism": "Homo sapiens",
+  "primary_gene": "ERBB2",
+  "reviewed": true
+ },
+ "ERBB3_HUMAN": {
+  "accession": "P21860",
+  "entry_name": "ERBB3_HUMAN",
+  "length": 1342,
+  "organism": "Homo sapiens",
+  "primary_gene": "ERBB3",
+  "reviewed": true
+ },
+ "ERBB4_HUMAN": {
+  "accession": "Q15303",
+  "entry_name": "ERBB4_HUMAN",
+  "length": 1308,
+  "organism": "Homo sapiens",
+  "primary_gene": "ERBB4",
+  "reviewed": true
+ },
+ "ERN1_HUMAN": {
+  "accession": "O75460",
+  "entry_name": "ERN1_HUMAN",
+  "length": 977,
+  "organism": "Homo sapiens",
+  "primary_gene": "ERN1",
+  "reviewed": true
+ },
+ "FAK1_HUMAN": {
+  "accession": "Q05397",
+  "entry_name": "FAK1_HUMAN",
+  "length": 1052,
+  "organism": "Homo sapiens",
+  "primary_gene": "PTK2",
+  "reviewed": true
+ },
+ "FAK2_HUMAN": {
+  "accession": "Q14289",
+  "entry_name": "FAK2_HUMAN",
+  "length": 1009,
+  "organism": "Homo sapiens",
+  "primary_gene": "PTK2B",
+  "reviewed": true
+ },
+ "FES_HUMAN": {
+  "accession": "P07332",
+  "entry_name": "FES_HUMAN",
+  "length": 822,
+  "organism": "Homo sapiens",
+  "primary_gene": "FES",
+  "reviewed": true
+ },
+ "FGFR1_HUMAN": {
+  "accession": "P11362",
+  "entry_name": "FGFR1_HUMAN",
+  "length": 822,
+  "organism": "Homo sapiens",
+  "primary_gene": "FGFR1",
+  "reviewed": true
+ },
+ "FGFR2_HUMAN": {
+  "accession": "P21802",
+  "entry_name": "FGFR2_HUMAN",
+  "length": 821,
+  "organism": "Homo sapiens",
+  "primary_gene": "FGFR2",
+  "reviewed": true
+ },
+ "FGFR3_HUMAN": {
+  "accession": "P22607",
+  "entry_name": "FGFR3_HUMAN",
+  "length": 806,
+  "organism": "Homo sapiens",
+  "primary_gene": "FGFR3",
+  "reviewed": true
+ },
+ "FGFR4_HUMAN": {
+  "accession": "P22455",
+  "entry_name": "FGFR4_HUMAN",
+  "length": 802,
+  "organism": "Homo sapiens",
+  "primary_gene": "FGFR4",
+  "reviewed": true
+ },
+ "FGR_HUMAN": {
+  "accession": "P09769",
+  "entry_name": "FGR_HUMAN",
+  "length": 529,
+  "organism": "Homo sapiens",
+  "primary_gene": "FGR",
+  "reviewed": true
+ },
+ "FLT3_HUMAN": {
+  "accession": "P36888",
+  "entry_name": "FLT3_HUMAN",
+  "length": 993,
+  "organism": "Homo sapiens",
+  "primary_gene": "FLT3",
+  "reviewed": true
+ },
+ "FYN_HUMAN": {
+  "accession": "P06241",
+  "entry_name": "FYN_HUMAN",
+  "length": 537,
+  "organism": "Homo sapiens",
+  "primary_gene": "FYN",
+  "reviewed": true
+ },
+ "GAK_HUMAN": {
+  "accession": "O14976",
+  "entry_name": "GAK_HUMAN",
+  "length": 1311,
+  "organism": "Homo sapiens",
+  "primary_gene": "GAK",
+  "reviewed": true
+ },
+ "GRK4_HUMAN": {
+  "accession": "P32298",
+  "entry_name": "GRK4_HUMAN",
+  "length": 578,
+  "organism": "Homo sapiens",
+  "primary_gene": "GRK4",
+  "reviewed": true
+ },
+ "GRK5_HUMAN": {
+  "accession": "P34947",
+  "entry_name": "GRK5_HUMAN",
+  "length": 590,
+  "organism": "Homo sapiens",
+  "primary_gene": "GRK5",
+  "reviewed": true
+ },
+ "GRK6_HUMAN": {
+  "accession": "P43250",
+  "entry_name": "GRK6_HUMAN",
+  "length": 576,
+  "organism": "Homo sapiens",
+  "primary_gene": "GRK6",
+  "reviewed": true
+ },
+ "GSK3A_HUMAN": {
+  "accession": "P49840",
+  "entry_name": "GSK3A_HUMAN",
+  "length": 483,
+  "organism": "Homo sapiens",
+  "primary_gene": "GSK3A",
+  "reviewed": true
+ },
+ "GSK3B_HUMAN": {
+  "accession": "P49841",
+  "entry_name": "GSK3B_HUMAN",
+  "length": 420,
+  "organism": "Homo sapiens",
+  "primary_gene": "GSK3B",
+  "reviewed": true
+ },
+ "GUC2C_HUMAN": {
+  "accession": "P25092",
+  "entry_name": "GUC2C_HUMAN",
+  "length": 1073,
+  "organism": "Homo sapiens",
+  "primary_gene": "GUCY2C",
+  "reviewed": true
+ },
+ "GWL_HUMAN": {
+  "accession": "Q96GX5",
+  "entry_name": "GWL_HUMAN",
+  "length": 879,
+  "organism": "Homo sapiens",
+  "primary_gene": "MASTL",
+  "reviewed": true
+ },
+ "HASP_HUMAN": {
+  "accession": "Q8TF76",
+  "entry_name": "HASP_HUMAN",
+  "length": 798,
+  "organism": "Homo sapiens",
+  "primary_gene": "HASPIN",
+  "reviewed": true
+ },
+ "HCK_HUMAN": {
+  "accession": "P08631",
+  "entry_name": "HCK_HUMAN",
+  "length": 526,
+  "organism": "Homo sapiens",
+  "primary_gene": "HCK",
+  "reviewed": true
+ },
+ "HIPK2_HUMAN": {
+  "accession": "Q9H2X6",
+  "entry_name": "HIPK2_HUMAN",
+  "length": 1198,
+  "organism": "Homo sapiens",
+  "primary_gene": "HIPK2",
+  "reviewed": true
+ },
+ "HIPK3_HUMAN": {
+  "accession": "Q9H422",
+  "entry_name": "HIPK3_HUMAN",
+  "length": 1215,
+  "organism": "Homo sapiens",
+  "primary_gene": "HIPK3",
+  "reviewed": true
+ },
+ "IGF1R_HUMAN": {
+  "accession": "P08069",
+  "entry_name": "IGF1R_HUMAN",
+  "length": 1367,
+  "organism": "Homo sapiens",
+  "primary_gene": "IGF1R",
+  "reviewed": true
+ },
+ "IKKA_HUMAN": {
+  "accession": "O15111",
+  "entry_name": "IKKA_HUMAN",
+  "length": 745,
+  "organism": "Homo sapiens",
+  "primary_gene": "CHUK",
+  "reviewed": true
+ },
+ "IKKB_HUMAN": {
+  "accession": "O14920",
+  "entry_name": "IKKB_HUMAN",
+  "length": 756,
+  "organism": "Homo sapiens",
+  "primary_gene": "IKBKB",
+  "reviewed": true
+ },
+ "ILK_HUMAN": {
+  "accession": "Q13418",
+  "entry_name": "ILK_HUMAN",
+  "length": 452,
+  "organism": "Homo sapiens",
+  "primary_gene": "ILK",
+  "reviewed": true
+ },
+ "INSR_HUMAN": {
+  "accession": "P06213",
+  "entry_name": "INSR_HUMAN",
+  "length": 1382,
+  "organism": "Homo sapiens",
+  "primary_gene": "INSR",
+  "reviewed": true
+ },
+ "IRAK1_HUMAN": {
+  "accession": "P51617",
+  "entry_name": "IRAK1_HUMAN",
+  "length": 712,
+  "organism": "Homo sapiens",
+  "primary_gene": "IRAK1",
+  "reviewed": true
+ },
+ "IRAK3_HUMAN": {
+  "accession": "Q9Y616",
+  "entry_name": "IRAK3_HUMAN",
+  "length": 596,
+  "organism": "Homo sapiens",
+  "primary_gene": "IRAK3",
+  "reviewed": true
+ },
+ "IRAK4_HUMAN": {
+  "accession": "Q9NWZ3",
+  "entry_name": "IRAK4_HUMAN",
+  "length": 460,
+  "organism": "Homo sapiens",
+  "primary_gene": "IRAK4",
+  "reviewed": true
+ },
+ "ITK_HUMAN": {
+  "accession": "Q08881",
+  "entry_name": "ITK_HUMAN",
+  "length": 620,
+  "organism": "Homo sapiens",
+  "primary_gene": "ITK",
+  "reviewed": true
+ },
+ "JAK1_HUMAN": {
+  "accession": "P23458",
+  "entry_name": "JAK1_HUMAN",
+  "length": 1154,
+  "organism": "Homo sapiens",
+  "primary_gene": "JAK1",
+  "reviewed": true
+ },
+ "JAK2_HUMAN": {
+  "accession": "O60674",
+  "entry_name": "JAK2_HUMAN",
+  "length": 1132,
+  "organism": "Homo sapiens",
+  "primary_gene": "JAK2",
+  "reviewed": true
+ },
+ "JAK3_HUMAN": {
+  "accession": "P52333",
+  "entry_name": "JAK3_HUMAN",
+  "length": 1124,
+  "organism": "Homo sapiens",
+  "primary_gene": "JAK3",
+  "reviewed": true
+ },
+ "KAPCA_HUMAN": {
+  "accession": "P17612",
+  "entry_name": "KAPCA_HUMAN",
+  "length": 351,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKACA",
+  "reviewed": true
+ },
+ "KC1A_HUMAN": {
+  "accession": "P48729",
+  "entry_name": "KC1A_HUMAN",
+  "length": 337,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK1A1",
+  "reviewed": true
+ },
+ "KC1D_HUMAN": {
+  "accession": "P48730",
+  "entry_name": "KC1D_HUMAN",
+  "length": 415,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK1D",
+  "reviewed": true
+ },
+ "KC1E_HUMAN": {
+  "accession": "P49674",
+  "entry_name": "KC1E_HUMAN",
+  "length": 416,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK1E",
+  "reviewed": true
+ },
+ "KC1G1_HUMAN": {
+  "accession": "Q9HCP0",
+  "entry_name": "KC1G1_HUMAN",
+  "length": 422,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK1G1",
+  "reviewed": true
+ },
+ "KC1G2_HUMAN": {
+  "accession": "P78368",
+  "entry_name": "KC1G2_HUMAN",
+  "length": 415,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK1G2",
+  "reviewed": true
+ },
+ "KC1G3_HUMAN": {
+  "accession": "Q9Y6M4",
+  "entry_name": "KC1G3_HUMAN",
+  "length": 447,
+  "organism": "Homo sapiens",
+  "primary_gene": "CSNK1G3",
+  "reviewed": true
+ },
+ "KCC1A_HUMAN": {
+  "accession": "Q14012",
+  "entry_name": "KCC1A_HUMAN",
+  "length": 370,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK1",
+  "reviewed": true
+ },
+ "KCC1D_HUMAN": {
+  "accession": "Q8IU85",
+  "entry_name": "KCC1D_HUMAN",
+  "length": 385,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK1D",
+  "reviewed": true
+ },
+ "KCC1G_HUMAN": {
+  "accession": "Q96NX5",
+  "entry_name": "KCC1G_HUMAN",
+  "length": 476,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK1G",
+  "reviewed": true
+ },
+ "KCC2A_HUMAN": {
+  "accession": "Q9UQM7",
+  "entry_name": "KCC2A_HUMAN",
+  "length": 478,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK2A",
+  "reviewed": true
+ },
+ "KCC2B_HUMAN": {
+  "accession": "Q13554",
+  "entry_name": "KCC2B_HUMAN",
+  "length": 666,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK2B",
+  "reviewed": true
+ },
+ "KCC2D_HUMAN": {
+  "accession": "Q13557",
+  "entry_name": "KCC2D_HUMAN",
+  "length": 499,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK2D",
+  "reviewed": true
+ },
+ "KCC2G_HUMAN": {
+  "accession": "Q13555",
+  "entry_name": "KCC2G_HUMAN",
+  "length": 558,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK2G",
+  "reviewed": true
+ },
+ "KCC4_HUMAN": {
+  "accession": "Q16566",
+  "entry_name": "KCC4_HUMAN",
+  "length": 473,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMK4",
+  "reviewed": true
+ },
+ "KGP1_HUMAN": {
+  "accession": "Q13976",
+  "entry_name": "KGP1_HUMAN",
+  "length": 671,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKG1",
+  "reviewed": true
+ },
+ "KIT_HUMAN": {
+  "accession": "P10721",
+  "entry_name": "KIT_HUMAN",
+  "length": 976,
+  "organism": "Homo sapiens",
+  "primary_gene": "KIT",
+  "reviewed": true
+ },
+ "KKCC1_HUMAN": {
+  "accession": "Q8N5S9",
+  "entry_name": "KKCC1_HUMAN",
+  "length": 505,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMKK1",
+  "reviewed": true
+ },
+ "KKCC2_HUMAN": {
+  "accession": "Q96RR4",
+  "entry_name": "KKCC2_HUMAN",
+  "length": 588,
+  "organism": "Homo sapiens",
+  "primary_gene": "CAMKK2",
+  "reviewed": true
+ },
+ "KPCA_HUMAN": {
+  "accession": "P17252",
+  "entry_name": "KPCA_HUMAN",
+  "length": 672,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKCA",
+  "reviewed": true
+ },
+ "KPCB_HUMAN": {
+  "accession": "P05771",
+  "entry_name": "KPCB_HUMAN",
+  "length": 671,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKCB",
+  "reviewed": true
+ },
+ "KPCI_HUMAN": {
+  "accession": "P41743",
+  "entry_name": "KPCI_HUMAN",
+  "length": 596,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKCI",
+  "reviewed": true
+ },
+ "KPCL_HUMAN": {
+  "accession": "P24723",
+  "entry_name": "KPCL_HUMAN",
+  "length": 683,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKCH",
+  "reviewed": true
+ },
+ "KPCT_HUMAN": {
+  "accession": "Q04759",
+  "entry_name": "KPCT_HUMAN",
+  "length": 706,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRKCQ",
+  "reviewed": true
+ },
+ "KS6A1_HUMAN": {
+  "accession": "Q15418",
+  "entry_name": "KS6A1_HUMAN",
+  "length": 735,
+  "organism": "Homo sapiens",
+  "primary_gene": "RPS6KA1",
+  "reviewed": true
+ },
+ "KS6A3_HUMAN": {
+  "accession": "P51812",
+  "entry_name": "KS6A3_HUMAN",
+  "length": 740,
+  "organism": "Homo sapiens",
+  "primary_gene": "RPS6KA3",
+  "reviewed": true
+ },
+ "KS6A5_HUMAN": {
+  "accession": "O75582",
+  "entry_name": "KS6A5_HUMAN",
+  "length": 802,
+  "organism": "Homo sapiens",
+  "primary_gene": "RPS6KA5",
+  "reviewed": true
+ },
+ "KS6A6_HUMAN": {
+  "accession": "Q9UK32",
+  "entry_name": "KS6A6_HUMAN",
+  "length": 745,
+  "organism": "Homo sapiens",
+  "primary_gene": "RPS6KA6",
+  "reviewed": true
+ },
+ "KS6B1_HUMAN": {
+  "accession": "P23443",
+  "entry_name": "KS6B1_HUMAN",
+  "length": 525,
+  "organism": "Homo sapiens",
+  "primary_gene": "RPS6KB1",
+  "reviewed": true
+ },
+ "KSR1_HUMAN": {
+  "accession": "Q8IVT5",
+  "entry_name": "KSR1_HUMAN",
+  "length": 923,
+  "organism": "Homo sapiens",
+  "primary_gene": "KSR1",
+  "reviewed": true
+ },
+ "KSR2_HUMAN": {
+  "accession": "Q6VAB6",
+  "entry_name": "KSR2_HUMAN",
+  "length": 950,
+  "organism": "Homo sapiens",
+  "primary_gene": "KSR2",
+  "reviewed": true
+ },
+ "KSYK_HUMAN": {
+  "accession": "P43405",
+  "entry_name": "KSYK_HUMAN",
+  "length": 635,
+  "organism": "Homo sapiens",
+  "primary_gene": "SYK",
+  "reviewed": true
+ },
+ "LCK_HUMAN": {
+  "accession": "P06239",
+  "entry_name": "LCK_HUMAN",
+  "length": 509,
+  "organism": "Homo sapiens",
+  "primary_gene": "LCK",
+  "reviewed": true
+ },
+ "LIMK1_HUMAN": {
+  "accession": "P53667",
+  "entry_name": "LIMK1_HUMAN",
+  "length": 647,
+  "organism": "Homo sapiens",
+  "primary_gene": "LIMK1",
+  "reviewed": true
+ },
+ "LIMK2_HUMAN": {
+  "accession": "P53671",
+  "entry_name": "LIMK2_HUMAN",
+  "length": 638,
+  "organism": "Homo sapiens",
+  "primary_gene": "LIMK2",
+  "reviewed": true
+ },
+ "LMTK3_HUMAN": {
+  "accession": "Q96Q04",
+  "entry_name": "LMTK3_HUMAN",
+  "length": 1460,
+  "organism": "Homo sapiens",
+  "primary_gene": "LMTK3",
+  "reviewed": true
+ },
+ "LRRK1_HUMAN": {
+  "accession": "Q38SD2",
+  "entry_name": "LRRK1_HUMAN",
+  "length": 2015,
+  "organism": "Homo sapiens",
+  "primary_gene": "LRRK1",
+  "reviewed": true
+ },
+ "LRRK2_HUMAN": {
+  "accession": "Q5S007",
+  "entry_name": "LRRK2_HUMAN",
+  "length": 2527,
+  "organism": "Homo sapiens",
+  "primary_gene": "LRRK2",
+  "reviewed": true
+ },
+ "LYN_HUMAN": {
+  "accession": "P07948",
+  "entry_name": "LYN_HUMAN",
+  "length": 512,
+  "organism": "Homo sapiens",
+  "primary_gene": "LYN",
+  "reviewed": true
+ },
+ "M3K12_HUMAN": {
+  "accession": "Q12852",
+  "entry_name": "M3K12_HUMAN",
+  "length": 859,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K12",
+  "reviewed": true
+ },
+ "M3K14_HUMAN": {
+  "accession": "Q99558",
+  "entry_name": "M3K14_HUMAN",
+  "length": 947,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K14",
+  "reviewed": true
+ },
+ "M3K20_HUMAN": {
+  "accession": "Q9NYL2",
+  "entry_name": "M3K20_HUMAN",
+  "length": 800,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K20",
+  "reviewed": true
+ },
+ "M3K21_HUMAN": {
+  "accession": "Q5TCX8",
+  "entry_name": "M3K21_HUMAN",
+  "length": 1036,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K21",
+  "reviewed": true
+ },
+ "M3K2_HUMAN": {
+  "accession": "Q9Y2U5",
+  "entry_name": "M3K2_HUMAN",
+  "length": 619,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K2",
+  "reviewed": true
+ },
+ "M3K5_HUMAN": {
+  "accession": "Q99683",
+  "entry_name": "M3K5_HUMAN",
+  "length": 1374,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K5",
+  "reviewed": true
+ },
+ "M3K7_HUMAN": {
+  "accession": "O43318",
+  "entry_name": "M3K7_HUMAN",
+  "length": 606,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K7",
+  "reviewed": true
+ },
+ "M3K8_HUMAN": {
+  "accession": "P41279",
+  "entry_name": "M3K8_HUMAN",
+  "length": 467,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K8",
+  "reviewed": true
+ },
+ "M3K9_HUMAN": {
+  "accession": "P80192",
+  "entry_name": "M3K9_HUMAN",
+  "length": 1104,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP3K9",
+  "reviewed": true
+ },
+ "M4K1_HUMAN": {
+  "accession": "Q92918",
+  "entry_name": "M4K1_HUMAN",
+  "length": 833,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP4K1",
+  "reviewed": true
+ },
+ "M4K3_HUMAN": {
+  "accession": "Q8IVH8",
+  "entry_name": "M4K3_HUMAN",
+  "length": 894,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP4K3",
+  "reviewed": true
+ },
+ "M4K4_HUMAN": {
+  "accession": "O95819",
+  "entry_name": "M4K4_HUMAN",
+  "length": 1239,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP4K4",
+  "reviewed": true
+ },
+ "MAPK2_HUMAN": {
+  "accession": "P49137",
+  "entry_name": "MAPK2_HUMAN",
+  "length": 400,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPKAPK2",
+  "reviewed": true
+ },
+ "MAPK3_HUMAN": {
+  "accession": "Q16644",
+  "entry_name": "MAPK3_HUMAN",
+  "length": 382,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPKAPK3",
+  "reviewed": true
+ },
+ "MARK1_HUMAN": {
+  "accession": "Q9P0L2",
+  "entry_name": "MARK1_HUMAN",
+  "length": 795,
+  "organism": "Homo sapiens",
+  "primary_gene": "MARK1",
+  "reviewed": true
+ },
+ "MARK2_HUMAN": {
+  "accession": "Q7KZI7",
+  "entry_name": "MARK2_HUMAN",
+  "length": 788,
+  "organism": "Homo sapiens",
+  "primary_gene": "MARK2",
+  "reviewed": true
+ },
+ "MARK3_HUMAN": {
+  "accession": "P27448",
+  "entry_name": "MARK3_HUMAN",
+  "length": 753,
+  "organism": "Homo sapiens",
+  "primary_gene": "MARK3",
+  "reviewed": true
+ },
+ "MARK4_HUMAN": {
+  "accession": "Q96L34",
+  "entry_name": "MARK4_HUMAN",
+  "length": 752,
+  "organism": "Homo sapiens",
+  "primary_gene": "MARK4",
+  "reviewed": true
+ },
+ "MELK_HUMAN": {
+  "accession": "Q14680",
+  "entry_name": "MELK_HUMAN",
+  "length": 651,
+  "organism": "Homo sapiens",
+  "primary_gene": "MELK",
+  "reviewed": true
+ },
+ "MERTK_HUMAN": {
+  "accession": "Q12866",
+  "entry_name": "MERTK_HUMAN",
+  "length": 999,
+  "organism": "Homo sapiens",
+  "primary_gene": "MERTK",
+  "reviewed": true
+ },
+ "MET_HUMAN": {
+  "accession": "P08581",
+  "entry_name": "MET_HUMAN",
+  "length": 1390,
+  "organism": "Homo sapiens",
+  "primary_gene": "MET",
+  "reviewed": true
+ },
+ "MK01_HUMAN": {
+  "accession": "P28482",
+  "entry_name": "MK01_HUMAN",
+  "length": 360,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK1",
+  "reviewed": true
+ },
+ "MK03_HUMAN": {
+  "accession": "P27361",
+  "entry_name": "MK03_HUMAN",
+  "length": 379,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK3",
+  "reviewed": true
+ },
+ "MK06_HUMAN": {
+  "accession": "Q16659",
+  "entry_name": "MK06_HUMAN",
+  "length": 721,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK6",
+  "reviewed": true
+ },
+ "MK07_HUMAN": {
+  "accession": "Q13164",
+  "entry_name": "MK07_HUMAN",
+  "length": 816,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK7",
+  "reviewed": true
+ },
+ "MK08_HUMAN": {
+  "accession": "P45983",
+  "entry_name": "MK08_HUMAN",
+  "length": 427,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK8",
+  "reviewed": true
+ },
+ "MK09_HUMAN": {
+  "accession": "P45984",
+  "entry_name": "MK09_HUMAN",
+  "length": 424,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK9",
+  "reviewed": true
+ },
+ "MK10_HUMAN": {
+  "accession": "P53779",
+  "entry_name": "MK10_HUMAN",
+  "length": 464,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK10",
+  "reviewed": true
+ },
+ "MK11_HUMAN": {
+  "accession": "Q15759",
+  "entry_name": "MK11_HUMAN",
+  "length": 364,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK11",
+  "reviewed": true
+ },
+ "MK12_HUMAN": {
+  "accession": "P53778",
+  "entry_name": "MK12_HUMAN",
+  "length": 367,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK12",
+  "reviewed": true
+ },
+ "MK13_HUMAN": {
+  "accession": "O15264",
+  "entry_name": "MK13_HUMAN",
+  "length": 365,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK13",
+  "reviewed": true
+ },
+ "MK14_HUMAN": {
+  "accession": "Q16539",
+  "entry_name": "MK14_HUMAN",
+  "length": 360,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAPK14",
+  "reviewed": true
+ },
+ "MKNK1_HUMAN": {
+  "accession": "Q9BUB5",
+  "entry_name": "MKNK1_HUMAN",
+  "length": 465,
+  "organism": "Homo sapiens",
+  "primary_gene": "MKNK1",
+  "reviewed": true
+ },
+ "MKNK2_HUMAN": {
+  "accession": "Q9HBH9",
+  "entry_name": "MKNK2_HUMAN",
+  "length": 465,
+  "organism": "Homo sapiens",
+  "primary_gene": "MKNK2",
+  "reviewed": true
+ },
+ "MLKL_HUMAN": {
+  "accession": "Q8NB16",
+  "entry_name": "MLKL_HUMAN",
+  "length": 471,
+  "organism": "Homo sapiens",
+  "primary_gene": "MLKL",
+  "reviewed": true
+ },
+ "MP2K1_HUMAN": {
+  "accession": "Q02750",
+  "entry_name": "MP2K1_HUMAN",
+  "length": 393,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP2K1",
+  "reviewed": true
+ },
+ "MP2K2_HUMAN": {
+  "accession": "P36507",
+  "entry_name": "MP2K2_HUMAN",
+  "length": 400,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP2K2",
+  "reviewed": true
+ },
+ "MP2K4_HUMAN": {
+  "accession": "P45985",
+  "entry_name": "MP2K4_HUMAN",
+  "length": 399,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP2K4",
+  "reviewed": true
+ },
+ "MP2K6_HUMAN": {
+  "accession": "P52564",
+  "entry_name": "MP2K6_HUMAN",
+  "length": 334,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP2K6",
+  "reviewed": true
+ },
+ "MP2K7_HUMAN": {
+  "accession": "O14733",
+  "entry_name": "MP2K7_HUMAN",
+  "length": 419,
+  "organism": "Homo sapiens",
+  "primary_gene": "MAP2K7",
+  "reviewed": true
+ },
+ "MRCKB_HUMAN": {
+  "accession": "Q9Y5S2",
+  "entry_name": "MRCKB_HUMAN",
+  "length": 1711,
+  "organism": "Homo sapiens",
+  "primary_gene": "CDC42BPB",
+  "reviewed": true
+ },
+ "MYLK4_HUMAN": {
+  "accession": "Q86YV6",
+  "entry_name": "MYLK4_HUMAN",
+  "length": 388,
+  "organism": "Homo sapiens",
+  "primary_gene": "MYLK4",
+  "reviewed": true
+ },
+ "NEK1_HUMAN": {
+  "accession": "Q96PY6",
+  "entry_name": "NEK1_HUMAN",
+  "length": 1258,
+  "organism": "Homo sapiens",
+  "primary_gene": "NEK1",
+  "reviewed": true
+ },
+ "NEK2_HUMAN": {
+  "accession": "P51955",
+  "entry_name": "NEK2_HUMAN",
+  "length": 445,
+  "organism": "Homo sapiens",
+  "primary_gene": "NEK2",
+  "reviewed": true
+ },
+ "NEK7_HUMAN": {
+  "accession": "Q8TDX7",
+  "entry_name": "NEK7_HUMAN",
+  "length": 302,
+  "organism": "Homo sapiens",
+  "primary_gene": "NEK7",
+  "reviewed": true
+ },
+ "NTRK1_HUMAN": {
+  "accession": "P04629",
+  "entry_name": "NTRK1_HUMAN",
+  "length": 796,
+  "organism": "Homo sapiens",
+  "primary_gene": "NTRK1",
+  "reviewed": true
+ },
+ "NTRK2_HUMAN": {
+  "accession": "Q16620",
+  "entry_name": "NTRK2_HUMAN",
+  "length": 822,
+  "organism": "Homo sapiens",
+  "primary_gene": "NTRK2",
+  "reviewed": true
+ },
+ "NTRK3_HUMAN": {
+  "accession": "Q16288",
+  "entry_name": "NTRK3_HUMAN",
+  "length": 839,
+  "organism": "Homo sapiens",
+  "primary_gene": "NTRK3",
+  "reviewed": true
+ },
+ "OXSR1_HUMAN": {
+  "accession": "O95747",
+  "entry_name": "OXSR1_HUMAN",
+  "length": 527,
+  "organism": "Homo sapiens",
+  "primary_gene": "OXSR1",
+  "reviewed": true
+ },
+ "PAK1_HUMAN": {
+  "accession": "Q13153",
+  "entry_name": "PAK1_HUMAN",
+  "length": 545,
+  "organism": "Homo sapiens",
+  "primary_gene": "PAK1",
+  "reviewed": true
+ },
+ "PAK2_HUMAN": {
+  "accession": "Q13177",
+  "entry_name": "PAK2_HUMAN",
+  "length": 524,
+  "organism": "Homo sapiens",
+  "primary_gene": "PAK2",
+  "reviewed": true
+ },
+ "PAK3_HUMAN": {
+  "accession": "Q13177",
+  "entry_name": "PAK2_HUMAN",
+  "length": 524,
+  "organism": "Homo sapiens",
+  "primary_gene": "PAK2",
+  "reviewed": true
+ },
+ "PAK4_HUMAN": {
+  "accession": "O96013",
+  "entry_name": "PAK4_HUMAN",
+  "length": 591,
+  "organism": "Homo sapiens",
+  "primary_gene": "PAK4",
+  "reviewed": true
+ },
+ "PAK5_HUMAN": {
+  "accession": "Q9P286",
+  "entry_name": "PAK5_HUMAN",
+  "length": 719,
+  "organism": "Homo sapiens",
+  "primary_gene": "PAK5",
+  "reviewed": true
+ },
+ "PAK6_HUMAN": {
+  "accession": "Q9NQU5",
+  "entry_name": "PAK6_HUMAN",
+  "length": 681,
+  "organism": "Homo sapiens",
+  "primary_gene": "PAK6",
+  "reviewed": true
+ },
+ "PAN3_HUMAN": {
+  "accession": "Q96QZ0",
+  "entry_name": "PANX3_HUMAN",
+  "length": 392,
+  "organism": "Homo sapiens",
+  "primary_gene": "PANX3",
+  "reviewed": true
+ },
+ "PASK_HUMAN": {
+  "accession": "Q96RG2",
+  "entry_name": "PASK_HUMAN",
+  "length": 1323,
+  "organism": "Homo sapiens",
+  "primary_gene": "PASK",
+  "reviewed": true
+ },
+ "PDPK1_HUMAN": {
+  "accession": "O15530",
+  "entry_name": "PDPK1_HUMAN",
+  "length": 556,
+  "organism": "Homo sapiens",
+  "primary_gene": "PDPK1",
+  "reviewed": true
+ },
+ "PEAK1_HUMAN": {
+  "accession": "Q9H792",
+  "entry_name": "PEAK1_HUMAN",
+  "length": 1746,
+  "organism": "Homo sapiens",
+  "primary_gene": "PEAK1",
+  "reviewed": true
+ },
+ "PGFRA_HUMAN": {
+  "accession": "P16234",
+  "entry_name": "PGFRA_HUMAN",
+  "length": 1089,
+  "organism": "Homo sapiens",
+  "primary_gene": "PDGFRA",
+  "reviewed": true
+ },
+ "PHKG1_HUMAN": {
+  "accession": "Q16816",
+  "entry_name": "PHKG1_HUMAN",
+  "length": 387,
+  "organism": "Homo sapiens",
+  "primary_gene": "PHKG1",
+  "reviewed": true
+ },
+ "PHKG2_HUMAN": {
+  "accession": "P15735",
+  "entry_name": "PHKG2_HUMAN",
+  "length": 406,
+  "organism": "Homo sapiens",
+  "primary_gene": "PHKG2",
+  "reviewed": true
+ },
+ "PI3R4_HUMAN": {
+  "accession": "Q99570",
+  "entry_name": "PI3R4_HUMAN",
+  "length": 1358,
+  "organism": "Homo sapiens",
+  "primary_gene": "PIK3R4",
+  "reviewed": true
+ },
+ "PIM1_HUMAN": {
+  "accession": "P11309",
+  "entry_name": "PIM1_HUMAN",
+  "length": 313,
+  "organism": "Homo sapiens",
+  "primary_gene": "PIM1",
+  "reviewed": true
+ },
+ "PIM2_HUMAN": {
+  "accession": "Q9P1W9",
+  "entry_name": "PIM2_HUMAN",
+  "length": 311,
+  "organism": "Homo sapiens",
+  "primary_gene": "PIM2",
+  "reviewed": true
+ },
+ "PINK1_HUMAN": {
+  "accession": "Q9BXM7",
+  "entry_name": "PINK1_HUMAN",
+  "length": 581,
+  "organism": "Homo sapiens",
+  "primary_gene": "PINK1",
+  "reviewed": true
+ },
+ "PKN1_HUMAN": {
+  "accession": "Q16512",
+  "entry_name": "PKN1_HUMAN",
+  "length": 942,
+  "organism": "Homo sapiens",
+  "primary_gene": "PKN1",
+  "reviewed": true
+ },
+ "PKN2_HUMAN": {
+  "accession": "Q16513",
+  "entry_name": "PKN2_HUMAN",
+  "length": 984,
+  "organism": "Homo sapiens",
+  "primary_gene": "PKN2",
+  "reviewed": true
+ },
+ "PLK1_HUMAN": {
+  "accession": "P53350",
+  "entry_name": "PLK1_HUMAN",
+  "length": 603,
+  "organism": "Homo sapiens",
+  "primary_gene": "PLK1",
+  "reviewed": true
+ },
+ "PLK2_HUMAN": {
+  "accession": "Q9NYY3",
+  "entry_name": "PLK2_HUMAN",
+  "length": 685,
+  "organism": "Homo sapiens",
+  "primary_gene": "PLK2",
+  "reviewed": true
+ },
+ "PLK3_HUMAN": {
+  "accession": "Q9H4B4",
+  "entry_name": "PLK3_HUMAN",
+  "length": 646,
+  "organism": "Homo sapiens",
+  "primary_gene": "PLK3",
+  "reviewed": true
+ },
+ "PLK4_HUMAN": {
+  "accession": "O00444",
+  "entry_name": "PLK4_HUMAN",
+  "length": 970,
+  "organism": "Homo sapiens",
+  "primary_gene": "PLK4",
+  "reviewed": true
+ },
+ "PMYT1_HUMAN": {
+  "accession": "Q99640",
+  "entry_name": "PMYT1_HUMAN",
+  "length": 499,
+  "organism": "Homo sapiens",
+  "primary_gene": "PKMYT1",
+  "reviewed": true
+ },
+ "PRAG1_HUMAN": {
+  "accession": "Q86YV5",
+  "entry_name": "PRAG1_HUMAN",
+  "length": 1406,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRAG1",
+  "reviewed": true
+ },
+ "PRP4K_HUMAN": {
+  "accession": "Q13523",
+  "entry_name": "PRP4K_HUMAN",
+  "length": 1007,
+  "organism": "Homo sapiens",
+  "primary_gene": "PRP4K",
+  "reviewed": true
+ },
+ "PRPK_HUMAN": {
+  "accession": "Q96S44",
+  "entry_name": "PRPK_HUMAN",
+  "length": 253,
+  "organism": "Homo sapiens",
+  "primary_gene": "TP53RK",
+  "reviewed": true
+ },
+ "PTK6_HUMAN": {
+  "accession": "Q13882",
+  "entry_name": "PTK6_HUMAN",
+  "length": 451,
+  "organism": "Homo sapiens",
+  "primary_gene": "PTK6",
+  "reviewed": true
+ },
+ "PTK7_HUMAN": {
+  "accession": "Q13308",
+  "entry_name": "PTK7_HUMAN",
+  "length": 1070,
+  "organism": "Homo sapiens",
+  "primary_gene": "PTK7",
+  "reviewed": true
+ },
+ "RAF1_HUMAN": {
+  "accession": "P04049",
+  "entry_name": "RAF1_HUMAN",
+  "length": 648,
+  "organism": "Homo sapiens",
+  "primary_gene": "RAF1",
+  "reviewed": true
+ },
+ "RET_HUMAN": {
+  "accession": "P07949",
+  "entry_name": "RET_HUMAN",
+  "length": 1114,
+  "organism": "Homo sapiens",
+  "primary_gene": "RET",
+  "reviewed": true
+ },
+ "RIPK1_HUMAN": {
+  "accession": "Q13546",
+  "entry_name": "RIPK1_HUMAN",
+  "length": 671,
+  "organism": "Homo sapiens",
+  "primary_gene": "RIPK1",
+  "reviewed": true
+ },
+ "RIPK2_HUMAN": {
+  "accession": "O43353",
+  "entry_name": "RIPK2_HUMAN",
+  "length": 540,
+  "organism": "Homo sapiens",
+  "primary_gene": "RIPK2",
+  "reviewed": true
+ },
+ "RIPK3_HUMAN": {
+  "accession": "Q9Y572",
+  "entry_name": "RIPK3_HUMAN",
+  "length": 518,
+  "organism": "Homo sapiens",
+  "primary_gene": "RIPK3",
+  "reviewed": true
+ },
+ "RN5A_HUMAN": {
+  "accession": "Q05823",
+  "entry_name": "RN5A_HUMAN",
+  "length": 741,
+  "organism": "Homo sapiens",
+  "primary_gene": "RNASEL",
+  "reviewed": true
+ },
+ "ROCK1_HUMAN": {
+  "accession": "Q13464",
+  "entry_name": "ROCK1_HUMAN",
+  "length": 1354,
+  "organism": "Homo sapiens",
+  "primary_gene": "ROCK1",
+  "reviewed": true
+ },
+ "ROCK2_HUMAN": {
+  "accession": "O75116",
+  "entry_name": "ROCK2_HUMAN",
+  "length": 1388,
+  "organism": "Homo sapiens",
+  "primary_gene": "ROCK2",
+  "reviewed": true
+ },
+ "RON_HUMAN": {
+  "accession": "Q04912",
+  "entry_name": "RON_HUMAN",
+  "length": 1400,
+  "organism": "Homo sapiens",
+  "primary_gene": "MST1R",
+  "reviewed": true
+ },
+ "ROR1_HUMAN": {
+  "accession": "P35397",
+  "entry_name": "ROR1_HUMAN",
+  "length": 0,
+  "organism": "",
+  "primary_gene": "",
+  "reviewed": false
+ },
+ "ROR2_HUMAN": {
+  "accession": "Q01974",
+  "entry_name": "ROR2_HUMAN",
+  "length": 943,
+  "organism": "Homo sapiens",
+  "primary_gene": "ROR2",
+  "reviewed": true
+ },
+ "ROS1_HUMAN": {
+  "accession": "P08922",
+  "entry_name": "ROS1_HUMAN",
+  "length": 2347,
+  "organism": "Homo sapiens",
+  "primary_gene": "ROS1",
+  "reviewed": true
+ },
+ "RYK_HUMAN": {
+  "accession": "P34925",
+  "entry_name": "RYK_HUMAN",
+  "length": 607,
+  "organism": "Homo sapiens",
+  "primary_gene": "RYK",
+  "reviewed": true
+ },
+ "SGK1_HUMAN": {
+  "accession": "O00141",
+  "entry_name": "SGK1_HUMAN",
+  "length": 431,
+  "organism": "Homo sapiens",
+  "primary_gene": "SGK1",
+  "reviewed": true
+ },
+ "SIK3_HUMAN": {
+  "accession": "Q9Y2K2",
+  "entry_name": "SIK3_HUMAN",
+  "length": 1321,
+  "organism": "Homo sapiens",
+  "primary_gene": "SIK3",
+  "reviewed": true
+ },
+ "SLK_HUMAN": {
+  "accession": "Q9H2G2",
+  "entry_name": "SLK_HUMAN",
+  "length": 1235,
+  "organism": "Homo sapiens",
+  "primary_gene": "SLK",
+  "reviewed": true
+ },
+ "SNRK_HUMAN": {
+  "accession": "Q9NRH2",
+  "entry_name": "SNRK_HUMAN",
+  "length": 765,
+  "organism": "Homo sapiens",
+  "primary_gene": "SNRK",
+  "reviewed": true
+ },
+ "SRC_HUMAN": {
+  "accession": "P12931",
+  "entry_name": "SRC_HUMAN",
+  "length": 536,
+  "organism": "Homo sapiens",
+  "primary_gene": "SRC",
+  "reviewed": true
+ },
+ "SRPK1_HUMAN": {
+  "accession": "Q96SB4",
+  "entry_name": "SRPK1_HUMAN",
+  "length": 655,
+  "organism": "Homo sapiens",
+  "primary_gene": "SRPK1",
+  "reviewed": true
+ },
+ "SRPK2_HUMAN": {
+  "accession": "P78362",
+  "entry_name": "SRPK2_HUMAN",
+  "length": 688,
+  "organism": "Homo sapiens",
+  "primary_gene": "SRPK2",
+  "reviewed": true
+ },
+ "ST17A_HUMAN": {
+  "accession": "Q9UEE5",
+  "entry_name": "ST17A_HUMAN",
+  "length": 414,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK17A",
+  "reviewed": true
+ },
+ "ST17B_HUMAN": {
+  "accession": "O94768",
+  "entry_name": "ST17B_HUMAN",
+  "length": 372,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK17B",
+  "reviewed": true
+ },
+ "ST32A_HUMAN": {
+  "accession": "Q8WU08",
+  "entry_name": "ST32A_HUMAN",
+  "length": 396,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK32A",
+  "reviewed": true
+ },
+ "STK10_HUMAN": {
+  "accession": "O94804",
+  "entry_name": "STK10_HUMAN",
+  "length": 968,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK10",
+  "reviewed": true
+ },
+ "STK11_HUMAN": {
+  "accession": "Q15831",
+  "entry_name": "STK11_HUMAN",
+  "length": 433,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK11",
+  "reviewed": true
+ },
+ "STK16_HUMAN": {
+  "accession": "O75716",
+  "entry_name": "STK16_HUMAN",
+  "length": 305,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK16",
+  "reviewed": true
+ },
+ "STK24_HUMAN": {
+  "accession": "Q9Y6E0",
+  "entry_name": "STK24_HUMAN",
+  "length": 443,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK24",
+  "reviewed": true
+ },
+ "STK25_HUMAN": {
+  "accession": "O00506",
+  "entry_name": "STK25_HUMAN",
+  "length": 426,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK25",
+  "reviewed": true
+ },
+ "STK26_HUMAN": {
+  "accession": "Q9P289",
+  "entry_name": "STK26_HUMAN",
+  "length": 416,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK26",
+  "reviewed": true
+ },
+ "STK33_HUMAN": {
+  "accession": "Q9BYT3",
+  "entry_name": "STK33_HUMAN",
+  "length": 514,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK33",
+  "reviewed": true
+ },
+ "STK38_HUMAN": {
+  "accession": "Q15208",
+  "entry_name": "STK38_HUMAN",
+  "length": 465,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK38",
+  "reviewed": true
+ },
+ "STK3_HUMAN": {
+  "accession": "Q13188",
+  "entry_name": "STK3_HUMAN",
+  "length": 491,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK3",
+  "reviewed": true
+ },
+ "STK40_HUMAN": {
+  "accession": "Q8N2I9",
+  "entry_name": "STK40_HUMAN",
+  "length": 435,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK40",
+  "reviewed": true
+ },
+ "STK4_HUMAN": {
+  "accession": "Q13043",
+  "entry_name": "STK4_HUMAN",
+  "length": 487,
+  "organism": "Homo sapiens",
+  "primary_gene": "STK4",
+  "reviewed": true
+ },
+ "STRAA_HUMAN": {
+  "accession": "Q7RTN6",
+  "entry_name": "STRAA_HUMAN",
+  "length": 431,
+  "organism": "Homo sapiens",
+  "primary_gene": "STRADA",
+  "reviewed": true
+ },
+ "TAOK3_HUMAN": {
+  "accession": "Q9H2K8",
+  "entry_name": "TAOK3_HUMAN",
+  "length": 898,
+  "organism": "Homo sapiens",
+  "primary_gene": "TAOK3",
+  "reviewed": true
+ },
+ "TBK1_HUMAN": {
+  "accession": "Q9UHD2",
+  "entry_name": "TBK1_HUMAN",
+  "length": 729,
+  "organism": "Homo sapiens",
+  "primary_gene": "TBK1",
+  "reviewed": true
+ },
+ "TGFR1_HUMAN": {
+  "accession": "P36897",
+  "entry_name": "TGFR1_HUMAN",
+  "length": 503,
+  "organism": "Homo sapiens",
+  "primary_gene": "TGFBR1",
+  "reviewed": true
+ },
+ "TGFR2_HUMAN": {
+  "accession": "P37173",
+  "entry_name": "TGFR2_HUMAN",
+  "length": 567,
+  "organism": "Homo sapiens",
+  "primary_gene": "TGFBR2",
+  "reviewed": true
+ },
+ "TIE2_HUMAN": {
+  "accession": "Q02763",
+  "entry_name": "TIE2_HUMAN",
+  "length": 1124,
+  "organism": "Homo sapiens",
+  "primary_gene": "TEK",
+  "reviewed": true
+ },
+ "TITIN_HUMAN": {
+  "accession": "Q8WZ42",
+  "entry_name": "TITIN_HUMAN",
+  "length": 34350,
+  "organism": "Homo sapiens",
+  "primary_gene": "TTN",
+  "reviewed": true
+ },
+ "TLK2_HUMAN": {
+  "accession": "Q86UE8",
+  "entry_name": "TLK2_HUMAN",
+  "length": 772,
+  "organism": "Homo sapiens",
+  "primary_gene": "TLK2",
+  "reviewed": true
+ },
+ "TNI3K_HUMAN": {
+  "accession": "Q59H18",
+  "entry_name": "TNI3K_HUMAN",
+  "length": 835,
+  "organism": "Homo sapiens",
+  "primary_gene": "TNNI3K",
+  "reviewed": true
+ },
+ "TNIK_HUMAN": {
+  "accession": "Q9UKE5",
+  "entry_name": "TNIK_HUMAN",
+  "length": 1360,
+  "organism": "Homo sapiens",
+  "primary_gene": "TNIK",
+  "reviewed": true
+ },
+ "TOPK_HUMAN": {
+  "accession": "Q96KB5",
+  "entry_name": "TOPK_HUMAN",
+  "length": 322,
+  "organism": "Homo sapiens",
+  "primary_gene": "PBK",
+  "reviewed": true
+ },
+ "TRIB1_HUMAN": {
+  "accession": "Q96RU8",
+  "entry_name": "TRIB1_HUMAN",
+  "length": 372,
+  "organism": "Homo sapiens",
+  "primary_gene": "TRIB1",
+  "reviewed": true
+ },
+ "TRIB2_HUMAN": {
+  "accession": "Q92519",
+  "entry_name": "TRIB2_HUMAN",
+  "length": 343,
+  "organism": "Homo sapiens",
+  "primary_gene": "TRIB2",
+  "reviewed": true
+ },
+ "TTBK1_HUMAN": {
+  "accession": "Q5TCY1",
+  "entry_name": "TTBK1_HUMAN",
+  "length": 1321,
+  "organism": "Homo sapiens",
+  "primary_gene": "TTBK1",
+  "reviewed": true
+ },
+ "TTBK2_HUMAN": {
+  "accession": "Q6IQ55",
+  "entry_name": "TTBK2_HUMAN",
+  "length": 1244,
+  "organism": "Homo sapiens",
+  "primary_gene": "TTBK2",
+  "reviewed": true
+ },
+ "TTK_HUMAN": {
+  "accession": "P33981",
+  "entry_name": "TTK_HUMAN",
+  "length": 857,
+  "organism": "Homo sapiens",
+  "primary_gene": "TTK",
+  "reviewed": true
+ },
+ "TYK2_HUMAN": {
+  "accession": "P29597",
+  "entry_name": "TYK2_HUMAN",
+  "length": 1187,
+  "organism": "Homo sapiens",
+  "primary_gene": "TYK2",
+  "reviewed": true
+ },
+ "UFO_HUMAN": {
+  "accession": "P30530",
+  "entry_name": "UFO_HUMAN",
+  "length": 894,
+  "organism": "Homo sapiens",
+  "primary_gene": "AXL",
+  "reviewed": true
+ },
+ "ULK1_HUMAN": {
+  "accession": "O75385",
+  "entry_name": "ULK1_HUMAN",
+  "length": 1050,
+  "organism": "Homo sapiens",
+  "primary_gene": "ULK1",
+  "reviewed": true
+ },
+ "ULK2_HUMAN": {
+  "accession": "Q8IYT8",
+  "entry_name": "ULK2_HUMAN",
+  "length": 1036,
+  "organism": "Homo sapiens",
+  "primary_gene": "ULK2",
+  "reviewed": true
+ },
+ "ULK3_HUMAN": {
+  "accession": "Q6PHR2",
+  "entry_name": "ULK3_HUMAN",
+  "length": 472,
+  "organism": "Homo sapiens",
+  "primary_gene": "ULK3",
+  "reviewed": true
+ },
+ "ULK4_HUMAN": {
+  "accession": "Q96C45",
+  "entry_name": "ULK4_HUMAN",
+  "length": 1275,
+  "organism": "Homo sapiens",
+  "primary_gene": "ULK4",
+  "reviewed": true
+ },
+ "VGFR1_HUMAN": {
+  "accession": "P17948",
+  "entry_name": "VGFR1_HUMAN",
+  "length": 1338,
+  "organism": "Homo sapiens",
+  "primary_gene": "FLT1",
+  "reviewed": true
+ },
+ "VGFR2_HUMAN": {
+  "accession": "P35968",
+  "entry_name": "VGFR2_HUMAN",
+  "length": 1356,
+  "organism": "Homo sapiens",
+  "primary_gene": "KDR",
+  "reviewed": true
+ },
+ "VRK1_HUMAN": {
+  "accession": "Q99986",
+  "entry_name": "VRK1_HUMAN",
+  "length": 396,
+  "organism": "Homo sapiens",
+  "primary_gene": "VRK1",
+  "reviewed": true
+ },
+ "VRK2_HUMAN": {
+  "accession": "Q86Y07",
+  "entry_name": "VRK2_HUMAN",
+  "length": 508,
+  "organism": "Homo sapiens",
+  "primary_gene": "VRK2",
+  "reviewed": true
+ },
+ "VRK3_HUMAN": {
+  "accession": "Q8IV63",
+  "entry_name": "VRK3_HUMAN",
+  "length": 474,
+  "organism": "Homo sapiens",
+  "primary_gene": "VRK3",
+  "reviewed": true
+ },
+ "WEE1_HUMAN": {
+  "accession": "P30291",
+  "entry_name": "WEE1_HUMAN",
+  "length": 646,
+  "organism": "Homo sapiens",
+  "primary_gene": "WEE1",
+  "reviewed": true
+ },
+ "WEE2_HUMAN": {
+  "accession": "P0C1S8",
+  "entry_name": "WEE2_HUMAN",
+  "length": 567,
+  "organism": "Homo sapiens",
+  "primary_gene": "WEE2",
+  "reviewed": true
+ },
+ "WNK1_HUMAN": {
+  "accession": "Q9H4A3",
+  "entry_name": "WNK1_HUMAN",
+  "length": 2382,
+  "organism": "Homo sapiens",
+  "primary_gene": "WNK1",
+  "reviewed": true
+ },
+ "WNK3_HUMAN": {
+  "accession": "Q9BYP7",
+  "entry_name": "WNK3_HUMAN",
+  "length": 1800,
+  "organism": "Homo sapiens",
+  "primary_gene": "WNK3",
+  "reviewed": true
+ },
+ "ZAP70_HUMAN": {
+  "accession": "P43403",
+  "entry_name": "ZAP70_HUMAN",
+  "length": 619,
+  "organism": "Homo sapiens",
+  "primary_gene": "ZAP70",
+  "reviewed": true
+ }
+}

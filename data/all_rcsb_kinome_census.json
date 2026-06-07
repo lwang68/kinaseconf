@@ -1,0 +1,221 @@
+{
+  "_meta": {
+    "purpose": "RCSB PF00069 \u222a PF07714 kinome census \u2014 descriptive distribution + training-set-stratified agreement",
+    "scope": "Distribution data is descriptive: cluster counts per kinase family / resolution / decade / experimental method / Pfam class. KLIFS-agreement numbers are stratified by training-set overlap; the not_in_training stratum is the only externally-valid number \u2014 overall and in_training rates are leakage-inflated by KinCoRe membership and reported only to demonstrate within-distribution consistency.",
+    "_obsolete_known_limitation_PF07714_anchoring": "OBSOLETE 2026-05-26 \u2014 fixed in this session. Script 22 now anchors PF00069 AND PF07714 with empirically calibrated PF07714 consensus positions (\u03b23-K=34, \u03b1C-E=51, HRD-D=127, DFG-D=145; see the anchor-calibration step). Post-rerun script-22 n_anchored_by_pfam = {PF00069: 7376, PF07714: 4081}. The new PF07714-anchored positions agree closely with the prior PF00069-fallback positions on Tyr kinases at the 5-feature classification level (in-training KLIFS agreement changed only 82.07% \u2192 82.15%), so the dual-HMM upgrade is principally about method correctness/honesty rather than driving large numerical shifts in the census.",
+    "pf07714_anchoring": "PF00069 \u222a PF07714 union, both Pfams empirically calibrated. PF07714 anchor consensus positions: \u03b23-K=34, \u03b1C-E=51, HRD-D=127, DFG-D=145.",
+    "n_pdbs_in_set": 7669,
+    "n_chains_classified": 11457,
+    "n_filtered_chains": 9786,
+    "n_training_set_chains_in_perimeter": 12059,
+    "n_potentially_multi_domain_pdbs": 922,
+    "fetched_at": "2026-05-26T18:54:09.695822+00:00"
+  },
+  "klifs_agreement_by_stratum": {
+    "overall": {
+      "n_klifs_comparable": 8492,
+      "n_klifs_agree": 6976,
+      "agreement_rate": 0.8214790390956194,
+      "n_filtered_klifs_comparable": 7402,
+      "n_filtered_klifs_agree": 6976,
+      "filtered_agreement_rate": 0.9424479870305323
+    },
+    "in_training": {
+      "n_klifs_comparable": 8492,
+      "n_klifs_agree": 6976,
+      "agreement_rate": 0.8214790390956194,
+      "n_filtered_klifs_comparable": 7402,
+      "n_filtered_klifs_agree": 6976,
+      "filtered_agreement_rate": 0.9424479870305323
+    },
+    "not_in_training": {
+      "n_klifs_comparable": 0,
+      "n_klifs_agree": 0,
+      "agreement_rate": null,
+      "n_filtered_klifs_comparable": 0,
+      "n_filtered_klifs_agree": 0,
+      "filtered_agreement_rate": null
+    },
+    "single_domain": {
+      "n_klifs_comparable": 6442,
+      "n_klifs_agree": 5189,
+      "agreement_rate": 0.8054951878298665,
+      "n_filtered_klifs_comparable": 5537,
+      "n_filtered_klifs_agree": 5189,
+      "filtered_agreement_rate": 0.9371500812714466
+    },
+    "multi_domain": {
+      "n_klifs_comparable": 2050,
+      "n_klifs_agree": 1787,
+      "agreement_rate": 0.8717073170731707,
+      "n_filtered_klifs_comparable": 1865,
+      "n_filtered_klifs_agree": 1787,
+      "filtered_agreement_rate": 0.9581769436997319
+    }
+  },
+  "headline_external_agreement_rate": null,
+  "headline_external_filtered_rate": null,
+  "by_family": {
+    "unknown": {
+      "DFGin": 143,
+      "": 15,
+      "DFGout": 9
+    },
+    "CAMK": {
+      "": 51,
+      "DFGin": 1410,
+      "DFGout": 33
+    },
+    "CMGC": {
+      "DFGin": 2290,
+      "": 696,
+      "DFGout": 102
+    },
+    "TYR": {
+      "DFGin": 2287,
+      "DFGout": 510,
+      "": 263
+    },
+    "AGC": {
+      "DFGin": 707,
+      "": 104,
+      "DFGout": 51
+    },
+    "TKL": {
+      "": 334,
+      "DFGout": 129,
+      "DFGin": 681
+    },
+    "CK1": {
+      "DFGin": 214,
+      "DFGout": 2
+    },
+    "STE": {
+      "DFGin": 612,
+      "DFGout": 90,
+      "": 33
+    },
+    "OTHER": {
+      "DFGin": 473,
+      "": 128,
+      "DFGout": 25
+    },
+    "NEK": {
+      "DFGout": 8,
+      "DFGin": 10,
+      "": 47
+    }
+  },
+  "by_resolution_bin": {
+    "2.5-3.0A": {
+      "DFGin": 2287,
+      "": 373,
+      "DFGout": 212
+    },
+    "<2.5A": {
+      "DFGin": 3199,
+      "DFGout": 364,
+      "": 494
+    },
+    "<2.0A": {
+      "DFGin": 2225,
+      "": 614,
+      "DFGout": 270
+    },
+    "3.5-4.0A": {
+      "DFGin": 221,
+      "DFGout": 26,
+      "": 33
+    },
+    "3.0-3.5A": {
+      "": 102,
+      "DFGin": 792,
+      "DFGout": 80
+    },
+    ">=4.0A": {
+      "": 55,
+      "DFGin": 95,
+      "DFGout": 5
+    },
+    "unknown": {
+      "DFGin": 8,
+      "DFGout": 2
+    }
+  },
+  "by_method": {
+    "X-ray": {
+      "DFGin": 8582,
+      "": 1626,
+      "DFGout": 934
+    },
+    "cryo-EM": {
+      "DFGin": 237,
+      "": 45,
+      "DFGout": 23
+    },
+    "NMR": {
+      "DFGin": 8,
+      "DFGout": 2
+    }
+  },
+  "by_year_bin": {
+    "2024+": {
+      "DFGin": 792,
+      "": 222,
+      "DFGout": 51
+    },
+    "pre-2000": {
+      "": 10,
+      "DFGin": 77,
+      "DFGout": 2
+    },
+    "2000-2009": {
+      "": 212,
+      "DFGin": 1566,
+      "DFGout": 171
+    },
+    "2010-2014": {
+      "DFGin": 2134,
+      "": 320,
+      "DFGout": 229
+    },
+    "2015-2019": {
+      "DFGin": 2322,
+      "DFGout": 261,
+      "": 531
+    },
+    "2020-2023": {
+      "DFGin": 1936,
+      "": 376,
+      "DFGout": 245
+    }
+  },
+  "by_cluster": {
+    "BLAminus": 5294,
+    "BLAplus": 372,
+    "BLBplus": 1125,
+    "BLBminus": 472,
+    "": 1671,
+    "BLBtrans": 364,
+    "BABtrans": 55,
+    "BBAminus": 904,
+    "ABAminus": 1200
+  },
+  "by_pfam_class": {
+    "PF00069": {
+      "DFGin": 5800,
+      "": 1126,
+      "DFGout": 326
+    },
+    "PF07714": {
+      "DFGin": 2898,
+      "DFGout": 632,
+      "": 538
+    },
+    "PF00069+PF07714": {
+      "DFGin": 129,
+      "DFGout": 1,
+      "": 7
+    }
+  }
+}

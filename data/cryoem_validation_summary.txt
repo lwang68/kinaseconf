@@ -1,0 +1,27 @@
+Cryo-EM external validation — KLIFS comparison stratified by resolution
+===========================================================================
+
+PDBs in cryo-EM set:          197
+Classified after pipeline:    208
+With parsed resolution:       208
+Median resolution:          3.48 A
+Overlap with X-ray temporal hold-out:    70
+
+KLIFS agreement by resolution bin
+---------------------------------------------------------------------------
+  bin             n   klifs_n  klifs_ag    rate   allfilt_n  allfilt_ag    rate
+  <2.5A          23         0         0       —          23           0       —
+  2.5-3.0A       29         6         5   83.3%          25           3  100.0%
+  3.0-3.5A       53        13         8   61.5%          30           2  100.0%
+  3.5-4.0A       52        20        15   75.0%          24           5  100.0%
+  >=4.0A         51        26        20   76.9%          34          16  100.0%
+
+Predicted cluster distribution (cryo-EM set)
+---------------------------------------------------------------------------
+  BLAminus     132  ( 63.5%)
+  BLBplus       30  ( 14.4%)
+  BBAminus      22  ( 10.6%)
+  ABAminus      14  (  6.7%)
+  BLBminus       4  (  1.9%)
+  BLAplus        3  (  1.4%)
+  BLBtrans       3  (  1.4%)

@@ -1,0 +1,28 @@
+Expanded FDA-approved kinase inhibitor validation (PKIDB phase-4)
+================================================================================
+
+Per-PDB agreement: 174/238 (73.1%)
+Per-(drug, target) pair agreement: 42/44 (95.5%)
+
+By type:
+  Type I     : 99/126 (78.6%)
+  Type I-1/2 : 13/33 (39.4%)
+  Type II    : 50/66 (75.8%)
+  Type III   : 12/13 (92.3%)
+
+By target family:
+  AGC   : 1/1 (100.0%)
+  CMGC  : 20/25 (80.0%)
+  STE   : 8/9 (88.9%)
+  TKL   : 14/21 (66.7%)
+  TYR   : 131/182 (72.0%)
+
+Disagreement confusion (rows = expected, cols = got):
+  expected=DFGin      got=DFGinter     n=2
+  expected=DFGin      got=DFGout       n=6
+  expected=DFGin      got=NO_CHAINS    n=1
+  expected=DFGin      got=NO_MOTIF_ANY_CHAIN n=19
+  expected=DFGout     got=DFGin        n=18
+  expected=DFGout     got=DFGinter     n=1
+  expected=DFGout     got=INCOMPLETE_FEATS n=1
+  expected=DFGout     got=NO_MOTIF_ANY_CHAIN n=16

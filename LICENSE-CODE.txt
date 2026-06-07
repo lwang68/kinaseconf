@@ -1,0 +1,32 @@
+KinaseConf — Source Code Licence
+================================
+
+Copyright (c) 2026 Lucia Wang
+
+The source code of KinaseConf (kinaseconf.html, its JavaScript modules, the
+build/launcher scripts, the Python pipeline scripts, and the test files) is
+licensed under the:
+
+    PolyForm Noncommercial License 1.0.0
+    SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+
+The full, authoritative text of this licence is published by the PolyForm
+Project and is incorporated here by reference:
+
+    https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+SUMMARY (non-binding — the linked text above governs):
+
+  - You may use, copy, modify, and distribute this software for any
+    NONCOMMERCIAL purpose, including academic research and teaching.
+  - "Noncommercial" means not primarily intended for or directed toward
+    commercial advantage or monetary compensation.
+  - You must preserve this notice and give attribution to the author.
+  - COMMERCIAL USE IS NOT PERMITTED under this licence. For a commercial
+    licence, contact the author.
+  - The software is provided "as is", without warranty of any kind.
+
+Note: The creative and design portions of this project (interface design,
+report/verdict layouts, figures, and written prose) are licensed separately
+under CC BY-NC-SA 4.0 — see LICENSE-CONTENT.txt. See LICENSE.md for the
+overview.

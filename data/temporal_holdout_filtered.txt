@@ -1,0 +1,42 @@
+Temporal hold-out — filtered for in-distribution / canonical kinases
+======================================================================
+
+Re-analysis of script 23 results, applying the SAME OOD + sanity
+filters that the browser surfaces in v4-banners. Identifies the subset
+of post-cutoff PDBs where KinaseConf is actually trained-for.
+
+Yield at each filter (out of 270 classified)
+----------------------------------------------------------------------
+  all_classified                   n= 270  (100.0% of classified)
+  5_of_5_refined                   n= 252  ( 93.3% of classified)
+  per_feature_sanity_pass          n= 269  ( 99.6% of classified)
+  mahalanobis_OOD_pass             n= 243  ( 90.0% of classified)
+  ALL_filters_pass                 n= 231  ( 85.6% of classified)
+
+KLIFS agreement by stratum
+----------------------------------------------------------------------
+  all_classified                     n=  28  agree= 28  rate=100.0%
+  5_of_5_refined                     n=  28  agree= 28  rate=100.0%
+  per_feature_sanity_pass            n=  28  agree= 28  rate=100.0%
+  mahalanobis_OOD_pass               n=  27  agree= 27  rate=100.0%
+  5of5_AND_per_feature_sanity        n=  28  agree= 28  rate=100.0%
+  5of5_AND_mahalanobis_pass          n=  27  agree= 27  rate=100.0%
+  ALL_filters_pass                   n=  27  agree= 27  rate=100.0%
+
+D1 z-score distribution across 270 classified chains
+----------------------------------------------------------------------
+  (training mean for D1 is 14.1 Å, std 6.6 Å — in-range = within ±0.5σ)
+  +0.5..+1.5σ                   5  (  1.9%) 
+  +1.5..+2.5σ                   1  (  0.4%) 
+  -0.5..+0.5σ (in-range)       36  ( 13.3%) █████
+  -1.5..-0.5σ                 226  ( 83.7%) █████████████████████████████████
+  -2.5..-1.5σ                   2  (  0.7%) 
+
+Predicted cluster distribution (after ALL filters)
+----------------------------------------------------------------------
+  BLAminus    169 ( 73.2%)
+  BLBplus      23 ( 10.0%)
+  ABAminus     20 (  8.7%)
+  BLBminus      9 (  3.9%)
+  BBAminus      6 (  2.6%)
+  BLAplus       4 (  1.7%)

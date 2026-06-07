@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "purpose": "Cryo-EM external validation \u2014 same pipeline as temporal hold-out, applied to cryo-EM Pfam:PF00069 deposits",
+    "n_pdbs_in_set": 197,
+    "n_classified": 208,
+    "n_with_resolution": 208,
+    "resolution_bins_from_rcsb": {
+      "3.0-3.5A": 34,
+      ">=4.0A": 41,
+      "3.5-4.0A": 40,
+      "2.5-3.0A": 25,
+      "<2.5A": 24
+    },
+    "median_resolution_A": 3.48,
+    "n_overlap_with_temporal_holdout": 70
+  },
+  "klifs_agreement_by_resolution_bin": {
+    "<2.5A": {
+      "n": 23,
+      "n_klifs_comparable": 0,
+      "n_klifs_agree": 0,
+      "agreement_rate": null,
+      "n_all_filters_pass": 23,
+      "n_all_filters_klifs": 0,
+      "n_all_filters_agree": 0,
+      "all_filters_agreement_rate": null
+    },
+    "2.5-3.0A": {
+      "n": 29,
+      "n_klifs_comparable": 6,
+      "n_klifs_agree": 5,
+      "agreement_rate": 0.8333333333333334,
+      "n_all_filters_pass": 25,
+      "n_all_filters_klifs": 3,
+      "n_all_filters_agree": 3,
+      "all_filters_agreement_rate": 1.0
+    },
+    "3.0-3.5A": {
+      "n": 53,
+      "n_klifs_comparable": 13,
+      "n_klifs_agree": 8,
+      "agreement_rate": 0.6153846153846154,
+      "n_all_filters_pass": 30,
+      "n_all_filters_klifs": 2,
+      "n_all_filters_agree": 2,
+      "all_filters_agreement_rate": 1.0
+    },
+    "3.5-4.0A": {
+      "n": 52,
+      "n_klifs_comparable": 20,
+      "n_klifs_agree": 15,
+      "agreement_rate": 0.75,
+      "n_all_filters_pass": 24,
+      "n_all_filters_klifs": 5,
+      "n_all_filters_agree": 5,
+      "all_filters_agreement_rate": 1.0
+    },
+    ">=4.0A": {
+      "n": 51,
+      "n_klifs_comparable": 26,
+      "n_klifs_agree": 20,
+      "agreement_rate": 0.7692307692307693,
+      "n_all_filters_pass": 34,
+      "n_all_filters_klifs": 16,
+      "n_all_filters_agree": 16,
+      "all_filters_agreement_rate": 1.0
+    }
+  },
+  "comparison_to_xray_temporal_holdout": null,
+  "predicted_cluster_distribution_cryoem": {
+    "BLAminus": 132,
+    "BLBplus": 30,
+    "ABAminus": 14,
+    "BBAminus": 22,
+    "BLAplus": 3,
+    "BLBtrans": 3,
+    "BLBminus": 4
+  },
+  "error_summary": {}
+}

@@ -1,0 +1,58 @@
+{
+  "input_features": [
+    "sin_phiX",
+    "cos_phiX",
+    "sin_psiX",
+    "cos_psiX",
+    "sin_phiD",
+    "cos_phiD",
+    "sin_psiD",
+    "cos_psiD",
+    "sin_phiF",
+    "cos_phiF",
+    "sin_psiF",
+    "cos_psiF",
+    "sin_chi1F",
+    "cos_chi1F",
+    "D1_md_zscore",
+    "D2_md_zscore"
+  ],
+  "raw_inputs": [
+    "phi_X",
+    "psi_X",
+    "phi_D",
+    "psi_D",
+    "phi_F",
+    "psi_F",
+    "chi1_F",
+    "D1_md",
+    "D2_md"
+  ],
+  "distance_normalization": {
+    "D1_md": {
+      "mean": 14.140923500061035,
+      "std": 6.620907306671143
+    },
+    "D2_md": {
+      "mean": 12.47023868560791,
+      "std": 3.304137945175171
+    }
+  },
+  "class_labels": [
+    "ABAminus",
+    "BABtrans",
+    "BBAminus",
+    "BLAminus",
+    "BLAplus",
+    "BLBminus",
+    "BLBplus",
+    "BLBtrans"
+  ],
+  "training_set_size": 5967,
+  "validation_set_size": 746,
+  "test_set_size": 746,
+  "best_val_accuracy": 0.9973190426826477,
+  "test_accuracy": 0.9946380697050938,
+  "architecture": "MLP[16-32-32-8] sin/cos dihedral encoding + z-scored distances",
+  "trained_on": "KinCoRe full PDB dump (Modi & Dunbrack 2019/2022, CC-BY 4.0)"
+}

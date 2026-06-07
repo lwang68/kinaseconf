@@ -1,0 +1,3 @@
+drug,target,pdb,chain,expected,type,ref,got,got_cluster,got_confidence,chain_used,match
+palbociclib,CDK6,2EUF,A,DFGin,I,Lu 2014 PNAS,NO_MOTIF,,,A,False
+axitinib,VEGFR2,4AG8,A,DFGin,I,McTigue 2012 PNAS,DFGout,BBAminus,0.9942424893379211,A,False

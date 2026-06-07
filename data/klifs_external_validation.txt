@@ -1,0 +1,20 @@
+KLIFS external validation
+==================================================
+
+Chains queried:       7,459
+KLIFS returned:       5,831
+Comparable pairs:     5,831
+Raw agreement:        0.9940  (5,796/5,831)
+Cohen's kappa:        0.9640
+Interpretation:       almost perfect
+
+              precision    recall  f1-score   support
+
+       DFGin      0.996     1.000     0.998      5288
+      DFGout      0.976     0.976     0.976       498
+    DFGinter      1.000     0.489     0.657        45
+
+    accuracy                          0.994      5831
+   macro avg      0.991     0.822     0.877      5831
+weighted avg      0.994     0.994     0.993      5831
+

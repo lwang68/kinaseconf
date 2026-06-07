@@ -1,0 +1,4143 @@
+{
+ "A0A061FLD4_THECC": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PR1RK2",
+  "gene_species": "A0A061FLD4_THECC",
+  "kinase_group": "TKL",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "A0A0F7UUA6_TOXGV": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "CDPK1",
+  "gene_species": "A0A0F7UUA6_TOXGV",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "A0A0U5FKB2_XANCI": {
+  "clusters": {
+   "BLBminus": 1
+  },
+  "dominant": "BLBminus",
+  "gene": "PKNB",
+  "gene_species": "A0A0U5FKB2_XANCI",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "A0A238LNS4_9POAL": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "SAPK10",
+  "gene_species": "A0A238LNS4_9POAL",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "A0A3Q0KQ92_SCHMA": {
+  "clusters": {
+   "ABAminus": 3
+  },
+  "dominant": "ABAminus",
+  "gene": "VKR2",
+  "gene_species": "A0A3Q0KQ92_SCHMA",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "A0A3Q8ITZ9_LEIDO": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK",
+  "gene_species": "A0A3Q8ITZ9_LEIDO",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "A0A3S7WR45_LEIDO": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "MPK3",
+  "gene_species": "A0A3S7WR45_LEIDO",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "A0A811MC32_9POAL": {
+  "clusters": {
+   "BLBplus": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "RIPK",
+  "gene_species": "A0A811MC32_9POAL",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "A0A811MS43_9POAL": {
+  "clusters": {
+   "BLBplus": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "RIPK",
+  "gene_species": "A0A811MS43_9POAL",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "A0A8H6C375_CANAX": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "YCK2",
+  "gene_species": "A0A8H6C375_CANAX",
+  "kinase_group": "CK1",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "A0ACD6BAW3_SERSF": {
+  "clusters": {
+   "ABAminus": 5
+  },
+  "dominant": "ABAminus",
+  "gene": "nan",
+  "gene_species": "A0ACD6BAW3_SERSF",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 5
+ },
+ "A0ACD6BAX3_9POAL": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "NCGRLOCUS634",
+  "gene_species": "A0ACD6BAX3_9POAL",
+  "kinase_group": "TKL",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "A3FQ16_CRYPI": {
+  "clusters": {
+   "BLBplus": 5,
+   "BLBtrans": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "CDPK1",
+  "gene_species": "A3FQ16_CRYPI",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 7
+ },
+ "A3FQ79_CRYPI": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK",
+  "gene_species": "A3FQ79_CRYPI",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "A3FQN0_CRYPI": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "GSK",
+  "gene_species": "A3FQN0_CRYPI",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "A4HXQ3_LEIIN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "GSK3",
+  "gene_species": "A4HXQ3_LEIIN",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "A8BZ95_GIAIC": {
+  "clusters": {
+   "BLBminus": 2
+  },
+  "dominant": "BLBminus",
+  "gene": "CDK",
+  "gene_species": "A8BZ95_GIAIC",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "A9UJZ9_SALSA": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "P38A",
+  "gene_species": "A9UJZ9_SALSA",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "A9VBW0_MONBE": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "RTKC8",
+  "gene_species": "A9VBW0_MONBE",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "AAK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 11
+  },
+  "dominant": "BLAminus",
+  "gene": "AAK1",
+  "gene_species": "AAK1_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 11,
+  "n_chains": 11
+ },
+ "AAK1_MOUSE": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "AAK1",
+  "gene_species": "AAK1_MOUSE",
+  "kinase_group": "OTHER",
+  "n_active": 9,
+  "n_chains": 10
+ },
+ "AAPK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKAA1",
+  "gene_species": "AAPK1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 12
+ },
+ "AAPK1_MOUSE": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKAA1",
+  "gene_species": "AAPK1_MOUSE",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "AAPK1_RAT": {
+  "clusters": {
+   "ABAminus": 6,
+   "BLAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "PRKAA1",
+  "gene_species": "AAPK1_RAT",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 9
+ },
+ "AAPK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BBAminus": 2,
+   "BLAminus": 7,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKAA2",
+  "gene_species": "AAPK2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 7,
+  "n_chains": 21
+ },
+ "ABL1_HUMAN": {
+  "clusters": {
+   "BABtrans": 3,
+   "BBAminus": 29,
+   "BLAminus": 14,
+   "BLBplus": 6
+  },
+  "dominant": "BBAminus",
+  "gene": "ABL1",
+  "gene_species": "ABL1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 14,
+  "n_chains": 91
+ },
+ "ABL1_MOUSE": {
+  "clusters": {
+   "BBAminus": 26,
+   "BLAminus": 5
+  },
+  "dominant": "BBAminus",
+  "gene": "ABL1",
+  "gene_species": "ABL1_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 5,
+  "n_chains": 39
+ },
+ "ABL2_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "ABL2",
+  "gene_species": "ABL2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 3,
+  "n_chains": 5
+ },
+ "ABL2_MOUSE": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "ABL2",
+  "gene_species": "ABL2_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "ACK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 16,
+   "BLAminus": 7,
+   "BLBplus": 4
+  },
+  "dominant": "ABAminus",
+  "gene": "TNK2",
+  "gene_species": "ACK1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 7,
+  "n_chains": 28
+ },
+ "AKT1_HUMAN": {
+  "clusters": {
+   "BBAminus": 9,
+   "BLAminus": 20
+  },
+  "dominant": "BLAminus",
+  "gene": "AKT1",
+  "gene_species": "AKT1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 20,
+  "n_chains": 37
+ },
+ "AKT2_HUMAN": {
+  "clusters": {
+   "BBAminus": 2,
+   "BLAminus": 15
+  },
+  "dominant": "BLAminus",
+  "gene": "AKT2",
+  "gene_species": "AKT2_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 15,
+  "n_chains": 22
+ },
+ "ALK_HUMAN": {
+  "clusters": {
+   "ABAminus": 57,
+   "BBAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "ALK",
+  "gene_species": "ALK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 63
+ },
+ "AUKBA_XENLA": {
+  "clusters": {
+   "ABAminus": 22
+  },
+  "dominant": "ABAminus",
+  "gene": "AURKBA",
+  "gene_species": "AUKBA_XENLA",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 22
+ },
+ "AURKA_HUMAN": {
+  "clusters": {
+   "ABAminus": 18,
+   "BBAminus": 1,
+   "BLAminus": 99,
+   "BLAplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "AURKA",
+  "gene_species": "AURKA_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 99,
+  "n_chains": 198
+ },
+ "AURKA_MOUSE": {
+  "clusters": {
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "AURKA",
+  "gene_species": "AURKA_MOUSE",
+  "kinase_group": "CAMK",
+  "n_active": 5,
+  "n_chains": 8
+ },
+ "AURKB_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "AURKB",
+  "gene_species": "AURKB_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "AURKC_HUMAN": {
+  "clusters": {
+   "ABAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "AURKC",
+  "gene_species": "AURKC_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "AVR2A_HUMAN": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "ACVR2A",
+  "gene_species": "AVR2A_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "AVR2B_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "ACVR2B",
+  "gene_species": "AVR2B_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "B6KP12_TOXGV": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK",
+  "gene_species": "B6KP12_TOXGV",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "BAK1_ARATH": {
+  "clusters": {
+   "ABAminus": 3,
+   "BLAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "BAK1",
+  "gene_species": "BAK1_ARATH",
+  "kinase_group": "TKL",
+  "n_active": 2,
+  "n_chains": 6
+ },
+ "BIK1_ARATH": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "BIK1",
+  "gene_species": "BIK1_ARATH",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "BMP2K_HUMAN": {
+  "clusters": {
+   "ABAminus": 5,
+   "BLAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "BMP2K",
+  "gene_species": "BMP2K_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 2,
+  "n_chains": 7
+ },
+ "BMPR2_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "BMPR2",
+  "gene_species": "BMPR2_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "BMX_HUMAN": {
+  "clusters": {
+   "BABtrans": 5,
+   "BLBplus": 1
+  },
+  "dominant": "BABtrans",
+  "gene": "BMX",
+  "gene_species": "BMX_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "BRAF_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BBAminus": 73,
+   "BLAminus": 35,
+   "BLAplus": 37,
+   "BLBminus": 13,
+   "BLBplus": 18
+  },
+  "dominant": "BBAminus",
+  "gene": "BRAF",
+  "gene_species": "BRAF_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 35,
+  "n_chains": 192
+ },
+ "BRI1_ARATH": {
+  "clusters": {
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "BRI1",
+  "gene_species": "BRI1_ARATH",
+  "kinase_group": "TKL",
+  "n_active": 9,
+  "n_chains": 9
+ },
+ "BRSK2_MOUSE": {
+  "clusters": {
+   "BLBminus": 3
+  },
+  "dominant": "BLBminus",
+  "gene": "BRSK2",
+  "gene_species": "BRSK2_MOUSE",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "BTK_HUMAN": {
+  "clusters": {
+   "BABtrans": 4,
+   "BLAplus": 4,
+   "BLBplus": 133
+  },
+  "dominant": "BLBplus",
+  "gene": "BTK",
+  "gene_species": "BTK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 143
+ },
+ "BTK_MOUSE": {
+  "clusters": {
+   "BABtrans": 2,
+   "BLBplus": 7
+  },
+  "dominant": "BLBplus",
+  "gene": "BTK",
+  "gene_species": "BTK_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 9
+ },
+ "CD11B_HUMAN": {
+  "clusters": {
+   "ABAminus": 6,
+   "BLAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "CDK11B",
+  "gene_species": "CD11B_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 7
+ },
+ "CDC7_HUMAN": {
+  "clusters": {
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "CDC7",
+  "gene_species": "CDC7_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 9,
+  "n_chains": 9
+ },
+ "CDK12_HUMAN": {
+  "clusters": {
+   "ABAminus": 26,
+   "BLAminus": 49
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK12",
+  "gene_species": "CDK12_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 49,
+  "n_chains": 105
+ },
+ "CDK13_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK13",
+  "gene_species": "CDK13_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "CDK16_HUMAN": {
+  "clusters": {
+   "BBAminus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "CDK16",
+  "gene_species": "CDK16_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "CDK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 10,
+   "BLBplus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK1",
+  "gene_species": "CDK1_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 10,
+  "n_chains": 19
+ },
+ "CDK2H_PLAFK": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CRK2",
+  "gene_species": "CDK2H_PLAFK",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 8
+ },
+ "CDK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BLAminus": 316,
+   "BLBminus": 87,
+   "BLBplus": 19,
+   "BLBtrans": 129
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK2",
+  "gene_species": "CDK2_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 316,
+  "n_chains": 627
+ },
+ "CDK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK3",
+  "gene_species": "CDK3_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "CDK4_HUMAN": {
+  "clusters": {
+   "BLAminus": 1,
+   "BLAplus": 2,
+   "BLBplus": 5
+  },
+  "dominant": "BLBplus",
+  "gene": "CDK4",
+  "gene_species": "CDK4_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 15
+ },
+ "CDK5_HUMAN": {
+  "clusters": {
+   "BLAminus": 12
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK5",
+  "gene_species": "CDK5_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 12,
+  "n_chains": 12
+ },
+ "CDK6_HUMAN": {
+  "clusters": {
+   "BBAminus": 2,
+   "BLAminus": 5,
+   "BLBplus": 11
+  },
+  "dominant": "BLBplus",
+  "gene": "CDK6",
+  "gene_species": "CDK6_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 5,
+  "n_chains": 21
+ },
+ "CDK7_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 37,
+   "BLAplus": 1,
+   "BLBplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK7",
+  "gene_species": "CDK7_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 37,
+  "n_chains": 54
+ },
+ "CDK9_HUMAN": {
+  "clusters": {
+   "BLAminus": 33
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK9",
+  "gene_species": "CDK9_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 33,
+  "n_chains": 33
+ },
+ "CDKL1_HUMAN": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "CDKL1",
+  "gene_species": "CDKL1_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "CDKL2_HUMAN": {
+  "clusters": {
+   "BLAplus": 1,
+   "BLBminus": 1
+  },
+  "dominant": "BLAplus",
+  "gene": "CDKL2",
+  "gene_species": "CDKL2_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "CDKL3_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CDKL3",
+  "gene_species": "CDKL3_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "CDKL5_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CDKL5",
+  "gene_species": "CDKL5_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "CDPK1_PLABA": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CDPK1",
+  "gene_species": "CDPK1_PLABA",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "CDPK2_PLAFK": {
+  "clusters": {
+   "ABAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "CDPK2",
+  "gene_species": "CDPK2_PLAFK",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "CDPK4_PLAF7": {
+  "clusters": {
+   "BLBtrans": 1
+  },
+  "dominant": "BLBtrans",
+  "gene": "CDPK4",
+  "gene_species": "CDPK4_PLAF7",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "CHK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 129
+  },
+  "dominant": "BLAminus",
+  "gene": "CHEK1",
+  "gene_species": "CHK1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 129,
+  "n_chains": 129
+ },
+ "CHK2_HUMAN": {
+  "clusters": {
+   "BLAminus": 38,
+   "BLAplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CHEK2",
+  "gene_species": "CHK2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 38,
+  "n_chains": 39
+ },
+ "CIPKN_ARATH": {
+  "clusters": {
+   "BLBminus": 8
+  },
+  "dominant": "BLBminus",
+  "gene": "CIPK23",
+  "gene_species": "CIPKN_ARATH",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 8
+ },
+ "CIPKO_ARATH": {
+  "clusters": {
+   "BLBminus": 1,
+   "BLBtrans": 3
+  },
+  "dominant": "BLBtrans",
+  "gene": "CIPK24",
+  "gene_species": "CIPKO_ARATH",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "CKI1_SCHPO": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CKI1",
+  "gene_species": "CKI1_SCHPO",
+  "kinase_group": "CK1",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "CSF1R_HUMAN": {
+  "clusters": {
+   "BBAminus": 19,
+   "BLAminus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "CSF1R",
+  "gene_species": "CSF1R_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 21
+ },
+ "CSKP_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CASK",
+  "gene_species": "CSKP_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "CSK_HUMAN": {
+  "clusters": {
+   "BABtrans": 1,
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CSK",
+  "gene_species": "CSK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 4
+ },
+ "CSK_RAT": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "CSK",
+  "gene_species": "CSK_RAT",
+  "kinase_group": "TYR",
+  "n_active": 5,
+  "n_chains": 6
+ },
+ "CTK1_YEAST": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CTK1",
+  "gene_species": "CTK1_YEAST",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "CTR1_ARATH": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CTR1",
+  "gene_species": "CTR1_ARATH",
+  "kinase_group": "TKL",
+  "n_active": 2,
+  "n_chains": 4
+ },
+ "D6R938_HUMAN": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2D",
+  "gene_species": "D6R938_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "DCLK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 15
+  },
+  "dominant": "BLAminus",
+  "gene": "DCLK1",
+  "gene_species": "DCLK1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 15,
+  "n_chains": 16
+ },
+ "DDR1_HUMAN": {
+  "clusters": {
+   "BBAminus": 33
+  },
+  "dominant": "BBAminus",
+  "gene": "DDR1",
+  "gene_species": "DDR1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 41
+ },
+ "DDR2_HUMAN": {
+  "clusters": {
+   "BBAminus": 13
+  },
+  "dominant": "BBAminus",
+  "gene": "DDR2",
+  "gene_species": "DDR2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 13
+ },
+ "DMPK_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "DMPK",
+  "gene_species": "DMPK_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "DSOR1_DROME": {
+  "clusters": {
+   "BLBplus": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "DSOR1",
+  "gene_species": "DSOR1_DROME",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "E2AK2_HUMAN": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "EIF2AK2",
+  "gene_species": "E2AK2_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 3,
+  "n_chains": 6
+ },
+ "E2AK3_HUMAN": {
+  "clusters": {
+   "BBAminus": 4
+  },
+  "dominant": "BBAminus",
+  "gene": "EIF2AK3",
+  "gene_species": "E2AK3_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 9
+ },
+ "E2AK3_MOUSE": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "EIF2AK3",
+  "gene_species": "E2AK3_MOUSE",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "E2AK4_HUMAN": {
+  "clusters": {
+   "BABtrans": 1,
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "EIF2AK4",
+  "gene_species": "E2AK4_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 2,
+  "n_chains": 14
+ },
+ "EGFR_HUMAN": {
+  "clusters": {
+   "ABAminus": 5,
+   "BBAminus": 12,
+   "BLAminus": 160,
+   "BLAplus": 11,
+   "BLBminus": 4,
+   "BLBplus": 159,
+   "BLBtrans": 88
+  },
+  "dominant": "BLAminus",
+  "gene": "EGFR",
+  "gene_species": "EGFR_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 160,
+  "n_chains": 463
+ },
+ "EPHA2_HUMAN": {
+  "clusters": {
+   "ABAminus": 8,
+   "BBAminus": 23,
+   "BLAminus": 13,
+   "BLBminus": 28
+  },
+  "dominant": "BLBminus",
+  "gene": "EPHA2",
+  "gene_species": "EPHA2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 13,
+  "n_chains": 78
+ },
+ "EPHA3_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAminus": 18
+  },
+  "dominant": "BLAminus",
+  "gene": "EPHA3",
+  "gene_species": "EPHA3_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 18,
+  "n_chains": 20
+ },
+ "EPHA4_MOUSE": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "EPHA4",
+  "gene_species": "EPHA4_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "EPHA5_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "EPHA5",
+  "gene_species": "EPHA5_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "EPHA7_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAminus": 3,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "EPHA7",
+  "gene_species": "EPHA7_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 3,
+  "n_chains": 5
+ },
+ "EPHA8_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "EPHA8",
+  "gene_species": "EPHA8_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "EPHB1_HUMAN": {
+  "clusters": {
+   "BLAminus": 13
+  },
+  "dominant": "BLAminus",
+  "gene": "EPHB1",
+  "gene_species": "EPHB1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 13,
+  "n_chains": 13
+ },
+ "EPHB3_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "EPHB3",
+  "gene_species": "EPHB3_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "EPHB4_HUMAN": {
+  "clusters": {
+   "BBAminus": 3,
+   "BLAminus": 3,
+   "BLBminus": 11
+  },
+  "dominant": "BLBminus",
+  "gene": "EPHB4",
+  "gene_species": "EPHB4_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 3,
+  "n_chains": 17
+ },
+ "ERBB2_HUMAN": {
+  "clusters": {
+   "BLAminus": 2,
+   "BLBminus": 2,
+   "BLBplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "ERBB2",
+  "gene_species": "ERBB2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 16
+ },
+ "ERBB4_HUMAN": {
+  "clusters": {
+   "BLAminus": 3,
+   "BLBplus": 6
+  },
+  "dominant": "BLBplus",
+  "gene": "ERBB4",
+  "gene_species": "ERBB4_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 3,
+  "n_chains": 9
+ },
+ "ERN1_HUMAN": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 22,
+   "BLBplus": 11
+  },
+  "dominant": "BLAminus",
+  "gene": "ERN1",
+  "gene_species": "ERN1_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 22,
+  "n_chains": 40
+ },
+ "ERN1_MOUSE": {
+  "clusters": {
+   "BLBplus": 10
+  },
+  "dominant": "BLBplus",
+  "gene": "ERN1",
+  "gene_species": "ERN1_MOUSE",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 10
+ },
+ "F0V9W9_NEOCL": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "CDPKG",
+  "gene_species": "F0V9W9_NEOCL",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "F2UPG5_SALR5": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMKII",
+  "gene_species": "F2UPG5_SALR5",
+  "kinase_group": "CAMK",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "FAK1_CHICK": {
+  "clusters": {
+   "ABAminus": 7,
+   "BLAminus": 4
+  },
+  "dominant": "ABAminus",
+  "gene": "PTK2",
+  "gene_species": "FAK1_CHICK",
+  "kinase_group": "TYR",
+  "n_active": 4,
+  "n_chains": 27
+ },
+ "FAK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 6,
+   "BBAminus": 2,
+   "BLAminus": 7,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PTK2",
+  "gene_species": "FAK1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 7,
+  "n_chains": 38
+ },
+ "FAK2_HUMAN": {
+  "clusters": {
+   "BBAminus": 2
+  },
+  "dominant": "BBAminus",
+  "gene": "PTK2B",
+  "gene_species": "FAK2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 14
+ },
+ "FERON_ARATH": {
+  "clusters": {
+   "BLAminus": 10
+  },
+  "dominant": "BLAminus",
+  "gene": "FERONIA",
+  "gene_species": "FERON_ARATH",
+  "kinase_group": "TKL",
+  "n_active": 10,
+  "n_chains": 10
+ },
+ "FES_HUMAN": {
+  "clusters": {
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "FES",
+  "gene_species": "FES_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 5,
+  "n_chains": 5
+ },
+ "FGFR1_HUMAN": {
+  "clusters": {
+   "BLAminus": 8,
+   "BLAplus": 97,
+   "BLBminus": 1,
+   "BLBplus": 8
+  },
+  "dominant": "BLAplus",
+  "gene": "FGFR1",
+  "gene_species": "FGFR1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 8,
+  "n_chains": 114
+ },
+ "FGFR2_HUMAN": {
+  "clusters": {
+   "BLAminus": 84,
+   "BLAplus": 4,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "FGFR2",
+  "gene_species": "FGFR2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 84,
+  "n_chains": 91
+ },
+ "FGFR3_HUMAN": {
+  "clusters": {
+   "BLAminus": 4,
+   "BLAplus": 8,
+   "BLBplus": 1
+  },
+  "dominant": "BLAplus",
+  "gene": "FGFR3",
+  "gene_species": "FGFR3_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 4,
+  "n_chains": 13
+ },
+ "FGFR4_HUMAN": {
+  "clusters": {
+   "BBAminus": 4,
+   "BLAplus": 39,
+   "BLBplus": 2
+  },
+  "dominant": "BLAplus",
+  "gene": "FGFR4",
+  "gene_species": "FGFR4_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 50
+ },
+ "FGR_HUMAN": {
+  "clusters": {
+   "BLBplus": 2
+  },
+  "dominant": "BLBplus",
+  "gene": "FGR",
+  "gene_species": "FGR_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "FLT3_HUMAN": {
+  "clusters": {
+   "BBAminus": 3
+  },
+  "dominant": "BBAminus",
+  "gene": "FLT3",
+  "gene_species": "FLT3_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "FUS3_YEAST": {
+  "clusters": {
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "FUS3",
+  "gene_species": "FUS3_YEAST",
+  "kinase_group": "CMGC",
+  "n_active": 9,
+  "n_chains": 9
+ },
+ "FYN_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "FYN",
+  "gene_species": "FYN_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "G0SFC6_CHATD": {
+  "clusters": {
+   "ABAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "CDK7",
+  "gene_species": "G0SFC6_CHATD",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "GAK_HUMAN": {
+  "clusters": {
+   "ABAminus": 9,
+   "BLAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "GAK",
+  "gene_species": "GAK_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 2,
+  "n_chains": 11
+ },
+ "GCN2_YEAST": {
+  "clusters": {
+   "BLBminus": 16
+  },
+  "dominant": "BLBminus",
+  "gene": "GCN2",
+  "gene_species": "GCN2_YEAST",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 16
+ },
+ "GSK3A_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "GSK3A",
+  "gene_species": "GSK3A_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "GSK3B_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 154
+  },
+  "dominant": "BLAminus",
+  "gene": "GSK3B",
+  "gene_species": "GSK3B_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 154,
+  "n_chains": 157
+ },
+ "GSK3B_MOUSE": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 10
+  },
+  "dominant": "BLAminus",
+  "gene": "GSK3B",
+  "gene_species": "GSK3B_MOUSE",
+  "kinase_group": "CMGC",
+  "n_active": 10,
+  "n_chains": 11
+ },
+ "GWL_HUMAN": {
+  "clusters": {
+   "BLAplus": 1
+  },
+  "dominant": "BLAplus",
+  "gene": "MASTL",
+  "gene_species": "GWL_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "HCK_HUMAN": {
+  "clusters": {
+   "BLAminus": 5,
+   "BLBplus": 25,
+   "BLBtrans": 8
+  },
+  "dominant": "BLBplus",
+  "gene": "HCK",
+  "gene_species": "HCK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 5,
+  "n_chains": 44
+ },
+ "HRR25_YEAST": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "HRR25",
+  "gene_species": "HRR25_YEAST",
+  "kinase_group": "CK1",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "IGF1R_HUMAN": {
+  "clusters": {
+   "ABAminus": 24,
+   "BBAminus": 3,
+   "BLAminus": 2,
+   "BLBminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "IGF1R",
+  "gene_species": "IGF1R_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 59
+ },
+ "INSR_HUMAN": {
+  "clusters": {
+   "ABAminus": 4,
+   "BBAminus": 3,
+   "BLAminus": 8
+  },
+  "dominant": "BLAminus",
+  "gene": "INSR",
+  "gene_species": "INSR_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 8,
+  "n_chains": 22
+ },
+ "IRAK4_HUMAN": {
+  "clusters": {
+   "BLAminus": 224,
+   "BLBminus": 2,
+   "BLBtrans": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "IRAK4",
+  "gene_species": "IRAK4_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 224,
+  "n_chains": 229
+ },
+ "IRE1_YEAST": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 41
+  },
+  "dominant": "BLAminus",
+  "gene": "IRE1",
+  "gene_species": "IRE1_YEAST",
+  "kinase_group": "OTHER",
+  "n_active": 41,
+  "n_chains": 43
+ },
+ "ITK_HUMAN": {
+  "clusters": {
+   "BLAminus": 1,
+   "BLAplus": 25,
+   "BLBplus": 20
+  },
+  "dominant": "BLAplus",
+  "gene": "ITK",
+  "gene_species": "ITK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 47
+ },
+ "JAK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 75,
+   "BLAminus": 3
+  },
+  "dominant": "ABAminus",
+  "gene": "JAK1",
+  "gene_species": "JAK1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 3,
+  "n_chains": 78
+ },
+ "JAK1_MOUSE": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "JAK1",
+  "gene_species": "JAK1_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "JAK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 128,
+   "BBAminus": 3,
+   "BLAminus": 41
+  },
+  "dominant": "ABAminus",
+  "gene": "JAK2",
+  "gene_species": "JAK2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 41,
+  "n_chains": 174
+ },
+ "JAK2_MOUSE": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "JAK2",
+  "gene_species": "JAK2_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "JAK3_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 51
+  },
+  "dominant": "BLAminus",
+  "gene": "JAK3",
+  "gene_species": "JAK3_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 51,
+  "n_chains": 53
+ },
+ "JNK_DROME": {
+  "clusters": {
+   "ABAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "BSK",
+  "gene_species": "JNK_DROME",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "KAE1B_METJA": {
+  "clusters": {
+   "ABAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "BUD32",
+  "gene_species": "KAE1B_METJA",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 8
+ },
+ "KAPA_YEAST": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "TPK1",
+  "gene_species": "KAPA_YEAST",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "KAPCA_BOVIN": {
+  "clusters": {
+   "ABAminus": 11,
+   "BLAminus": 93
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKACA",
+  "gene_species": "KAPCA_BOVIN",
+  "kinase_group": "AGC",
+  "n_active": 93,
+  "n_chains": 105
+ },
+ "KAPCA_CRIGR": {
+  "clusters": {
+   "ABAminus": 39,
+   "BLAminus": 88
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKACA",
+  "gene_species": "KAPCA_CRIGR",
+  "kinase_group": "AGC",
+  "n_active": 88,
+  "n_chains": 127
+ },
+ "KAPCA_HUMAN": {
+  "clusters": {
+   "ABAminus": 8,
+   "BLAminus": 66
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKACA",
+  "gene_species": "KAPCA_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 66,
+  "n_chains": 74
+ },
+ "KAPCA_MOUSE": {
+  "clusters": {
+   "ABAminus": 19,
+   "BLAminus": 75
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKACA",
+  "gene_species": "KAPCA_MOUSE",
+  "kinase_group": "AGC",
+  "n_active": 75,
+  "n_chains": 97
+ },
+ "KAPCA_PIG": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKACA",
+  "gene_species": "KAPCA_PIG",
+  "kinase_group": "AGC",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KAPCA_RAT": {
+  "clusters": {
+   "ABAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "PRKACA",
+  "gene_species": "KAPCA_RAT",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "KC11_YEAST": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "YCK1",
+  "gene_species": "KC11_YEAST",
+  "kinase_group": "CK1",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "KC1A_HUMAN": {
+  "clusters": {
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1A1",
+  "gene_species": "KC1A_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 5,
+  "n_chains": 5
+ },
+ "KC1D_HUMAN": {
+  "clusters": {
+   "BLAminus": 114
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1D",
+  "gene_species": "KC1D_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 114,
+  "n_chains": 114
+ },
+ "KC1D_MOUSE": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1D",
+  "gene_species": "KC1D_MOUSE",
+  "kinase_group": "CK1",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KC1D_RAT": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1D",
+  "gene_species": "KC1D_RAT",
+  "kinase_group": "CK1",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KC1E_HUMAN": {
+  "clusters": {
+   "BBAminus": 2,
+   "BLAminus": 12
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1E",
+  "gene_species": "KC1E_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 12,
+  "n_chains": 14
+ },
+ "KC1G1_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1G1",
+  "gene_species": "KC1G1_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "KC1G2_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1G2",
+  "gene_species": "KC1G2_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KC1G3_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CSNK1G3",
+  "gene_species": "KC1G3_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KCC1A_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK1",
+  "gene_species": "KCC1A_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 2
+ },
+ "KCC1D_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "CAMK1D",
+  "gene_species": "KCC1D_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 5
+ },
+ "KCC1G_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "CAMK1G",
+  "gene_species": "KCC1G_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "KCC2A_DROME": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMKII",
+  "gene_species": "KCC2A_DROME",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "KCC2A_HUMAN": {
+  "clusters": {
+   "BLAminus": 22
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2A",
+  "gene_species": "KCC2A_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 22,
+  "n_chains": 25
+ },
+ "KCC2A_MOUSE": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2A",
+  "gene_species": "KCC2A_MOUSE",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "KCC2A_RAT": {
+  "clusters": {
+   "BLAminus": 12
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2A",
+  "gene_species": "KCC2A_RAT",
+  "kinase_group": "CAMK",
+  "n_active": 12,
+  "n_chains": 12
+ },
+ "KCC2B_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2B",
+  "gene_species": "KCC2B_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KCC2D_CAEEL": {
+  "clusters": {
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMKII",
+  "gene_species": "KCC2D_CAEEL",
+  "kinase_group": "CAMK",
+  "n_active": 9,
+  "n_chains": 9
+ },
+ "KCC2D_HUMAN": {
+  "clusters": {
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2D",
+  "gene_species": "KCC2D_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 9,
+  "n_chains": 9
+ },
+ "KCC2D_MOUSE": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2D",
+  "gene_species": "KCC2D_MOUSE",
+  "kinase_group": "CAMK",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "KCC2G_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMK2G",
+  "gene_species": "KCC2G_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "KGP1_HUMAN": {
+  "clusters": {
+   "ABAminus": 6,
+   "BLAminus": 11
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKG1",
+  "gene_species": "KGP1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 11,
+  "n_chains": 17
+ },
+ "KGP_PLAF7": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "PKG",
+  "gene_species": "KGP_PLAF7",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 2
+ },
+ "KGP_PLAVS": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "PKG",
+  "gene_species": "KGP_PLAVS",
+  "kinase_group": "AGC",
+  "n_active": 4,
+  "n_chains": 6
+ },
+ "KIN28_YEAST": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "KIN28",
+  "gene_species": "KIN28_YEAST",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "KIT_HUMAN": {
+  "clusters": {
+   "BBAminus": 36,
+   "BLAminus": 24
+  },
+  "dominant": "BBAminus",
+  "gene": "KIT",
+  "gene_species": "KIT_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 24,
+  "n_chains": 62
+ },
+ "KKCC1_HUMAN": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMKK1",
+  "gene_species": "KKCC1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "KKCC2_HUMAN": {
+  "clusters": {
+   "BLAminus": 19
+  },
+  "dominant": "BLAminus",
+  "gene": "CAMKK2",
+  "gene_species": "KKCC2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 19,
+  "n_chains": 19
+ },
+ "KPCA_HUMAN": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCA",
+  "gene_species": "KPCA_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "KPCB_HUMAN": {
+  "clusters": {
+   "ABAminus": 4,
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCB",
+  "gene_species": "KPCB_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 5,
+  "n_chains": 10
+ },
+ "KPCB_RAT": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCB",
+  "gene_species": "KPCB_RAT",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "KPCI_HUMAN": {
+  "clusters": {
+   "ABAminus": 4,
+   "BLAminus": 18
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCI",
+  "gene_species": "KPCI_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 18,
+  "n_chains": 22
+ },
+ "KPCI_MOUSE": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCI",
+  "gene_species": "KPCI_MOUSE",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "KPCL_HUMAN": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCH",
+  "gene_species": "KPCL_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "KPCT_HUMAN": {
+  "clusters": {
+   "BLAminus": 9
+  },
+  "dominant": "BLAminus",
+  "gene": "PRKCQ",
+  "gene_species": "KPCT_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 9,
+  "n_chains": 9
+ },
+ "KS6A1_HUMAN": {
+  "clusters": {
+   "ABAminus": 4,
+   "BLAminus": 4,
+   "BLAplus": 1,
+   "BLBplus": 3
+  },
+  "dominant": "ABAminus",
+  "gene": "RPS6KA1",
+  "gene_species": "KS6A1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 4,
+  "n_chains": 12
+ },
+ "KS6A3_HUMAN": {
+  "clusters": {
+   "ABAminus": 4,
+   "BLAminus": 4
+  },
+  "dominant": "ABAminus",
+  "gene": "RPS6KA3",
+  "gene_species": "KS6A3_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 4,
+  "n_chains": 20
+ },
+ "KS6A3_MOUSE": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "RPS6KA3",
+  "gene_species": "KS6A3_MOUSE",
+  "kinase_group": "AGC",
+  "n_active": 4,
+  "n_chains": 9
+ },
+ "KS6A5_HUMAN": {
+  "clusters": {
+   "BLAminus": 13
+  },
+  "dominant": "BLAminus",
+  "gene": "RPS6KA5",
+  "gene_species": "KS6A5_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 13,
+  "n_chains": 14
+ },
+ "KS6A6_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "RPS6KA6",
+  "gene_species": "KS6A6_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "KS6B1_HUMAN": {
+  "clusters": {
+   "ABAminus": 14,
+   "BLAminus": 4
+  },
+  "dominant": "ABAminus",
+  "gene": "RPS6KB1",
+  "gene_species": "KS6B1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 4,
+  "n_chains": 24
+ },
+ "KSYK_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAminus": 86,
+   "BLBplus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "SYK",
+  "gene_species": "KSYK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 86,
+  "n_chains": 91
+ },
+ "LCK_HUMAN": {
+  "clusters": {
+   "BBAminus": 6,
+   "BLAminus": 26,
+   "BLBminus": 1,
+   "BLBplus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "LCK",
+  "gene_species": "LCK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 26,
+  "n_chains": 37
+ },
+ "LET23_CAEEL": {
+  "clusters": {
+   "BLBplus": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "LET23",
+  "gene_species": "LET23_CAEEL",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "LIMK1_HUMAN": {
+  "clusters": {
+   "BBAminus": 8,
+   "BLAminus": 7,
+   "BLBplus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "LIMK1",
+  "gene_species": "LIMK1_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 7,
+  "n_chains": 18
+ },
+ "LIMK2_HUMAN": {
+  "clusters": {
+   "BBAminus": 5,
+   "BLBplus": 4
+  },
+  "dominant": "BBAminus",
+  "gene": "LIMK2",
+  "gene_species": "LIMK2_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 10
+ },
+ "LRRK2_HUMAN": {
+  "clusters": {
+   "BBAminus": 7,
+   "BLAminus": 7,
+   "BLBplus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "LRRK2",
+  "gene_species": "LRRK2_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 7,
+  "n_chains": 34
+ },
+ "LYN_HUMAN": {
+  "clusters": {
+   "ABAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "LYN",
+  "gene_species": "LYN_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "LYN_MOUSE": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "LYN",
+  "gene_species": "LYN_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "M2K5_ARATH": {
+  "clusters": {
+   "ABAminus": 5
+  },
+  "dominant": "ABAminus",
+  "gene": "MKK5",
+  "gene_species": "M2K5_ARATH",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 8
+ },
+ "M3K12_HUMAN": {
+  "clusters": {
+   "BLBminus": 1,
+   "BLBplus": 9
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP3K12",
+  "gene_species": "M3K12_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 10
+ },
+ "M3K20_HUMAN": {
+  "clusters": {
+   "BLAplus": 10
+  },
+  "dominant": "BLAplus",
+  "gene": "MAP3K20",
+  "gene_species": "M3K20_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 10
+ },
+ "M3K21_HUMAN": {
+  "clusters": {
+   "BLBplus": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP3K21",
+  "gene_species": "M3K21_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "M3K2_HUMAN": {
+  "clusters": {
+   "BBAminus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "MAP3K2",
+  "gene_species": "M3K2_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "M3K5_HUMAN": {
+  "clusters": {
+   "BABtrans": 2,
+   "BLAminus": 51
+  },
+  "dominant": "BLAminus",
+  "gene": "MAP3K5",
+  "gene_species": "M3K5_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 51,
+  "n_chains": 56
+ },
+ "M3K7_HUMAN": {
+  "clusters": {
+   "BBAminus": 4,
+   "BLAminus": 5,
+   "BLBminus": 4,
+   "BLBplus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MAP3K7",
+  "gene_species": "M3K7_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 5,
+  "n_chains": 24
+ },
+ "M3K9_HUMAN": {
+  "clusters": {
+   "BLBplus": 3
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP3K9",
+  "gene_species": "M3K9_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "M4K1_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BBAminus": 9,
+   "BLAminus": 34
+  },
+  "dominant": "BLAminus",
+  "gene": "MAP4K1",
+  "gene_species": "M4K1_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 34,
+  "n_chains": 60
+ },
+ "M4K3_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MAP4K3",
+  "gene_species": "M4K3_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "M4K4_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAminus": 4,
+   "BLBplus": 11
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP4K4",
+  "gene_species": "M4K4_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 4,
+  "n_chains": 34
+ },
+ "MAPK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 12,
+   "BLAminus": 104
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPKAPK2",
+  "gene_species": "MAPK2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 104,
+  "n_chains": 116
+ },
+ "MAPK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPKAPK3",
+  "gene_species": "MAPK3_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 5,
+  "n_chains": 5
+ },
+ "MARK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MARK1",
+  "gene_species": "MARK1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 2,
+  "n_chains": 10
+ },
+ "MARK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "MARK2",
+  "gene_species": "MARK2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 5,
+  "n_chains": 11
+ },
+ "MARK2_RAT": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MARK2",
+  "gene_species": "MARK2_RAT",
+  "kinase_group": "CAMK",
+  "n_active": 2,
+  "n_chains": 8
+ },
+ "MARK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 3,
+   "BLBminus": 1,
+   "BLBtrans": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MARK3",
+  "gene_species": "MARK3_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 14
+ },
+ "MARK4_HUMAN": {
+  "clusters": {
+   "BLBtrans": 1
+  },
+  "dominant": "BLBtrans",
+  "gene": "MARK4",
+  "gene_species": "MARK4_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "MELK_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 38,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MELK",
+  "gene_species": "MELK_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 38,
+  "n_chains": 45
+ },
+ "MELK_MOUSE": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MELK",
+  "gene_species": "MELK_MOUSE",
+  "kinase_group": "CAMK",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "MERTK_HUMAN": {
+  "clusters": {
+   "BBAminus": 4,
+   "BLAminus": 1,
+   "BLAplus": 1,
+   "BLBminus": 5,
+   "BLBplus": 18
+  },
+  "dominant": "BLBplus",
+  "gene": "MERTK",
+  "gene_species": "MERTK_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 30
+ },
+ "MET_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BBAminus": 28,
+   "BLBminus": 1,
+   "BLBplus": 73,
+   "BLBtrans": 1
+  },
+  "dominant": "BLBplus",
+  "gene": "MET",
+  "gene_species": "MET_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 110
+ },
+ "MK01_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BLAminus": 168
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK1",
+  "gene_species": "MK01_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 168,
+  "n_chains": 171
+ },
+ "MK01_RAT": {
+  "clusters": {
+   "BLAminus": 77
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK1",
+  "gene_species": "MK01_RAT",
+  "kinase_group": "CMGC",
+  "n_active": 77,
+  "n_chains": 80
+ },
+ "MK03_HUMAN": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK3",
+  "gene_species": "MK03_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "MK06_HUMAN": {
+  "clusters": {
+   "BLAminus": 7
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK6",
+  "gene_species": "MK06_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 7,
+  "n_chains": 11
+ },
+ "MK07_HUMAN": {
+  "clusters": {
+   "BLAminus": 11
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK7",
+  "gene_species": "MK07_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 11,
+  "n_chains": 13
+ },
+ "MK08_HUMAN": {
+  "clusters": {
+   "ABAminus": 38,
+   "BLAminus": 19
+  },
+  "dominant": "ABAminus",
+  "gene": "MAPK8",
+  "gene_species": "MK08_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 19,
+  "n_chains": 60
+ },
+ "MK09_HUMAN": {
+  "clusters": {
+   "ABAminus": 4
+  },
+  "dominant": "ABAminus",
+  "gene": "MAPK9",
+  "gene_species": "MK09_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 8
+ },
+ "MK10_HUMAN": {
+  "clusters": {
+   "ABAminus": 66,
+   "BLAminus": 1,
+   "BLBplus": 3
+  },
+  "dominant": "ABAminus",
+  "gene": "MAPK10",
+  "gene_species": "MK10_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 73
+ },
+ "MK11_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BBAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "MAPK11",
+  "gene_species": "MK11_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "MK12_HUMAN": {
+  "clusters": {
+   "ABAminus": 3,
+   "BLAminus": 3,
+   "BLBplus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "MAPK12",
+  "gene_species": "MK12_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 3,
+  "n_chains": 8
+ },
+ "MK13_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAminus": 2,
+   "BLBplus": 5
+  },
+  "dominant": "BLBplus",
+  "gene": "MAPK13",
+  "gene_species": "MK13_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 8
+ },
+ "MK14_HUMAN": {
+  "clusters": {
+   "BBAminus": 43,
+   "BLAminus": 8,
+   "BLAplus": 3,
+   "BLBminus": 35,
+   "BLBplus": 78
+  },
+  "dominant": "BLBplus",
+  "gene": "MAPK14",
+  "gene_species": "MK14_HUMAN",
+  "kinase_group": "CMGC",
+  "n_active": 8,
+  "n_chains": 217
+ },
+ "MK14_MOUSE": {
+  "clusters": {
+   "ABAminus": 1,
+   "BBAminus": 20,
+   "BLAminus": 7,
+   "BLBminus": 71,
+   "BLBplus": 20
+  },
+  "dominant": "BLBminus",
+  "gene": "MAPK14",
+  "gene_species": "MK14_MOUSE",
+  "kinase_group": "CMGC",
+  "n_active": 7,
+  "n_chains": 128
+ },
+ "MKNK2_HUMAN": {
+  "clusters": {
+   "BLBplus": 9
+  },
+  "dominant": "BLBplus",
+  "gene": "MKNK2",
+  "gene_species": "MKNK2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 10
+ },
+ "MP2K1_HUMAN": {
+  "clusters": {
+   "BLBminus": 2,
+   "BLBplus": 85
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP2K1",
+  "gene_species": "MP2K1_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 95
+ },
+ "MP2K1_RABIT": {
+  "clusters": {
+   "BLBplus": 14
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP2K1",
+  "gene_species": "MP2K1_RABIT",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 14
+ },
+ "MP2K2_HUMAN": {
+  "clusters": {
+   "BLBplus": 2
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP2K2",
+  "gene_species": "MP2K2_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "MP2K4_HUMAN": {
+  "clusters": {
+   "BLBplus": 4
+  },
+  "dominant": "BLBplus",
+  "gene": "MAP2K4",
+  "gene_species": "MP2K4_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "MP2K6_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MAP2K6",
+  "gene_species": "MP2K6_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 1,
+  "n_chains": 12
+ },
+ "MP2K7_HUMAN": {
+  "clusters": {
+   "ABAminus": 5,
+   "BBAminus": 2,
+   "BLAminus": 8,
+   "BLAplus": 1,
+   "BLBplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MAP2K7",
+  "gene_species": "MP2K7_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 8,
+  "n_chains": 35
+ },
+ "MPK4_ARATH": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MPK4",
+  "gene_species": "MPK4_ARATH",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "MPK6_ARATH": {
+  "clusters": {
+   "BLAminus": 2,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MPK6",
+  "gene_species": "MPK6_ARATH",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 4
+ },
+ "MPS1_PYRO7": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MPS1",
+  "gene_species": "MPS1_PYRO7",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "MPS1_PYROR": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "MPS1",
+  "gene_species": "MPS1_PYROR",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "MRCKA_RAT": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CDC42BPA",
+  "gene_species": "MRCKA_RAT",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "MRCKB_HUMAN": {
+  "clusters": {
+   "BLAminus": 8
+  },
+  "dominant": "BLAminus",
+  "gene": "CDC42BPB",
+  "gene_species": "MRCKB_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 8,
+  "n_chains": 8
+ },
+ "MUSK_RAT": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "MUSK",
+  "gene_species": "MUSK_RAT",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "NEK1_HUMAN": {
+  "clusters": {
+   "BABtrans": 4
+  },
+  "dominant": "BABtrans",
+  "gene": "NEK1",
+  "gene_species": "NEK1_HUMAN",
+  "kinase_group": "NEK",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "NEK2_HUMAN": {
+  "clusters": {
+   "BLBminus": 1
+  },
+  "dominant": "BLBminus",
+  "gene": "NEK2",
+  "gene_species": "NEK2_HUMAN",
+  "kinase_group": "NEK",
+  "n_active": 0,
+  "n_chains": 7
+ },
+ "NEK7_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "NEK7",
+  "gene_species": "NEK7_HUMAN",
+  "kinase_group": "NEK",
+  "n_active": 0,
+  "n_chains": 3
+ },
+ "NTRK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 6,
+   "BBAminus": 17
+  },
+  "dominant": "BBAminus",
+  "gene": "NTRK1",
+  "gene_species": "NTRK1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 57
+ },
+ "NTRK2_HUMAN": {
+  "clusters": {
+   "BBAminus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "NTRK2",
+  "gene_species": "NTRK2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "NTRK3_HUMAN": {
+  "clusters": {
+   "BBAminus": 4
+  },
+  "dominant": "BBAminus",
+  "gene": "NTRK3",
+  "gene_species": "NTRK3_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "O96214_PLAFA": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PK7",
+  "gene_species": "O96214_PLAFA",
+  "kinase_group": "OTHER",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "OXSR1_HUMAN": {
+  "clusters": {
+   "BLBtrans": 7
+  },
+  "dominant": "BLBtrans",
+  "gene": "OXSR1",
+  "gene_species": "OXSR1_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 8
+ },
+ "PAK1_HUMAN": {
+  "clusters": {
+   "BBAminus": 8,
+   "BLAminus": 27,
+   "BLAplus": 3,
+   "BLBplus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "PAK1",
+  "gene_species": "PAK1_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 27,
+  "n_chains": 44
+ },
+ "PAK2_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLAplus": 3,
+   "BLBplus": 1
+  },
+  "dominant": "BLAplus",
+  "gene": "PAK2",
+  "gene_species": "PAK2_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "PAK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PAK3",
+  "gene_species": "PAK3_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "PAK4_HUMAN": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 48
+  },
+  "dominant": "BLAminus",
+  "gene": "PAK4",
+  "gene_species": "PAK4_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 48,
+  "n_chains": 50
+ },
+ "PAK5_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "PAK5",
+  "gene_species": "PAK5_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "PAK6_HUMAN": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "PAK6",
+  "gene_species": "PAK6_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "PASK_HUMAN": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "PASK",
+  "gene_species": "PASK_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "PDPK1_HUMAN": {
+  "clusters": {
+   "BBAminus": 2,
+   "BLAminus": 77
+  },
+  "dominant": "BLAminus",
+  "gene": "PDPK1",
+  "gene_species": "PDPK1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 77,
+  "n_chains": 80
+ },
+ "PGFRA_HUMAN": {
+  "clusters": {
+   "BBAminus": 2,
+   "BLAminus": 2,
+   "BLAplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PDGFRA",
+  "gene_species": "PGFRA_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 11
+ },
+ "PHKG1_HUMAN": {
+  "clusters": {
+   "BLAminus": 16
+  },
+  "dominant": "BLAminus",
+  "gene": "PHKG1",
+  "gene_species": "PHKG1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 16,
+  "n_chains": 16
+ },
+ "PHKG1_RABIT": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "PHKG1",
+  "gene_species": "PHKG1_RABIT",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "PHKG2_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "PHKG2",
+  "gene_species": "PHKG2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "PHO85_YEAST": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "PHO85",
+  "gene_species": "PHO85_YEAST",
+  "kinase_group": "CMGC",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "PIM1_HUMAN": {
+  "clusters": {
+   "ABAminus": 5,
+   "BLAminus": 188,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PIM1",
+  "gene_species": "PIM1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 188,
+  "n_chains": 196
+ },
+ "PIM2_HUMAN": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "PIM2",
+  "gene_species": "PIM2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "PINK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PINK1",
+  "gene_species": "PINK1_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 1,
+  "n_chains": 7
+ },
+ "PINK1_PEDHC": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 10
+  },
+  "dominant": "BLAminus",
+  "gene": "PINK1",
+  "gene_species": "PINK1_PEDHC",
+  "kinase_group": "OTHER",
+  "n_active": 10,
+  "n_chains": 11
+ },
+ "PINK1_TRICA": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 7
+  },
+  "dominant": "BLAminus",
+  "gene": "PINK1",
+  "gene_species": "PINK1_TRICA",
+  "kinase_group": "OTHER",
+  "n_active": 7,
+  "n_chains": 11
+ },
+ "PKH2_CANAL": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PKH2",
+  "gene_species": "PKH2_CANAL",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "PKN1_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAplus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "PKN1",
+  "gene_species": "PKN1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "PKN2_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PKN2",
+  "gene_species": "PKN2_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "PKNA_MYCTU": {
+  "clusters": {
+   "BLAminus": 4,
+   "BLBminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "PKNA",
+  "gene_species": "PKNA_MYCTU",
+  "kinase_group": "OTHER",
+  "n_active": 4,
+  "n_chains": 8
+ },
+ "PKNB_MYCTU": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 6,
+   "BLBminus": 11
+  },
+  "dominant": "BLBminus",
+  "gene": "PKNB",
+  "gene_species": "PKNB_MYCTU",
+  "kinase_group": "OTHER",
+  "n_active": 6,
+  "n_chains": 23
+ },
+ "PKNE_MYCTU": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "PKNE",
+  "gene_species": "PKNE_MYCTU",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "PKNI_MYCTU": {
+  "clusters": {
+   "BLBminus": 6
+  },
+  "dominant": "BLBminus",
+  "gene": "PKNI",
+  "gene_species": "PKNI_MYCTU",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "PLK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 22
+  },
+  "dominant": "BLAminus",
+  "gene": "PLK1",
+  "gene_species": "PLK1_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 22,
+  "n_chains": 22
+ },
+ "PLK2_HUMAN": {
+  "clusters": {
+   "BLAminus": 4,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PLK2",
+  "gene_species": "PLK2_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 4,
+  "n_chains": 5
+ },
+ "PLK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "PLK3",
+  "gene_species": "PLK3_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "PLK4_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "PLK4",
+  "gene_species": "PLK4_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 2,
+  "n_chains": 4
+ },
+ "PTK6_HUMAN": {
+  "clusters": {
+   "BBAminus": 1,
+   "BLBplus": 11
+  },
+  "dominant": "BLBplus",
+  "gene": "PTK6",
+  "gene_species": "PTK6_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 12
+ },
+ "Q2QDG8_TOXGO": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK2",
+  "gene_species": "Q2QDG8_TOXGO",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "Q3HNM4_EIMTE": {
+  "clusters": {
+   "BLAminus": 8
+  },
+  "dominant": "BLAminus",
+  "gene": "CDPK",
+  "gene_species": "Q3HNM4_EIMTE",
+  "kinase_group": "CAMK",
+  "n_active": 8,
+  "n_chains": 8
+ },
+ "Q3HNM6_TOXGO": {
+  "clusters": {
+   "BLBplus": 2
+  },
+  "dominant": "BLBplus",
+  "gene": "CDPK3",
+  "gene_species": "Q3HNM6_TOXGO",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "Q3ZC95_BOVIN": {
+  "clusters": {
+   "BLBplus": 5
+  },
+  "dominant": "BLBplus",
+  "gene": "BTK",
+  "gene_species": "Q3ZC95_BOVIN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 5
+ },
+ "Q40234_SOLPI": {
+  "clusters": {
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "PTO",
+  "gene_species": "Q40234_SOLPI",
+  "kinase_group": "TKL",
+  "n_active": 5,
+  "n_chains": 5
+ },
+ "Q4KMI8_DANRE": {
+  "clusters": {
+   "BLAminus": 8
+  },
+  "dominant": "BLAminus",
+  "gene": "PLK1",
+  "gene_species": "Q4KMI8_DANRE",
+  "kinase_group": "CAMK",
+  "n_active": 8,
+  "n_chains": 8
+ },
+ "Q4QE15_LEIMA": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "GSK3",
+  "gene_species": "Q4QE15_LEIMA",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "Q53VM1_LOTJA": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "LSK1",
+  "gene_species": "Q53VM1_LOTJA",
+  "kinase_group": "CMGC",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "Q582V7_TRYB2": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "TB0348O8470",
+  "gene_species": "Q582V7_TRYB2",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "Q5CRJ8_CRYPI": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "CDK",
+  "gene_species": "Q5CRJ8_CRYPI",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "Q5CS01_CRYPI": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CDPK3",
+  "gene_species": "Q5CS01_CRYPI",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "Q5CYL9_CRYPI": {
+  "clusters": {
+   "ABAminus": 3,
+   "BLAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "CDPK2",
+  "gene_species": "Q5CYL9_CRYPI",
+  "kinase_group": "CAMK",
+  "n_active": 1,
+  "n_chains": 4
+ },
+ "Q5CZ29_CRYPI": {
+  "clusters": {
+   "ABAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "CDPK4",
+  "gene_species": "Q5CZ29_CRYPI",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "Q5WZW9_LEGPL": {
+  "clusters": {
+   "BLAminus": 4
+  },
+  "dominant": "BLAminus",
+  "gene": "LPL0262",
+  "gene_species": "Q5WZW9_LEGPL",
+  "kinase_group": "OTHER",
+  "n_active": 4,
+  "n_chains": 4
+ },
+ "Q6DRK7_DANRE": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "PLK1",
+  "gene_species": "Q6DRK7_DANRE",
+  "kinase_group": "CAMK",
+  "n_active": 3,
+  "n_chains": 4
+ },
+ "Q6FS46_CANGA": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "HRR25",
+  "gene_species": "Q6FS46_CANGA",
+  "kinase_group": "CK1",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "Q7KQK7_PLAF7": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "MAPK",
+  "gene_species": "Q7KQK7_PLAF7",
+  "kinase_group": "CMGC",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "Q7YTF7_PLAF7": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "PK7",
+  "gene_species": "Q7YTF7_PLAF7",
+  "kinase_group": "OTHER",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "Q86NK8_DROME": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "GISH",
+  "gene_species": "Q86NK8_DROME",
+  "kinase_group": "CK1",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "Q8LR51_ORYSJ": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "CKIL",
+  "gene_species": "Q8LR51_ORYSJ",
+  "kinase_group": "CK1",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "Q9BJF5_TOXGO": {
+  "clusters": {
+   "BLAminus": 2,
+   "BLBminus": 1,
+   "BLBplus": 1,
+   "BLBtrans": 3
+  },
+  "dominant": "BLBtrans",
+  "gene": "CDPK1",
+  "gene_species": "Q9BJF5_TOXGO",
+  "kinase_group": "CAMK",
+  "n_active": 2,
+  "n_chains": 45
+ },
+ "RAD53_YEAST": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLBminus": 2
+  },
+  "dominant": "BLBminus",
+  "gene": "RAD53",
+  "gene_species": "RAD53_YEAST",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "RAF1_HUMAN": {
+  "clusters": {
+   "BLAminus": 3,
+   "BLAplus": 2,
+   "BLBminus": 2,
+   "BLBplus": 6
+  },
+  "dominant": "BLBplus",
+  "gene": "RAF1",
+  "gene_species": "RAF1_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 3,
+  "n_chains": 22
+ },
+ "RET_HUMAN": {
+  "clusters": {
+   "BLAminus": 36
+  },
+  "dominant": "BLAminus",
+  "gene": "RET",
+  "gene_species": "RET_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 36,
+  "n_chains": 36
+ },
+ "RIPK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 4,
+   "BLBplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "RIPK3",
+  "gene_species": "RIPK3_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 4,
+  "n_chains": 5
+ },
+ "RIPK3_MOUSE": {
+  "clusters": {
+   "BLAminus": 11,
+   "BLBplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "RIPK3",
+  "gene_species": "RIPK3_MOUSE",
+  "kinase_group": "TKL",
+  "n_active": 11,
+  "n_chains": 13
+ },
+ "ROCK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 22,
+   "BLAminus": 46,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "ROCK1",
+  "gene_species": "ROCK1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 46,
+  "n_chains": 75
+ },
+ "ROCK2_BOVIN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 1
+  },
+  "dominant": "ABAminus",
+  "gene": "ROCK2",
+  "gene_species": "ROCK2_BOVIN",
+  "kinase_group": "AGC",
+  "n_active": 1,
+  "n_chains": 3
+ },
+ "ROCK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 23,
+   "BBAminus": 6,
+   "BLAminus": 48
+  },
+  "dominant": "BLAminus",
+  "gene": "ROCK2",
+  "gene_species": "ROCK2_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 48,
+  "n_chains": 80
+ },
+ "ROCO4_DICDI": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 5,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "ROCO4",
+  "gene_species": "ROCO4_DICDI",
+  "kinase_group": "TKL",
+  "n_active": 5,
+  "n_chains": 7
+ },
+ "RON_HUMAN": {
+  "clusters": {
+   "BLBplus": 2
+  },
+  "dominant": "BLBplus",
+  "gene": "MST1R",
+  "gene_species": "RON_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "ROS1_HUMAN": {
+  "clusters": {
+   "ABAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "ROS1",
+  "gene_species": "ROS1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "SBIR1_ARATH": {
+  "clusters": {
+   "BLBplus": 2
+  },
+  "dominant": "BLBplus",
+  "gene": "SOBIR1",
+  "gene_species": "SBIR1_ARATH",
+  "kinase_group": "TKL",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "SGK1_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "SGK1",
+  "gene_species": "SGK1_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "SIK3_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BLAminus": 19
+  },
+  "dominant": "BLAminus",
+  "gene": "SIK3",
+  "gene_species": "SIK3_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 19,
+  "n_chains": 21
+ },
+ "SLK_HUMAN": {
+  "clusters": {
+   "BBAminus": 4,
+   "BLAminus": 5
+  },
+  "dominant": "BLAminus",
+  "gene": "SLK",
+  "gene_species": "SLK_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 5,
+  "n_chains": 11
+ },
+ "SNF1_SCHPO": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "SSP2",
+  "gene_species": "SNF1_SCHPO",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "SNF1_YEAST": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "SNF1",
+  "gene_species": "SNF1_YEAST",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 6
+ },
+ "SNRK_HUMAN": {
+  "clusters": {
+   "BLBminus": 2
+  },
+  "dominant": "BLBminus",
+  "gene": "SNRK",
+  "gene_species": "SNRK_HUMAN",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "SRC_CHICK": {
+  "clusters": {
+   "ABAminus": 2,
+   "BBAminus": 24,
+   "BLAminus": 53,
+   "BLAplus": 4,
+   "BLBminus": 7,
+   "BLBplus": 4,
+   "BLBtrans": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "SRC",
+  "gene_species": "SRC_CHICK",
+  "kinase_group": "TYR",
+  "n_active": 53,
+  "n_chains": 113
+ },
+ "SRC_HUMAN": {
+  "clusters": {
+   "BABtrans": 1,
+   "BBAminus": 2,
+   "BLAminus": 23,
+   "BLBminus": 1,
+   "BLBplus": 7
+  },
+  "dominant": "BLAminus",
+  "gene": "SRC",
+  "gene_species": "SRC_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 23,
+  "n_chains": 34
+ },
+ "SRC_MOUSE": {
+  "clusters": {
+   "BLBplus": 2
+  },
+  "dominant": "BLBplus",
+  "gene": "SRC",
+  "gene_species": "SRC_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "SRK2E_ARATH": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "SRK2E",
+  "gene_species": "SRK2E_ARATH",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 7
+ },
+ "SRK2I_ARATH": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "SRK2I",
+  "gene_species": "SRK2I_ARATH",
+  "kinase_group": "CAMK",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "STK10_HUMAN": {
+  "clusters": {
+   "ABAminus": 2,
+   "BBAminus": 3,
+   "BLAminus": 7,
+   "BLBminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "STK10",
+  "gene_species": "STK10_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 7,
+  "n_chains": 23
+ },
+ "STK24_HUMAN": {
+  "clusters": {
+   "BLAminus": 28,
+   "BLBminus": 16,
+   "BLBplus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "STK24",
+  "gene_species": "STK24_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 28,
+  "n_chains": 46
+ },
+ "STK25_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "STK25",
+  "gene_species": "STK25_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "STK26_HUMAN": {
+  "clusters": {
+   "BLBminus": 2
+  },
+  "dominant": "BLBminus",
+  "gene": "STK26",
+  "gene_species": "STK26_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "STK38_HUMAN": {
+  "clusters": {},
+  "dominant": null,
+  "gene": "STK38",
+  "gene_species": "STK38_HUMAN",
+  "kinase_group": "AGC",
+  "n_active": 0,
+  "n_chains": 2
+ },
+ "STK39_MOUSE": {
+  "clusters": {
+   "BLBtrans": 2
+  },
+  "dominant": "BLBtrans",
+  "gene": "STK39",
+  "gene_species": "STK39_MOUSE",
+  "kinase_group": "STE",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "STK3_HUMAN": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 3,
+   "BLAplus": 1,
+   "BLBminus": 8
+  },
+  "dominant": "BLBminus",
+  "gene": "STK3",
+  "gene_species": "STK3_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 3,
+  "n_chains": 14
+ },
+ "STK4_HUMAN": {
+  "clusters": {
+   "BLAminus": 9,
+   "BLBminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "STK4",
+  "gene_species": "STK4_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 9,
+  "n_chains": 12
+ },
+ "TAOK2_RAT": {
+  "clusters": {
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "TAOK2",
+  "gene_species": "TAOK2_RAT",
+  "kinase_group": "STE",
+  "n_active": 6,
+  "n_chains": 6
+ },
+ "TAOK3_HUMAN": {
+  "clusters": {
+   "BLAminus": 1
+  },
+  "dominant": "BLAminus",
+  "gene": "TAOK3",
+  "gene_species": "TAOK3_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 1,
+  "n_chains": 1
+ },
+ "TBK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 7,
+   "BLBplus": 9
+  },
+  "dominant": "BLBplus",
+  "gene": "TBK1",
+  "gene_species": "TBK1_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 7,
+  "n_chains": 24
+ },
+ "TBK1_MOUSE": {
+  "clusters": {
+   "BLAplus": 2,
+   "BLBplus": 2
+  },
+  "dominant": "BLAplus",
+  "gene": "TBK1",
+  "gene_species": "TBK1_MOUSE",
+  "kinase_group": "OTHER",
+  "n_active": 0,
+  "n_chains": 4
+ },
+ "TGFR1_HUMAN": {
+  "clusters": {
+   "BLAminus": 3
+  },
+  "dominant": "BLAminus",
+  "gene": "TGFBR1",
+  "gene_species": "TGFR1_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 3,
+  "n_chains": 3
+ },
+ "TGFR2_HUMAN": {
+  "clusters": {
+   "ABAminus": 1,
+   "BLAminus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "TGFBR2",
+  "gene_species": "TGFR2_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 6,
+  "n_chains": 7
+ },
+ "TIE2_HUMAN": {
+  "clusters": {
+   "BABtrans": 2,
+   "BBAminus": 5,
+   "BLBplus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "TEK",
+  "gene_species": "TIE2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 11
+ },
+ "TNI3K_HUMAN": {
+  "clusters": {
+   "BBAminus": 8,
+   "BLAminus": 12
+  },
+  "dominant": "BLAminus",
+  "gene": "TNNI3K",
+  "gene_species": "TNI3K_HUMAN",
+  "kinase_group": "TKL",
+  "n_active": 12,
+  "n_chains": 20
+ },
+ "TNIK_HUMAN": {
+  "clusters": {
+   "BLAminus": 14,
+   "BLBplus": 6
+  },
+  "dominant": "BLAminus",
+  "gene": "TNIK",
+  "gene_species": "TNIK_HUMAN",
+  "kinase_group": "STE",
+  "n_active": 14,
+  "n_chains": 22
+ },
+ "TTBK1_HUMAN": {
+  "clusters": {
+   "ABAminus": 5,
+   "BLAminus": 12
+  },
+  "dominant": "BLAminus",
+  "gene": "TTBK1",
+  "gene_species": "TTBK1_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 12,
+  "n_chains": 17
+ },
+ "TTBK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 6,
+   "BLAminus": 2
+  },
+  "dominant": "ABAminus",
+  "gene": "TTBK2",
+  "gene_species": "TTBK2_HUMAN",
+  "kinase_group": "CK1",
+  "n_active": 2,
+  "n_chains": 8
+ },
+ "TYK2_HUMAN": {
+  "clusters": {
+   "ABAminus": 15,
+   "BLAminus": 14
+  },
+  "dominant": "ABAminus",
+  "gene": "TYK2",
+  "gene_species": "TYK2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 14,
+  "n_chains": 30
+ },
+ "TYRO3_MOUSE": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "TYRO3",
+  "gene_species": "TYRO3_MOUSE",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "UFO_HUMAN": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "AXL",
+  "gene_species": "UFO_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "ULK1_HUMAN": {
+  "clusters": {
+   "BLAminus": 27
+  },
+  "dominant": "BLAminus",
+  "gene": "ULK1",
+  "gene_species": "ULK1_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 27,
+  "n_chains": 27
+ },
+ "ULK2_HUMAN": {
+  "clusters": {
+   "BLAminus": 15
+  },
+  "dominant": "BLAminus",
+  "gene": "ULK2",
+  "gene_species": "ULK2_HUMAN",
+  "kinase_group": "OTHER",
+  "n_active": 15,
+  "n_chains": 15
+ },
+ "VGFR1_HUMAN": {
+  "clusters": {
+   "BBAminus": 1
+  },
+  "dominant": "BBAminus",
+  "gene": "FLT1",
+  "gene_species": "VGFR1_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 0,
+  "n_chains": 1
+ },
+ "VGFR2_HUMAN": {
+  "clusters": {
+   "BBAminus": 32,
+   "BLAminus": 1,
+   "BLAplus": 1,
+   "BLBplus": 3
+  },
+  "dominant": "BBAminus",
+  "gene": "KDR",
+  "gene_species": "VGFR2_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 39
+ },
+ "YCK2_CANAL": {
+  "clusters": {
+   "BLAminus": 2
+  },
+  "dominant": "BLAminus",
+  "gene": "YCK2",
+  "gene_species": "YCK2_CANAL",
+  "kinase_group": "CK1",
+  "n_active": 2,
+  "n_chains": 2
+ },
+ "ZAP70_HUMAN": {
+  "clusters": {
+   "BLAminus": 1,
+   "BLAplus": 2
+  },
+  "dominant": "BLAplus",
+  "gene": "ZAP70",
+  "gene_species": "ZAP70_HUMAN",
+  "kinase_group": "TYR",
+  "n_active": 1,
+  "n_chains": 3
+ }
+}

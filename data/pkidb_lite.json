@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "source": "FDA-approved kinase inhibitor co-crystal structures, derived from fda_inhibitor_validation.json",
+    "schema": "kinase inhibitor → PDB → expected DFG state + Roskoski type",
+    "n_entries": 30,
+    "license": "Public domain (FDA labels) + curated from primary publications. See per-entry ref field for citation.",
+    "version": "0.1-fda-fallback",
+    "note": "This is a small fallback dataset. Replace with full PKIDB (n~600) when fetched from icoa.fr."
+  },
+  "ligands": [
+    {"name": "imatinib",     "target": "ABL1",   "pdb": "1IEP", "type": "II",  "expected_dfg": "DFGout", "ref": "Schindler 2000 Science"},
+    {"name": "imatinib",     "target": "ABL1",   "pdb": "2HYY", "type": "II",  "expected_dfg": "DFGout", "ref": "Cowan-Jacob 2007 Acta D"},
+    {"name": "imatinib",     "target": "KIT",    "pdb": "1T46", "type": "II",  "expected_dfg": "DFGout", "ref": "Mol et al 2004 JBC"},
+    {"name": "nilotinib",    "target": "ABL1",   "pdb": "3CS9", "type": "II",  "expected_dfg": "DFGout", "ref": "Manley 2007 BBA"},
+    {"name": "dasatinib",    "target": "ABL1",   "pdb": "2GQG", "type": "I",   "expected_dfg": "DFGin",  "ref": "Tokarski 2006 Cancer Res"},
+    {"name": "dasatinib",    "target": "SRC",    "pdb": "3G5D", "type": "I",   "expected_dfg": "DFGin",  "ref": "Getlik 2009 JMC"},
+    {"name": "sorafenib",    "target": "BRAF",   "pdb": "1UWH", "type": "II",  "expected_dfg": "DFGout", "ref": "Wan 2004 Cell"},
+    {"name": "sorafenib",    "target": "VEGFR2", "pdb": "4ASD", "type": "II",  "expected_dfg": "DFGout", "ref": "McTigue 2012 PNAS"},
+    {"name": "sunitinib",    "target": "KIT",    "pdb": "3G0E", "type": "II",  "expected_dfg": "DFGout", "ref": "Gajiwala 2009 PNAS"},
+    {"name": "vandetanib",   "target": "RET",    "pdb": "2IVU", "type": "I",   "expected_dfg": "DFGin",  "ref": "Knowles 2006 PNAS"},
+    {"name": "gefitinib",    "target": "EGFR",   "pdb": "2ITY", "type": "I",   "expected_dfg": "DFGin",  "ref": "Yun 2007 Cancer Cell"},
+    {"name": "erlotinib",    "target": "EGFR",   "pdb": "1M17", "type": "I",   "expected_dfg": "DFGin",  "ref": "Stamos 2002 JBC"},
+    {"name": "lapatinib",    "target": "EGFR",   "pdb": "1XKK", "type": "I",   "expected_dfg": "DFGin",  "ref": "Wood 2004 Cancer Res"},
+    {"name": "crizotinib",   "target": "ALK",    "pdb": "2XP2", "type": "I",   "expected_dfg": "DFGin",  "ref": "Cui 2011 JMC"},
+    {"name": "crizotinib",   "target": "MET",    "pdb": "2WGJ", "type": "I",   "expected_dfg": "DFGin",  "ref": "Cui 2011 JMC"},
+    {"name": "vemurafenib",  "target": "BRAF",   "pdb": "3OG7", "type": "I",   "expected_dfg": "DFGin",  "ref": "Bollag 2010 Nature"},
+    {"name": "dabrafenib",   "target": "BRAF",   "pdb": "4XV2", "type": "I",   "expected_dfg": "DFGin",  "ref": "Tsai 2008 PNAS"},
+    {"name": "ibrutinib",    "target": "BTK",    "pdb": "5P9J", "type": "I",   "expected_dfg": "DFGin",  "ref": "Bender 2017 JCB"},
+    {"name": "ruxolitinib",  "target": "JAK2",   "pdb": "4U5J", "type": "I",   "expected_dfg": "DFGin",  "ref": "Davis 2013 JBC"},
+    {"name": "tofacitinib",  "target": "JAK1",   "pdb": "3EYG", "type": "I",   "expected_dfg": "DFGin",  "ref": "Williams 2009 JMB"},
+    {"name": "tofacitinib",  "target": "JAK3",   "pdb": "3LXK", "type": "I",   "expected_dfg": "DFGin",  "ref": "Soth 2013 JMC"},
+    {"name": "palbociclib",  "target": "CDK6",   "pdb": "2EUF", "type": "I",   "expected_dfg": "DFGin",  "ref": "Lu 2014 PNAS"},
+    {"name": "cabozantinib", "target": "MET",    "pdb": "3LQ8", "type": "II",  "expected_dfg": "DFGout", "ref": "Yakes 2011 Mol Cancer Ther"},
+    {"name": "regorafenib",  "target": "VEGFR2", "pdb": "4ASE", "type": "II",  "expected_dfg": "DFGout", "ref": "Wilhelm 2011 Int J Cancer"},
+    {"name": "axitinib",     "target": "VEGFR2", "pdb": "4AG8", "type": "I",   "expected_dfg": "DFGin",  "ref": "McTigue 2012 PNAS"},
+    {"name": "trametinib",   "target": "MEK1",   "pdb": "7M0V", "type": "III", "expected_dfg": "DFGin",  "ref": "Khan 2022 Cell Rep Phys Sci"},
+    {"name": "osimertinib",  "target": "EGFR",   "pdb": "4ZAU", "type": "I",   "expected_dfg": "DFGin",  "ref": "Ward 2013 JMC"},
+    {"name": "ponatinib",    "target": "ABL1",   "pdb": "3IK3", "type": "II",  "expected_dfg": "DFGout", "ref": "Zhou 2011 ChemBio"},
+    {"name": "ceritinib",    "target": "ALK",    "pdb": "4MKC", "type": "I",   "expected_dfg": "DFGin",  "ref": "Friboulet 2014 Cancer Discov"},
+    {"name": "encorafenib",  "target": "BRAF",   "pdb": "5JRQ", "type": "I",   "expected_dfg": "DFGin",  "ref": "Adelmann 2016 Cancer Cell"}
+  ],
+  "by_pdb": {}
+}

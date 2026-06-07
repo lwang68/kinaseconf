@@ -1,0 +1,31 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / test output
+node_modules/
+test-results/
+playwright-report/
+
+# Local servers / logs
+*.log
+
+# Guardrail: never commit private working data if this folder is ever used for
+# development. The public app does not need any of these.
+minerva_v2/
+dyrk1a_pipeline_input/
+_kcout_*.txt
+*_REMD_*.xtc
+*pY419*
+*dyrk1a_dfg*

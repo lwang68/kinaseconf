@@ -1,0 +1,11 @@
+{
+  "n_chains_queried": 7459,
+  "n_klifs_returned": 5831,
+  "n_compared": 5831,
+  "n_agree": 5796,
+  "agreement_rate": 0.9939975990396158,
+  "cohens_kappa": 0.963987112049958,
+  "interpretation": "almost perfect",
+  "klifs_url": "https://klifs.net/api",
+  "note": "KLIFS uses a different curation scheme (M\u00f6bitz-style + KLIFS rules) than KinCoRe. Disagreements are NOT necessarily errors in our model \u2014 they reflect curator differences. See klifs_disagreements.csv for a chain-level catalogue."
+}

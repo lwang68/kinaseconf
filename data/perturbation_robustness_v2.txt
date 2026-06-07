@@ -1,0 +1,15 @@
+Wide-grid perturbation robustness (7,459 chains, 100 trials per level)
+======================================================================
+
+Baseline accuracy (no noise): 0.9957
+Decision-boundary sigma (50% flip): dih ~ 69.0 deg, dist ~ 3.58 A
+
+Level           Dih sigma deg   Dist sigma A      Flipped %    Noisy acc
+----------------------------------------------------------------------
+noticeable                2.0           0.20       0.04 +/- 0.02      99.58%
+large                     5.0           0.30       0.11 +/- 0.03      99.57%
+extreme                  10.0           0.50       0.28 +/- 0.04      99.48%
+severe                   20.0           1.00       1.23 +/- 0.11      98.61%
+breaking                 40.0           2.00      14.77 +/- 0.39      85.14%
+destructive              60.0           3.00      40.41 +/- 0.51      59.53%
+worst                    90.0           5.00      68.15 +/- 0.55      31.83%

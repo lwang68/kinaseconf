@@ -1,0 +1,50 @@
+Temporal hold-out validation (HMMER-anchored, refinement-stratified)
+======================================================================
+
+Cutoff date:                  2024-01-01
+PDBs input:                   505
+HMMER-anchored chains:        320
+Classified:                   270
+  ... with 5/5 anchors refined: 252
+KLIFS-comparable:             28
+KLIFS agreement (overall):    28 (100.00%)
+
+KLIFS agreement stratified by anchor refinement quality
+----------------------------------------------------------------------
+  (5/5 = all canonical motif residues found by chemical-identity refinement;
+   lower numbers indicate atypical kinases with non-canonical residues)
+
+  5_of_5_refined         n=  28  agree= 28  rate=100.0%
+
+Anchor positions failing refinement (across all 320 chains)
+----------------------------------------------------------------------
+  beta3_K    failed in    7 / 270 chains (2.6%)
+  DFG_F      failed in    6 / 270 chains (2.2%)
+  DFG_D      failed in    5 / 270 chains (1.9%)
+  HRD_D      failed in    4 / 270 chains (1.5%)
+
+Predicted cluster distribution (5/5-refined only — these are the
+most reliable predictions for which the model was actually trained)
+----------------------------------------------------------------------
+  BLAminus     175 (69.4%)
+  BLBplus       27 (10.7%)
+  ABAminus      23 (9.1%)
+  BBAminus      11 (4.4%)
+  BLBminus       9 (3.6%)
+  BLAplus        7 (2.8%)
+
+Predicted cluster distribution (all 320 chains, including atypical)
+----------------------------------------------------------------------
+  BLAminus     183 (67.8%)
+  BLBplus       28 (10.4%)
+  ABAminus      23 (8.5%)
+  BBAminus      14 (5.2%)
+  BLBminus      11 (4.1%)
+  BLAplus       10 (3.7%)
+  BLBtrans       1 (0.4%)
+
+Error breakdown
+----------------------------------------------------------------------
+  could not compute: ['D1', 'D2']: 42
+  missing residue in PDB chain (anchor resseq not present): 4
+  could not compute: ['chi1_F', 'D1', 'D2']: 4

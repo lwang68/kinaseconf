@@ -1,0 +1,438 @@
+{
+  "_meta": {
+    "purpose": "v10.H \u2014 stratified breakdown of HMMER-anchored FDA validation",
+    "anchoring_method": "HMMER PF00069 \u222a PF07714 union",
+    "fetched_at": "2026-05-27T13:07:50.044208+00:00"
+  },
+  "by_type": [
+    {
+      "type": "I",
+      "sum": 106,
+      "count": 126,
+      "agreement": 0.8412698412698413
+    },
+    {
+      "type": "I-1/2",
+      "sum": 12,
+      "count": 33,
+      "agreement": 0.36363636363636365
+    },
+    {
+      "type": "II",
+      "sum": 56,
+      "count": 66,
+      "agreement": 0.8484848484848485
+    },
+    {
+      "type": "III",
+      "sum": 12,
+      "count": 13,
+      "agreement": 0.9230769230769231
+    }
+  ],
+  "by_target_family": [
+    {
+      "target_family": "AGC",
+      "sum": 1,
+      "count": 1,
+      "agreement": 1.0
+    },
+    {
+      "target_family": "CMGC",
+      "sum": 22,
+      "count": 25,
+      "agreement": 0.88
+    },
+    {
+      "target_family": "STE",
+      "sum": 8,
+      "count": 9,
+      "agreement": 0.8888888888888888
+    },
+    {
+      "target_family": "TKL",
+      "sum": 13,
+      "count": 21,
+      "agreement": 0.6190476190476191
+    },
+    {
+      "target_family": "TYR",
+      "sum": 142,
+      "count": 182,
+      "agreement": 0.7802197802197802
+    }
+  ],
+  "per_drug_target": [
+    {
+      "drug": "Abemaciclib",
+      "target": "CDK4",
+      "n_pdbs": 4,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Afatinib",
+      "target": "EGFR",
+      "n_pdbs": 1,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Alectinib",
+      "target": "ALK",
+      "n_pdbs": 2,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Axitinib",
+      "target": "FLT1",
+      "n_pdbs": 4,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Baricitinib",
+      "target": "JAK1",
+      "n_pdbs": 3,
+      "n_match": 3,
+      "any_match": true
+    },
+    {
+      "drug": "Bosutinib",
+      "target": "BCR",
+      "n_pdbs": 14,
+      "n_match": 13,
+      "any_match": true
+    },
+    {
+      "drug": "Brigatinib",
+      "target": "ALK",
+      "n_pdbs": 4,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Ceritinib",
+      "target": "ALK",
+      "n_pdbs": 1,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Cobimetinib",
+      "target": "MAP2K1",
+      "n_pdbs": 5,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Crizotinib",
+      "target": "ALK",
+      "n_pdbs": 11,
+      "n_match": 9,
+      "any_match": true
+    },
+    {
+      "drug": "Dabrafenib",
+      "target": "BRAF",
+      "n_pdbs": 6,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Dacomitinib",
+      "target": "EGFR",
+      "n_pdbs": 2,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Dasatinib",
+      "target": "ABL1",
+      "n_pdbs": 23,
+      "n_match": 16,
+      "any_match": true
+    },
+    {
+      "drug": "Entrectinib",
+      "target": "NTRK1",
+      "n_pdbs": 2,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Erdafitinib",
+      "target": "FGFR1",
+      "n_pdbs": 1,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Erlotinib",
+      "target": "EGFR",
+      "n_pdbs": 3,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Filgotinib",
+      "target": "JAK1",
+      "n_pdbs": 2,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Gefitinib",
+      "target": "EGFR",
+      "n_pdbs": 8,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Ibrutinib",
+      "target": "BTK",
+      "n_pdbs": 7,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Imatinib",
+      "target": "KIT",
+      "n_pdbs": 28,
+      "n_match": 23,
+      "any_match": true
+    },
+    {
+      "drug": "Infigratinib",
+      "target": "FGFR1",
+      "n_pdbs": 1,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Ipatasertib",
+      "target": "AKT1",
+      "n_pdbs": 1,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Lapatinib",
+      "target": "EGFR",
+      "n_pdbs": 3,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Lenvatinib",
+      "target": "FLT1",
+      "n_pdbs": 2,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Lorlatinib",
+      "target": "ALK",
+      "n_pdbs": 6,
+      "n_match": 6,
+      "any_match": true
+    },
+    {
+      "drug": "Nilotinib",
+      "target": "ABL1",
+      "n_pdbs": 4,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Nintedanib",
+      "target": "FLT1",
+      "n_pdbs": 4,
+      "n_match": 3,
+      "any_match": true
+    },
+    {
+      "drug": "Osimertinib",
+      "target": "EGFR",
+      "n_pdbs": 10,
+      "n_match": 10,
+      "any_match": true
+    },
+    {
+      "drug": "Pacritinib",
+      "target": "JAK2",
+      "n_pdbs": 2,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Palbociclib",
+      "target": "CDK4",
+      "n_pdbs": 3,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Pexidartinib",
+      "target": "FLT3",
+      "n_pdbs": 2,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Ponatinib",
+      "target": "ABL1",
+      "n_pdbs": 16,
+      "n_match": 14,
+      "any_match": true
+    },
+    {
+      "drug": "Quizartinib",
+      "target": "FLT3",
+      "n_pdbs": 2,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Ribociclib",
+      "target": "CDK4",
+      "n_pdbs": 1,
+      "n_match": 1,
+      "any_match": true
+    },
+    {
+      "drug": "Ruxolitinib",
+      "target": "JAK1",
+      "n_pdbs": 5,
+      "n_match": 5,
+      "any_match": true
+    },
+    {
+      "drug": "Selumetinib",
+      "target": "MAP2K1",
+      "n_pdbs": 4,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Sorafenib",
+      "target": "BRAF",
+      "n_pdbs": 8,
+      "n_match": 7,
+      "any_match": true
+    },
+    {
+      "drug": "Sunitinib",
+      "target": "PDGFRB",
+      "n_pdbs": 14,
+      "n_match": 9,
+      "any_match": true
+    },
+    {
+      "drug": "Tepotinib",
+      "target": "MET",
+      "n_pdbs": 4,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Tivozanib",
+      "target": "FLT1",
+      "n_pdbs": 2,
+      "n_match": 2,
+      "any_match": true
+    },
+    {
+      "drug": "Tofacitinib",
+      "target": "JAK1",
+      "n_pdbs": 5,
+      "n_match": 5,
+      "any_match": true
+    },
+    {
+      "drug": "Trametinib",
+      "target": "BRAF",
+      "n_pdbs": 4,
+      "n_match": 4,
+      "any_match": true
+    },
+    {
+      "drug": "Vandetanib",
+      "target": "VEGFA",
+      "n_pdbs": 1,
+      "n_match": 0,
+      "any_match": false
+    },
+    {
+      "drug": "Vemurafenib",
+      "target": "BRAF",
+      "n_pdbs": 3,
+      "n_match": 0,
+      "any_match": false
+    }
+  ],
+  "disagreement_confusion": [
+    {
+      "expected": "DFGin",
+      "got": "DFGinter",
+      "n": 3
+    },
+    {
+      "expected": "DFGin",
+      "got": "DFGout",
+      "n": 7
+    },
+    {
+      "expected": "DFGin",
+      "got": "INCOMPLETE_FEATS",
+      "n": 4
+    },
+    {
+      "expected": "DFGin",
+      "got": "NO_CHAINS",
+      "n": 1
+    },
+    {
+      "expected": "DFGin",
+      "got": "NO_MOTIF_HMMER_AND_REGEX",
+      "n": 6
+    },
+    {
+      "expected": "DFGout",
+      "got": "DFGin",
+      "n": 19
+    },
+    {
+      "expected": "DFGout",
+      "got": "DFGinter",
+      "n": 1
+    },
+    {
+      "expected": "DFGout",
+      "got": "INCOMPLETE_FEATS",
+      "n": 3
+    },
+    {
+      "expected": "DFGout",
+      "got": "NO_MOTIF_HMMER_AND_REGEX",
+      "n": 8
+    }
+  ],
+  "anchor_source_breakdown": [
+    {
+      "anchor_source": "hmmer",
+      "n": 223
+    },
+    {
+      "anchor_source": "none",
+      "n": 15
+    }
+  ],
+  "headline": {
+    "per_pdb_correct": 186,
+    "per_pdb_total": 238,
+    "per_pair_correct": 42,
+    "per_pair_total": 44
+  }
+}

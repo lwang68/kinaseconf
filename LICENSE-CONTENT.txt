@@ -1,0 +1,35 @@
+KinaseConf — Creative / Design Content Licence
+==============================================
+
+Copyright (c) 2026 Lucia Wang
+
+The creative and design portions of KinaseConf — the interface and visual
+design, the report and verdict-card layouts, the figures (including the PyMOL
+structure panels and inset diagrams), and the written prose in the
+Methods / Validation content — are licensed under the:
+
+    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+    (CC BY-NC-SA 4.0)
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+The full, authoritative legal text is published by Creative Commons and is
+incorporated here by reference:
+
+    https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+    (human-readable summary: https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+SUMMARY (non-binding — the linked text above governs):
+
+  - BY  — Attribution: credit the author, link the licence, and indicate
+          changes.
+  - NC  — NonCommercial: you may not use this material for commercial purposes.
+  - SA  — ShareAlike: if you remix or build upon this material, you must
+          distribute your contributions under the same licence.
+  - No warranties are given.
+
+For commercial use of the design, layout, or figures, contact the author for a
+separate licence.
+
+Note: The SOURCE CODE of this project is licensed separately under the PolyForm
+Noncommercial License 1.0.0 — see LICENSE-CODE.txt. See LICENSE.md for the
+overview.

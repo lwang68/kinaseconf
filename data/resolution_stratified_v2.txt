@@ -1,0 +1,73 @@
+Resolution-stratified per-class performance
+======================================================================
+
+Chains: 7,459 (with resolution: 7,456)
+
+
+[ultra_high] <1.5  N=256  acc=0.9922  macroF1=0.9936
+  class           n   prec    rec     f1
+  ABAminus       24  0.958  0.958  0.958
+  BABtrans        1  1.000  1.000  1.000
+  BBAminus       32  1.000  1.000  1.000
+  BLAminus      109  0.991  0.991  0.991
+  BLAplus         3  1.000  1.000  1.000
+  BLBminus       27  1.000  1.000  1.000
+  BLBplus        51  1.000  1.000  1.000
+  BLBtrans        9  1.000  1.000  1.000
+
+[high] 1.5-2.0  N=1786  acc=0.9955  macroF1=0.9938
+  class           n   prec    rec     f1
+  ABAminus      226  0.996  0.991  0.993
+  BABtrans        4  1.000  1.000  1.000
+  BBAminus      160  1.000  1.000  1.000
+  BLAminus      873  0.998  0.999  0.998
+  BLAplus        42  1.000  1.000  1.000
+  BLBminus      173  0.994  0.977  0.985
+  BLBplus       215  1.000  1.000  1.000
+  BLBtrans       93  0.958  0.989  0.974
+
+[medium] 2.0-2.5  N=2721  acc=0.9971  macroF1=0.9928
+  class           n   prec    rec     f1
+  ABAminus      279  1.000  1.000  1.000
+  BABtrans       14  1.000  1.000  1.000
+  BBAminus      206  0.995  1.000  0.998
+  BLAminus     1615  1.000  0.999  0.999
+  BLAplus       118  1.000  0.975  0.987
+  BLBminus       94  0.978  0.968  0.973
+  BLBplus       297  0.990  1.000  0.995
+  BLBtrans       98  0.980  1.000  0.990
+
+[standard] 2.5-3.0  N=1820  acc=0.9967  macroF1=0.9809
+  class           n   prec    rec     f1
+  ABAminus      192  1.000  1.000  1.000
+  BABtrans        6  1.000  0.833  0.909
+  BBAminus      127  1.000  1.000  1.000
+  BLAminus     1118  1.000  0.997  0.999
+  BLAplus        77  0.987  0.987  0.987
+  BLBminus       58  0.951  1.000  0.975
+  BLBplus       214  0.995  0.995  0.995
+  BLBtrans       28  0.966  1.000  0.982
+
+[low] 3.0-4.0  N=808  acc=0.9901  macroF1=0.8363
+  UNDERDETECTED (recall<0.7, n>=5): BLBtrans
+  class           n   prec    rec     f1
+  ABAminus      114  1.000  1.000  1.000
+  BBAminus       51  1.000  1.000  1.000
+  BLAminus      463  1.000  0.996  0.998
+  BLAplus        29  1.000  1.000  1.000
+  BLBminus       21  0.808  1.000  0.894
+  BLBplus       111  0.974  1.000  0.987
+  BLBtrans       19  1.000  0.684  0.812
+
+[very_low] >=4.0  N=65  acc=1.0000  macroF1=0.5000
+  class           n   prec    rec     f1
+  ABAminus        4  1.000  1.000  1.000
+  BLAminus       49  1.000  1.000  1.000
+  BLBminus        4  1.000  1.000  1.000
+  BLBplus         8  1.000  1.000  1.000
+
+[missing] missing  N=3  acc=1.0000  macroF1=0.3750
+  class           n   prec    rec     f1
+  BBAminus        1  1.000  1.000  1.000
+  BLAminus        1  1.000  1.000  1.000
+  BLBminus        1  1.000  1.000  1.000
